@@ -75,15 +75,34 @@ We also fine-tuned a model to **predict client feedback scores** based on the fu
 
 ## 📄 Citation
 
-If you use this dataset, please cite the following paper:
+If you use this dataset, please cite the following papers:
 
 ```bibtex
-@inproceedings{qi2025kokorochat,
-  title     = {KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors},
-  author    = {Zhiyang Qi and Takumasa Kaneko and Keiko Takamizo and Mariko Ukiyo and Michimasa Inaba},
-  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics},
+@inproceedings{qi-etal-2025-kokorochat,
+  title     = {{K}okoro{C}hat: A {J}apanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors},
+  author    = {Qi, Zhiyang and Kaneko, Takumasa and Takamizo, Keiko and Ukiyo, Mariko and Inaba, Michimasa},
+  editor    = {Che, Wanxiang and Nabende, Joyce and Shutova, Ekaterina and Pilehvar, Mohammad Taher},
+  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  month     = jul,
   year      = {2025},
-  url       = {https://github.com/UEC-InabaLab/KokoroChat}
+  address   = {Vienna, Austria},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2025.acl-long.608/},
+  doi       = {10.18653/v1/2025.acl-long.608},
+  pages     = {12424--12443},
+  isbn      = {979-8-89176-251-0}
+}
+
+@article{qi2026constructing,
+  title     = {Constructing and Analyzing a Large-Scale {J}apanese Counseling Dialogue Dataset with User Feedback},
+  author    = {Qi, Zhiyang and Kaneko, Takumasa and Takamizo, Keiko and Ukiyo, Mariko and Inaba, Michimasa},
+  journal   = {Journal of Natural Language Processing},
+  volume    = {33},
+  number    = {4},
+  pages     = {1955--1990},
+  year      = {2026},
+  doi       = {10.5715/jnlp.33.1955},
+  url       = {https://www.jstage.jst.go.jp/article/jnlp/33/4/33_1955/_article/-char/ja}
 }
 ```
 
