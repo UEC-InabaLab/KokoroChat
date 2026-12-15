@@ -11,6 +11,10 @@
 
 # KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors
 
+## 📢 News
+
+- **[2026-12-15]** The license of KokoroChat has been changed from CC BY-NC-ND 4.0 to **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**. You may now share adapted versions of the dataset (e.g., additional annotations, translations, or derived datasets) for non-commercial purposes, provided that you give appropriate credit and distribute them under the same license.
+
 **KokoroChat** is the largest human-collected Japanese psychological counseling dialogue dataset to date (as of June 2025). It was created through role-playing between trained counselors and includes rich, long-form dialogues and detailed client feedback on counseling quality. The dataset supports research on empathetic response generation, dialogue evaluation, and mental health-oriented language modeling.
 
 This work has been **accepted to the main conference of ACL 2025**.
