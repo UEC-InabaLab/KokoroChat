@@ -13,7 +13,7 @@
 
 ## 📢 News
 
-- **[2026-12-15]** Added an utterance-level `is_roleplay_utterance` field to every dialogue. It is `true` for utterances that belong to the role-played counseling session and `false` for out-of-role communication between the participants (e.g., scheduling before the session, technical issues, or closing remarks after it).
+- **[2026-12-15]** Added an utterance-level `is_roleplay_utterance` field to every dialogue. It is `true` for utterances that belong to the role-played counseling session and `false` for out-of-role communication between the participants (e.g., scheduling before the session, technical issues, or closing remarks after it). The labels were automatically annotated by `gemini-4-hydrogen` using [this prompt](annotation/roleplay_annotation_prompt.txt).
 - **[2026-12-15]** The license of KokoroChat has been changed from CC BY-NC-ND 4.0 to **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**. You may now share adapted versions of the dataset (e.g., additional annotations, translations, or derived datasets) for non-commercial purposes, provided that you give appropriate credit and distribute them under the same license.
 
 **KokoroChat** is the largest human-collected Japanese psychological counseling dialogue dataset to date (as of June 2025). It was created through role-playing between trained counselors and includes rich, long-form dialogues and detailed client feedback on counseling quality. The dataset supports research on empathetic response generation, dialogue evaluation, and mental health-oriented language modeling.
@@ -51,7 +51,7 @@ A **multilingual version of KokoroChat**, including English and Chinese translat
 
 Each sample contains:
 - A full counseling dialogue with role labels (counselor / client) and message timestamps
-- An `is_roleplay_utterance` flag on each utterance: `true` if it is part of the role-played counseling session, `false` if it is out-of-role communication (e.g., scheduling, technical issues, or closing remarks)
+- An `is_roleplay_utterance` flag on each utterance: `true` if it is part of the role-played counseling session, `false` if it is out-of-role communication (e.g., scheduling, technical issues, or closing remarks); automatically annotated by `gemini-4-hydrogen` with the prompt in [`annotation/roleplay_annotation_prompt.txt`](annotation/roleplay_annotation_prompt.txt)
 - Structured client feedback on 20 dimensions (0–5 Likert scale)
 - Flags for ethical concern checks (optional)
 - Predicted topic label (automatically annotated by GPT-4o-mini)
