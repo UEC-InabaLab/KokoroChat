@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-06-19T10:21:56",
       "utterance": "(おはようございます。本日は、クライエント役をして頂きありがとうございます。定刻になりましたら始めさせて頂きます。よろしくお願いします。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-06-19T10:30:07",
       "utterance": "おはようございます。相談員です。ここでは、安心してなんでもお話しして下さいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-06-19T10:30:21",
       "utterance": "まず初めに、年齢、性別、相談内容を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-06-19T10:31:48",
       "utterance": "教えて頂きありがとうございます。お母様の事でのご相談ですね。よろしかったら、もう少し詳しく教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-06-19T10:36:55",
       "utterance": "そうなのですね。その様な状態ならお母様の事が心配になってしまいますし、今後のお母様の事を考えるとどうしていいのか悩んでしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2023-06-19T10:40:01",
       "utterance": "そうなんですね。お母様のご希望があれば希望に添ってあげたい気持ちがおありだけど、お母様の意思が明確ではないことに不安を感じられているという感じででしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2023-06-19T10:45:13",
       "utterance": "そうなのですね。お母様の体調は、とても心配ですよね。しかも、症状が色々出ていると見ているのも辛くなりますね。お金の管理も心配の一つだと思いますが、どなたかに相談されたりしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +119,8 @@
       "role": "counselor",
       "time": "2023-06-19T10:50:06",
       "utterance": "そうなんですね。悪化していると感じると不安な気持ちが増してしまいますよね。これで今後大丈夫なのか…と心配にもなりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +144,8 @@
       "role": "counselor",
       "time": "2023-06-19T10:53:21",
       "utterance": "お金の件も、親戚の方に一任されたのですね。お母様の症状に対して不安を抱えながらとなるとどうしていいのか分からなくなりますね。親戚の方にそう言われた時どう思われましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,19 +175,22 @@
       "role": "counselor",
       "time": "2023-06-19T10:59:08",
       "utterance": "そうなんですね。子どもの頃からストレスを感じていられたのですね。その頃からの事を思うと「自分のことは自分でやって」という気持ちになりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-19T11:00:06",
       "utterance": "いい加減にして。と思う気持ちになるのも自然の事だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-19T11:01:08",
       "utterance": "そんな中母様のご希望を叶えてあげたいという言葉を聞いて相談者様の優しいお気持ちが伝わってきました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -190,7 +202,8 @@
       "role": "counselor",
       "time": "2023-06-19T11:02:44",
       "utterance": "ずっとお母様を支えてこられたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -208,7 +221,8 @@
       "role": "counselor",
       "time": "2023-06-19T11:05:17",
       "utterance": "そう思われているのですね。それでもずっとお母様の側に相談者様が居てくれるということが、お母様にとってとても心強かったと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -220,13 +234,15 @@
       "role": "counselor",
       "time": "2023-06-19T11:08:29",
       "utterance": "そう思っていらっしゃったんですね。それでも、お母様を放って出て行ってしまう選択をせず側に居てくれて、今も今度の心配もされている相談者様はとても心の広い方だと私は思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-06-19T11:09:26",
       "utterance": "お母様を心配されているのと同じくらい私は、相談者様が心配です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,13 +260,15 @@
       "role": "counselor",
       "time": "2023-06-19T11:12:21",
       "utterance": "一気に決めなくてはならない事が押し寄せて来ている様に感じました。キチンと眠れているのか、体調を崩されていないかと心配になりました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-06-19T11:13:42",
       "utterance": "広いお家にご家族で住む事が出来るのは嬉しいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,13 +286,15 @@
       "role": "counselor",
       "time": "2023-06-19T11:16:59",
       "utterance": "税金の事、今後の事を考えると不安になりますよね。でも、体調を崩されてないと聞き安心しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-19T11:18:39",
       "utterance": "家族で住む事が出来るお家があり、家賃を負担する心配がないのはとても魅力的ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -286,13 +306,15 @@
       "role": "counselor",
       "time": "2023-06-19T11:20:19",
       "utterance": "そうですよね。お金の事は、どこで何が起きるか分からないので不安になりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-19T11:21:04",
       "utterance": "パートナーさんは、相談にのってくれそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -316,7 +338,8 @@
       "role": "counselor",
       "time": "2023-06-19T11:27:48",
       "utterance": "そうなんですね。弁護士さんへの対応、家や土地の問題も相談者様がお一人で対応されているのですね。お母様の今後も心配ですし…大切なことをご自分だけで決めることは、とても不安になりますし、心細くなると思います。そんな気持ちになったらまたここに来てお話しを聞かせて下さい。いつでもお待ちしています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -328,7 +351,8 @@
       "role": "counselor",
       "time": "2023-06-19T11:28:26",
       "utterance": "今日は、ここまでお話ししてみていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -340,7 +364,8 @@
       "role": "counselor",
       "time": "2023-06-19T11:29:24",
       "utterance": "スッキリしていただけてよかったです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -352,7 +377,8 @@
       "role": "counselor",
       "time": "2023-06-19T11:31:01",
       "utterance": "本日は、大切な気持ちを話して頂きありがとうございました。また、いつでもお話しを聞かせて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -364,7 +390,8 @@
       "role": "counselor",
       "time": "2023-06-19T11:31:36",
       "utterance": "(本日は、クライエント役をして頂きありがとうございました。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -376,7 +403,8 @@
       "role": "counselor",
       "time": "2023-06-19T11:32:26",
       "utterance": "(終了ボタンを押させて頂きます。率直な評価をお待ちしております。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

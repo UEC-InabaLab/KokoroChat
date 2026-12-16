@@ -10,7 +10,8 @@
       "role": "counselor",
       "time": "2023-10-30T19:56:57",
       "utterance": "（こんばんは。よろしくお願い致します。今日は特に希望はないのでお任せします。お気づかいありがとうございます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -22,13 +23,15 @@
       "role": "counselor",
       "time": "2023-10-30T20:01:12",
       "utterance": "こんばんは。相談員です。初めに年齢と本日お話したいことを教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-10-30T20:01:43",
       "utterance": "（ごめんなさい。電波の関係で少し返信遅れるかもしれません）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -58,7 +61,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:04:15",
       "utterance": "お話してくださりありがとうございます。そんな感情を抱いているのですね。どんな時にそのようなことを感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +74,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:06:17",
       "utterance": "常にそのようなことを感じているのですね。自分とは何なんだろうと思っていることについてどんな感情を持っていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +93,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:08:01",
       "utterance": "そうですね。答えにくい質問で失礼しました。質問を変えますね。今はどのような生活をしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +106,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:10:24",
       "utterance": "5人家族なのですね。今は学生さんなのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +119,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:11:25",
       "utterance": "学年を教えていただいてもいいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +132,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:12:44",
       "utterance": "高校３年生でしたか。そうすると進路のことや将来のことで悩まれることも多いかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -160,13 +169,15 @@
       "role": "counselor",
       "time": "2023-10-30T20:16:05",
       "utterance": "そうでしたか。ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-10-30T20:16:20",
       "utterance": "どんな時に困っていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,19 +207,22 @@
       "role": "counselor",
       "time": "2023-10-30T20:20:16",
       "utterance": "そんな感じがするのですね。自分だけ友達の中に入って行けてなかったりみんなと同じじゃない感じと感じてしまうと取り残されている気がしますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-10-30T20:20:37",
       "utterance": "いつ頃からそう感じるようにありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-10-30T20:20:53",
       "utterance": "感じるようになりましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -226,7 +240,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:22:34",
       "utterance": "そうでしたか。幼いころからそのように感じているのはしんどかったかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,7 +259,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:23:36",
       "utterance": "しんどいというより寂しい感情だったのですね。教えてくださりありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -256,7 +272,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:26:05",
       "utterance": "そのようなことがあったのですね。断られたきっかけや遊びに来てくれる約束がダメになったきっかけはどのようなことだったのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +291,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:28:18",
       "utterance": "そうだったのですね。よくわからないのにそのようなことになってしまうと悲しい気持ちになるかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -286,7 +304,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:30:06",
       "utterance": "相談者さんは自分がダメなのかもしれないと思っているけど何がいけないのかはわからないのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -298,7 +317,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:30:19",
       "utterance": "それは気になってしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,7 +342,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:33:24",
       "utterance": "そうなのですね。それは寂しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -352,7 +373,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:37:06",
       "utterance": "そう感じているのですね。ご両親はブラジルの方なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -364,7 +386,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:38:34",
       "utterance": "そうだったのですね。生まれ育った日本を離れて別の環境に過ごすというのは不安になりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -388,7 +411,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:40:46",
       "utterance": "そのように言われてしまうと確かに自分はなんなんだろうという気持ちになってしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -418,7 +442,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:42:58",
       "utterance": "人種の違いで周りから嫌われているのかもしれないと感じておられるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -430,13 +455,15 @@
       "role": "counselor",
       "time": "2023-10-30T20:43:47",
       "utterance": "相談員としては日本人かそうじゃないかはあまり関係ないのではないかと感じています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-10-30T20:44:08",
       "utterance": "そのような偏見の声も聞こえてくるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -454,7 +481,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:46:46",
       "utterance": "そのような状況なのですね。それは悲しいですね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -466,7 +494,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:49:31",
       "utterance": "相談者さんは仲良くしたいと思っているけど周りから距離を空けられるを孤独も感じられるかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -490,7 +519,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:53:33",
       "utterance": "そうですよね。周りと同じ環境で同じように育ってきたのに距離を空けられてしまうと寂しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -502,13 +532,15 @@
       "role": "counselor",
       "time": "2023-10-30T20:55:17",
       "utterance": "そうなんですね。相談者さんは自分がブラジル人だということは変えられないけれど、ルーツは日本だし、周りの人と仲良くなりたいと思っているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-10-30T20:55:47",
       "utterance": "もう少しお話をお聞きしたいのですが、そろそろ時間となってしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -532,7 +564,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:57:50",
       "utterance": "国籍関係なく、仲良くしていきたいと考えておられるのですね。次回はその辺のお話もしっかり聞かせていただきたいので、いつでもまたお話に来ていただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -544,7 +577,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:58:16",
       "utterance": "今日はお話をしてくださりありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -556,7 +590,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:58:42",
       "utterance": "本日の相談はこれで終了とさせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -568,7 +603,8 @@
       "role": "counselor",
       "time": "2023-10-30T20:59:25",
       "utterance": "（お疲れさまでした。難しかったです。返事が遅くて申し訳ありませんでした。ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

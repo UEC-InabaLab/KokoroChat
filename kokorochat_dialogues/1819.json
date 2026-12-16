@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2021-05-10T09:59:48",
       "utterance": "おはようございます　相談員です　もうすぐ時間になりますね　今日はよろしくお願い致します",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2021-05-10T10:01:17",
       "utterance": "時間なりましたね　改めてよろしくお願い致します　さっそくですが今日はどのようなご相談でいらっしゃいましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:01:40",
       "utterance": "お返事ありがとうございます　準備は大丈夫でしょうか？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -40,19 +43,22 @@
       "role": "counselor",
       "time": "2021-05-10T10:02:15",
       "utterance": "ありがとうございます",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:02:21",
       "utterance": "はい",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:02:42",
       "utterance": "では　お話しを聴かせて頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2021-05-10T10:03:46",
       "utterance": "あ　そのまえにすみません　あいかわさんの性別とご年齢などを教えて頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,19 +83,22 @@
       "role": "counselor",
       "time": "2021-05-10T10:04:52",
       "utterance": "そうなんですね　今日は来て頂き本当にありがとうございます　お子様の事で悩んでいらっしゃるのですね　愛せないのはとても辛いですよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:05:05",
       "utterance": "ありがとうございます",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:05:37",
       "utterance": "うまく愛せないというのはどのようなかんじなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,13 +110,15 @@
       "role": "counselor",
       "time": "2021-05-10T10:07:52",
       "utterance": "生まれた頃からですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:08:17",
       "utterance": "最近ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,7 +130,8 @@
       "role": "counselor",
       "time": "2021-05-10T10:10:21",
       "utterance": "少し大きくなってからそうなんですね　お子様のご年齢もよければ教えて頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,13 +143,15 @@
       "role": "counselor",
       "time": "2021-05-10T10:12:12",
       "utterance": "ありがとうございます　うまく愛せなくなってしまったと感じる何か思い当たる切っ掛けはあったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:13:49",
       "utterance": "まわりのお母さんとか見ると　とても可愛い時期なのにどうして自分はうまく愛せないんだろうと悩んでしまいますよね　本当に辛いと思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -154,7 +169,8 @@
       "role": "counselor",
       "time": "2021-05-10T10:15:59",
       "utterance": "下の子もいらっしゃるのですね　その子の性別とご年齢はおいくつですか？ひとりでも大変なのに下の子もいると大変ですよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,13 +182,15 @@
       "role": "counselor",
       "time": "2021-05-10T10:17:00",
       "utterance": "ありがとうございます",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:18:58",
       "utterance": "うまく愛せないのは多分もっと小さいときからという心当たりはあるのですか？旦那様とはどんなかんじですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +202,8 @@
       "role": "counselor",
       "time": "2021-05-10T10:25:25",
       "utterance": "そうなのですね　下の子に関してはうまく愛せているのですか？旦那さんとは仲は悪くないとのこと、「仲は」ということは何かあるのでしょうか？一度に２つの質問してしまってすみません　大丈夫ですか？１つづつゆっくりとで大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,13 +215,15 @@
       "role": "counselor",
       "time": "2021-05-10T10:30:17",
       "utterance": "なるほどです　ありがとうございます",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:33:03",
       "utterance": "「下の子とは関わりやすい」それを聴いて思ったのですが、上の子は女の子であいかわさんと同性というのもあって、あいかわさんがうまく女の子を愛せないのはあいかわさん自身の小さな頃の記憶か何かが絡んでるのかな？と感じました。そのあたりはどうでしょうか？あいかわさんが５歳の頃はどんな女の子でどんなふうにお母様といましたか？覚えてる記憶などがあれば・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -214,19 +235,22 @@
       "role": "counselor",
       "time": "2021-05-10T10:40:18",
       "utterance": "とても寂しい思いをしていたのですね。もしかしたらその関りが少ない経験から上の子とは接し方がわからなくなっているのかもしれませんね。でも愛せないことで悩んでるとカウンセリングに来るほど　もう既にあいかわさんはうまく愛せてると思いますよ。娘さんのことで今ここにいる事が娘さんへのとても大きな愛だと私は思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:43:27",
       "utterance": "では　これからその過去の寂しかった？経験を生かして一緒にいろいろ考えて行きましょう。うまく愛せないということは言い換えれば「うまく愛したい」という感情も見えるのですが（とても温かい素晴らしい愛情ですよね）あいかわさんはどのようにできたら「うまく愛せてる」と思えそうなかんじでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-05-10T10:45:50",
       "utterance": "ちなみに今の話し以外に困っている事などはないでしょうか？他は大丈夫そうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +268,8 @@
       "role": "counselor",
       "time": "2021-05-10T10:49:49",
       "utterance": "うんうん　むかし自分がお母さんにして欲しかった事などがあれば手始めにまずそういう事をしてあげるのはどうでしょうか？そうする事で過去のあいかわさん自身も救われるかもしれませんし　過去のあいかわさんを救う事で娘さんへの接し方も変わって行くかもしれないと思うのですが、いかがですか？今の悩み以外には大丈夫とのこと安心しました　ありがとうございます",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -256,7 +281,8 @@
       "role": "counselor",
       "time": "2021-05-10T10:56:56",
       "utterance": "今のご時世いろいろ気を遣う事も多いですし５歳ともなれば外に行くと走り回ったりもすると思うので、３歳の子を見ながら大変ですが、あいかわさんはちゃんとこうしてふたりを愛したいと頑張っていらっしゃるのでとても優しい女性なのだなと伝わります。接する事に「頑張って」のこの意識はいらないと思いますよ。うんうん　自分がして欲しかった事をしてあげて自然体で自分を癒す感覚でいいと思います。これだけ愛情に満ちたあいかわさんなら乗り越えられるし大丈夫と感じます。あと５分になりましたがここまで話してみていかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -268,7 +294,8 @@
       "role": "counselor",
       "time": "2021-05-10T11:03:00",
       "utterance": "こちらこそ相談してくださりありがとうございます　変どころか　とても愛情深い素敵なママさんだと思いましたよ　自信持ってくださいね　大丈夫しっかり愛せていますよ１１時をすぎましたがどうします？本来終わりの時間ですがまだ伝えたりない事などがあればもう少し話しましょうか？何かありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -280,7 +307,8 @@
       "role": "counselor",
       "time": "2021-05-10T11:08:09",
       "utterance": "うんうん　自分を癒す事も頑張りすぎない事も大切だと思います。また迷っちゃったり、わからなくなっちゃったりしたらいつでもお話し聴きますし一緒に考えて行きましょうね。今日はこちらこそ本当にありがとうございました。ではここで終了とさせて頂きますが、最終確認です。大丈夫ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -292,7 +320,8 @@
       "role": "counselor",
       "time": "2021-05-10T11:12:16",
       "utterance": "ありがとうございます。では今日はここまでとさせて頂きます。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",

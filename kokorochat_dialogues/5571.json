@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-08-05T13:52:39",
       "utterance": "（こんにちは。本日はよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:00:12",
       "utterance": "こんにちは。本日は相談に来ていただきありがとうございます。初めに年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:02:30",
       "utterance": "はい、話すのに緊張してしまうかもしれませんが、大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:03:56",
       "utterance": "はい",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:04:24",
       "utterance": "はい、男性です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:09:35",
       "utterance": "同性を好きになったことはないですか、本日はそのようなご相談で来ていただいたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:12:05",
       "utterance": "なるほど、わかりました。でしたら、相談というよりは聞きたいことがある的なことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -88,13 +95,15 @@
       "role": "counselor",
       "time": "2023-08-05T14:13:57",
       "utterance": "ありがとうございます。ちなみに年齢と性別をお伺いしてもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-08-05T14:18:02",
       "utterance": "少しお返事しにくい状況でしょうか？心配です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:19:28",
       "utterance": "どのような状況なの教えていただくことは可能でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:21:07",
       "utterance": "質問にお答えするのが難しいということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:23:26",
       "utterance": "なるほど、ありがとうございます。相談者様のお話しできるところからでいいので、どんなことを話したいなどはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:27:50",
       "utterance": "ありがとうございます。そのように思われているのですね。そう感じるようになったのは、いつごろからなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:32:26",
       "utterance": "一般的には男性は女性を、女性は男性を好きになるが、実際そうでない方ももちろんいると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:34:09",
       "utterance": "実際は私の周りでも見られますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -178,19 +193,22 @@
       "role": "counselor",
       "time": "2023-08-05T14:39:23",
       "utterance": "いつも通りと変わらずですよ。その方も私に勇気を出してお話ししてくれたので、気持ちが変わるということはないですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-08-05T14:43:12",
       "utterance": "その人自身を否定するということはありません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-08-05T14:47:06",
       "utterance": "いかがでしょうか？質問にお答えできているでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,13 +220,15 @@
       "role": "counselor",
       "time": "2023-08-05T14:49:18",
       "utterance": "その人は男性の方で「実は男が好き」と伝えてくれました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-08-05T14:52:06",
       "utterance": "ここまで相談者様の質問に答えさせていただきましたがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,13 +240,15 @@
       "role": "counselor",
       "time": "2023-08-05T14:54:09",
       "utterance": "ありがとうございます。ここへ相談に来てくださるということも、勇気のある方なんだと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-05T14:55:44",
       "utterance": "ここまでお話してきて、いかがだったでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +260,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:58:18",
       "utterance": "ありがとうございました。まだ話足りないようでしたら、今日の履歴も残ります。続きからお話もできるので、よろしければお願いいたします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -250,7 +273,8 @@
       "role": "counselor",
       "time": "2023-08-05T14:59:12",
       "utterance": "（ありがとうございました。お疲れ様でした。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

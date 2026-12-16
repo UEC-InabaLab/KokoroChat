@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:24:09",
       "utterance": "（こんばんは。本日はよろしくお願いいたします。お時間になりましたら、始めさせていただきます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:30:21",
       "utterance": "相談にお越しいただき、ありがとうございます。まず初めに、ご年齢と性別そして、今回ご相談したい内容について教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:34:07",
       "utterance": "お父様が余命わずか・・ご病気など何かあったのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:38:42",
       "utterance": "そうなのですね・・「余命わずか」というのははっきりとお医者様から言われているような状況なのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:43:19",
       "utterance": "なるほど・・それは気がかりなことですね。「寝たきり」というのは、「ご自宅にいらっしゃって」という形なのでしょうか。それとも、「どこか施設などに入って」いらして、という形なのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:44:59",
       "utterance": "入院されているのですね。すると、あなた様のお住まいからは離れた場所の病院にいるということになりますかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:47:17",
       "utterance": "なるほど。すると、ご実家が九州にあるということですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:48:19",
       "utterance": "ありがとうございます。お父様は「寝たきり」というお話でしたが「意思疎通」などはできる状態なのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:51:47",
       "utterance": "うなづくのも難しい感じというところでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:54:19",
       "utterance": "コロナのせい、ということもあってのことでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2023-05-10T18:56:36",
       "utterance": "なるほど・・そうなのですね。ちょっとここまでのことをまとめてもよいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -136,37 +147,43 @@
       "role": "counselor",
       "time": "2023-05-10T18:56:55",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T18:59:13",
       "utterance": "お父様は①　九州にて寝たきり入院。　　呼吸器系等が弱く　　風邪等こじらせると体力的に　　持たない、と言われている。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T18:59:22",
       "utterance": "②　話を聞いて理解しているのだ　　ろうが、自ら意思疎通をする　　ことは困難な様子。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T18:59:32",
       "utterance": "③　あなた様は　　都内に住み、何かあっても　　すぐに駆け付けられるような　　近い距離にはいない。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T18:59:36",
       "utterance": "④　その状況の中で　　「自分には何ができるだろうか」　　と考えるようになっていった。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T18:59:48",
       "utterance": "概ねこういうような内容でよろしいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -178,7 +195,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:00:18",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -190,7 +208,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:01:13",
       "utterance": "はい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:05:36",
       "utterance": "なるほど、今回が初めての状況ではないということなのですね。すると「またか」みたいな感じもいくばくかあるということですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:06:33",
       "utterance": "ところでお父様とは、元々、どういうご関係だったのでしょうか。仲が良いとかそういう意味合いなのですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:10:24",
       "utterance": "そういう感じなのですね。ありがとうございます。ところで、ちょっと長くなる質問なのですが・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -250,19 +272,22 @@
       "role": "counselor",
       "time": "2023-05-10T19:11:15",
       "utterance": "「自分に何ができるのか」とは「生きている間に、父に対して何が　できるのか」などと考える場合と",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T19:11:30",
       "utterance": "「万が一があったあとに、　手続き関係などについて　何をすることができるだろうか」と考える場合など色々ありますが",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T19:11:48",
       "utterance": "あなた様にとっては　どのようなイメージがあるのでしょうか？　それとも　そのどちらもなのでしょうか。　または、　「それ以外」なのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,13 +299,15 @@
       "role": "counselor",
       "time": "2023-05-10T19:13:22",
       "utterance": "ありがとうございます。「今、何ができるか」ということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T19:13:38",
       "utterance": "何か具体的にすることに対するその・・イメージのようなものはあるのですか。漠然としたものでもよいのですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +319,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:19:20",
       "utterance": "素晴らしいお考えだなと思いました。うかがって、心がじーんとして、暖かくなった感じがあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -304,7 +332,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:21:04",
       "utterance": "それでも想いは伝わるかなという気はします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -316,19 +345,22 @@
       "role": "counselor",
       "time": "2023-05-10T19:22:35",
       "utterance": "はい。そう思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T19:22:47",
       "utterance": "ちなみにそれは「おひとりで整理する」形なのですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T19:22:50",
       "utterance": "それともご家族、例えば、お母様と一緒にされるとか、そういう感じなのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -340,7 +372,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:25:24",
       "utterance": "すると、お母様と一緒にお話合いになりながら・・・みたいな形になるのでしょうかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -352,7 +385,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:27:54",
       "utterance": "なるほど、そういう形なのですね。完成したら、とても想いの詰まったアルバムになりそうですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -364,13 +398,15 @@
       "role": "counselor",
       "time": "2023-05-10T19:29:17",
       "utterance": "そう願っております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T19:29:23",
       "utterance": "どうでしょうか。終わりのお時間が迫ってまいりましたが、お話したいことは出来ましたでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -394,7 +430,8 @@
       "role": "counselor",
       "time": "2023-05-10T19:31:38",
       "utterance": "ありがとうございます。「こういう形でも　愛（と言うと　　　変かもしれませんが）　伝えることが出来るのだな」と感じました。こちらこそありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -406,13 +443,15 @@
       "role": "counselor",
       "time": "2023-05-10T19:33:22",
       "utterance": "それでは終了のメッセージを流しますね。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-10T19:33:35",
       "utterance": "（ありがとうございました。　とても勉強になりました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

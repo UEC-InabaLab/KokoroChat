@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-01-20T14:51:32",
       "utterance": "(こんにちは。今日はどうぞよろしくお願いいたします。15時になりましたら、始めさせていただきます。よろしくお願いいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:00:15",
       "utterance": "こんにちは。相談員です。本日はご相談に来てくださり、ありがとうございます。はじめに、年齢、性別、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:03:05",
       "utterance": "お答えいただき、ありがとうございます。具体的には、どのようなことなのか、お話ししやすいところからで大丈夫ですので、お聞かせくださいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:06:26",
       "utterance": "そうだったのですね。突然だと混乱してしまいますね。いつ頃から、急に態度が変わってしまったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:08:39",
       "utterance": "そうなのですね。２週間のあいだ、とてもお辛い気持ちを抱えながら過ごされていたのですね。急に、そのような態度をされてしまい、あなたはどのようなお気持ちでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:11:13",
       "utterance": "そうですよね。今まで仲が良かったのに、急にそのような態度になって悲しいと感じるのはもっともなことだと思います。その、２週間前に、態度が変わったというのは、どのような同僚の態度であなたは理解したのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:14:04",
       "utterance": "そうだったのですね。そのようなことを言われてしまうととても慌ててしまうと思います。２週間前までその同僚とはどのような間柄だったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,13 +113,15 @@
       "role": "counselor",
       "time": "2024-01-20T15:15:32",
       "utterance": "そうですよね、仕事やプライベートでもお付き合いがあるほど、気が合っていたのに、２週間前から急に",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-01-20T15:16:40",
       "utterance": "態度が変わってしまうと混乱してしまうのは自然なことだと思います。その同僚と２週間の間、それ以来、何かお話はされましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:17:16",
       "utterance": "そうなのですね。どのようなお話をされましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +152,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:18:49",
       "utterance": "そうだったのですね。そのようなことだととても落ち着かないと思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -154,7 +165,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:20:36",
       "utterance": "そうですよね。とても気になってしまうと思います。あなたはこの二週間の間で、同僚とのことを色々考えたと思いますが、これから、どのようになれば良いと今はお考えでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +178,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:23:05",
       "utterance": "お答えいただき、ありがとうございます。そうなのですね。それでは、この相談では、その同僚との関係性を変化させることについて、ゆっくり考えていきたいと思うのですが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -184,13 +197,15 @@
       "role": "counselor",
       "time": "2024-01-20T15:27:04",
       "utterance": "そのようにあなたは感じているのですね。この２週間で色々あなたは同僚に対しての素直なお気持ちを色々と考えていると思いますが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-20T15:27:48",
       "utterance": "その同僚についてどなたかに、ご相談はされましたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,7 +223,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:29:19",
       "utterance": "そうなのですね。そのお友達はどのようにおっしゃられていましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,7 +266,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:31:43",
       "utterance": "そうでしたか。お友達とお話をして、あなたはどのように感じましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +285,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:35:30",
       "utterance": "そのように感じているのですね。その他にお友達と相談して、同僚に対しての見方など感じたことは何かありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +310,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:38:23",
       "utterance": "色々なお考えを教えていただき、ありがとうございます。あなたは友達と相談することで、同僚に対する感じ方が今までと変わってきていると私は感じたのですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -310,13 +329,15 @@
       "role": "counselor",
       "time": "2024-01-20T15:40:52",
       "utterance": "今までのお話を聴いてきた中で、２週間前までは仲が良く、お付き合いをされてきたが、その日からは相手の態度が変わり、あなたの中で",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-01-20T15:41:45",
       "utterance": "同僚に対して、改めて色々考えてきて、様々なことが今までとは違う感情を感じていると思ったのですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -328,7 +349,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:44:26",
       "utterance": "そのように私は感じているのですが、、あなたは今現在、その同僚に対してどのように感じていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -352,7 +374,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:45:58",
       "utterance": "そうでしたよね。先ほどもそのように話されていましたね。失礼いたしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -364,7 +387,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:46:35",
       "utterance": "あなた自身の問題というのは、、具体的にはどのようなことを考えいてるのでしょうか？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -388,19 +412,22 @@
       "role": "counselor",
       "time": "2024-01-20T15:48:16",
       "utterance": "そのようにあなたは感じているのですね。同僚に対して色々なことを考えていることをお聴きすることができ、本当に",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-20T15:50:55",
       "utterance": "同僚との関係について、何とかしていきたいと考えていると思いました。今のままでは何も状況の変化は起こらないと思いますが、何か同僚との変化についてあなたは何か考えいていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-01-20T15:52:24",
       "utterance": "例えば、一度会う時間を作って、勇気をもってあなたの話をしてみるとか、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -418,7 +445,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:54:22",
       "utterance": "そうでしたね、先ほどお話ししていただきましたね。失礼しました。同僚とはもう一度お話しすることは考えていますか？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -430,7 +458,8 @@
       "role": "counselor",
       "time": "2024-01-20T15:56:16",
       "utterance": "そうなのですね。でもあなたは同僚と今までのような関係を望んでいるのではないでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -448,7 +477,8 @@
       "role": "counselor",
       "time": "2024-01-20T16:00:06",
       "utterance": "そうなのですね。あなたは今の状況に戸惑っている中、同僚に対してのことを第一に考え、同僚に全てを任せて一度、自分はお仕事のことを優先しようと考えているのですね。申し訳ございません。そろそろご相談の時間が近づいてまいりました。ここまで話してきていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -466,7 +496,8 @@
       "role": "counselor",
       "time": "2024-01-20T16:02:09",
       "utterance": "ありがとうございます。この続きはまた次回にお話をお聴きしたいと思います。最近寒くなってきましたので、お身体には気をつけてお過ごしください。本日はこれでご相談を終了したいと思います。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -478,7 +509,8 @@
       "role": "counselor",
       "time": "2024-01-20T16:02:30",
       "utterance": "（お疲れ様でした。ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

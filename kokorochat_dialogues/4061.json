@@ -4,13 +4,15 @@
       "role": "counselor",
       "time": "2022-09-30T10:21:04",
       "utterance": "（本日はよろしくお願い致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T10:22:30",
       "utterance": "（時間になりましたら始めさせて頂きます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -22,7 +24,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:30:05",
       "utterance": "こんにちは、相談員です。答えられる範囲で構いませんので、年齢、性別、相談内容を教えて頂けますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:32:15",
       "utterance": "大切なお話をお伝え頂きありがとうございます。借金は息子さんご本人のものですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:32:56",
       "utterance": "息子さんに借金があり、仕事も解雇になったので、ご心配なさっているということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:33:18",
       "utterance": "差支えなければ、解雇された経緯など教えて頂けますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:35:03",
       "utterance": "ちょっと事情とはどのような事情でしょうか？答えられる範囲で構いません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +89,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:36:10",
       "utterance": "女性関係というと、どのような内容か詳しくお伺いできますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:37:19",
       "utterance": "わかりました。女性関係が発覚して解雇ということ、皆さんにも知られてしまったとのようにお見受けしましたが、、今までにもこういったことがあったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:37:52",
       "utterance": "こういったことは初めてだったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:38:46",
       "utterance": "相談者様は、息子さんのことをご心配なさっているとお見受けしましたが、どのようなところを心配していらっしゃいますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,19 +141,22 @@
       "role": "counselor",
       "time": "2022-09-30T10:39:12",
       "utterance": "一番気になるところや、話せるところでお伝え頂けると幸いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T10:39:22",
       "utterance": "これからの将来のことですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T10:39:33",
       "utterance": "例えばどのようなことが心配ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +168,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:40:53",
       "utterance": "はい。仕事には未だつかれていない状況でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,7 +181,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:41:28",
       "utterance": "今息子さんは再就職のご準備や行動など、実際になにかされているところでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,13 +194,15 @@
       "role": "counselor",
       "time": "2022-09-30T10:42:51",
       "utterance": "今現状ではどのような生活をなさっているのでしょうか？お金がないとなると、食事のほうなど。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T10:43:16",
       "utterance": "生活費のほうも心配な様子がうかがえます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -196,7 +214,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:44:29",
       "utterance": "そうなんですね。日雇いでお仕事をされて、生活費は少しは賄えていらっしゃるということでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -208,7 +227,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:44:57",
       "utterance": "その中で息子さん自身は再就職についてどのようにお考えか、相談者様からどう見えますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +240,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:46:39",
       "utterance": "はい。息子さんが落ち込んでいらっしゃり生活が乱れている、、ということですね。腹が立つのは、相談者様のお気持ちですか？それとも息子様の？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -232,13 +253,15 @@
       "role": "counselor",
       "time": "2022-09-30T10:47:26",
       "utterance": "教えてくださってありがとうございます。腹が立つのは、生活が乱れていることですか？それとも別でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T10:47:37",
       "utterance": "具体的にどのようなことに腹が立つが教えて頂けると幸いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,7 +273,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:49:24",
       "utterance": "お掃除などもままならない状況ということでしょうか・・一緒にご生活なさっている状況でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -262,13 +286,15 @@
       "role": "counselor",
       "time": "2022-09-30T10:50:13",
       "utterance": "そうなんですね。一緒に暮らしているとなると、そのような感情がたびたび襲ってきても無理はないですね。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T10:50:37",
       "utterance": "お掃除もままならない状況で相談者様が、生活のお世話をなさっているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -280,13 +306,15 @@
       "role": "counselor",
       "time": "2022-09-30T10:51:52",
       "utterance": "はい。大人の男性の身の回りの世話をなさらなければならない状況というのは、相談者様のご負担はかなり大きいものと感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T10:53:11",
       "utterance": "今、相談者様自身のご生活のほうはいかがですか？きちんと眠れたり、お食事をとれたりなど、していらっしゃるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -298,7 +326,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:55:41",
       "utterance": "はい。息子さんの乱れた生活状況というよりも、借金を早く返せるかという方のご心配が大きいということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -310,13 +339,15 @@
       "role": "counselor",
       "time": "2022-09-30T10:57:07",
       "utterance": "差支えなければ、借金はどちらからお借りになったのでしょうか？他人様のご迷惑とお聞きしたので、人からお借りしたのかなとも、想像したのですが。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T10:57:19",
       "utterance": "立ち入った話になりすぎていましたら申し訳ありません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -328,7 +359,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:58:40",
       "utterance": "なるほど。。。お察ししました。。相談者様はご友人への返済がなされていないことで迷惑がかかると思っていらっしゃるのですね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -340,7 +372,8 @@
       "role": "counselor",
       "time": "2022-09-30T10:59:05",
       "utterance": "その点について、息子さんはどう捉えていらっしゃるでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -352,19 +385,22 @@
       "role": "counselor",
       "time": "2022-09-30T10:59:38",
       "utterance": "はい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:00:12",
       "utterance": "その上で、日雇いでもいいのでという思いで、少しでも頑張ろうと、頑張っていらっしゃるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:00:24",
       "utterance": "頑張ろうが重複してしまいました。すみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -376,7 +412,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:02:02",
       "utterance": "はい。今回の解雇の件があってからそのような状況ということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -388,7 +425,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:02:52",
       "utterance": "息子さんはご友人など、精神面で相談や吐き出す方が誰かいらっしゃったりする状況でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -400,7 +438,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:04:23",
       "utterance": "そうですね。。すべて把握はできかねますよね。想像の域なのですが、今息子様は誰にも精神的面を相談できずに、精神的に追い詰められている状況なのかと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -412,7 +451,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:05:37",
       "utterance": "はい。。。ですので、再就職する能力がないというわけではなく、今の追い詰められた精神状態がそうさせているのだと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -424,13 +464,15 @@
       "role": "counselor",
       "time": "2022-09-30T11:06:37",
       "utterance": "お金の話ではなく、心の面のご負担を誰かに少しでも話すことができれば。。。息子さんも毎日を少しでも楽な気持ちで過ごせるような気がしたのですが。。いかがでしょうか。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:06:56",
       "utterance": "それは、相談者様ではなく、第三者のお友達など、、、誰か、、が良いのかなと感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -448,13 +490,15 @@
       "role": "counselor",
       "time": "2022-09-30T11:07:26",
       "utterance": "はい。。。行き詰った状況で、息抜きもできないとなると、冷静な判断ができないこともあると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:08:11",
       "utterance": "家族とは違う第三者と話すことで、少しは息抜きもできるのかと感じますが。息子さんにたまには友達に会ってお茶でもして、息抜きをしてくればなど、お声をかけるなど。。。促すことはどうでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -466,7 +510,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:08:32",
       "utterance": "はい。わかりますが、の続きお聞きしますのでどうぞお話しください。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -478,7 +523,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:10:40",
       "utterance": "はい。。お友達に会うなども難しそうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -490,7 +536,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:12:21",
       "utterance": "複数のお友達からお金を借りている、ということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -502,13 +549,15 @@
       "role": "counselor",
       "time": "2022-09-30T11:14:27",
       "utterance": "なるほど。。。お伝えくださりありがとうございます。日雇いのお仕事をくれているお友達はどうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:14:45",
       "utterance": "よく会ったり、話したりなど交流はありそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -520,7 +569,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:16:06",
       "utterance": "はい。日雇いのお仕事を紹介してくれている関係性なので、もしかしたら息子さんとは近しい仲なのかと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -532,7 +582,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:17:27",
       "utterance": "２００万も借りたとは、その日雇いのお仕事をくれているお友達からお借りになっているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -544,13 +595,15 @@
       "role": "counselor",
       "time": "2022-09-30T11:20:20",
       "utterance": "今までのお話をお伺いしていると、気力がないながらにも、息子さんは日雇いには行かれて、生活はなさっているとのことですので、精神的にお辛いながらも、なんとかしようとは思っていらっしゃる様子がうかがえました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:21:24",
       "utterance": "また、日雇いを紹介してくれるなど、ご友人もいらっしゃるということなので、そのご友人のサポートも借りながら、まずは日雇いで少しずつ稼いで、生活リズムを取り戻していくことが先々へ繋がることになるかと感じたのですが、いかがでしょうか・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -562,31 +615,36 @@
       "role": "counselor",
       "time": "2022-09-30T11:22:47",
       "utterance": "はい。自信を失っているなどもあるかもしれませんので。。。まずは今の状況より落ち込まないように、という目標設定ぐらいでもいいのかなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:23:26",
       "utterance": "相談者様がすべてフォローするのは難しいと思いますので、可能であれば、お仕事を紹介してくれているご友人ともお話できれば、いいのかなとも感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:25:25",
       "utterance": "それと、息子さんのすべてを相談者様が抱え込みすぎないようにお過ごしになるといいのかなとも思いました。。。矢継ぎ早にすみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:28:03",
       "utterance": "そろそろ終了のお時間が近づいて参りました。ここまで話してみていかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:29:36",
       "utterance": "（時間ギリギリになってしまいました。。。すみません。そろそろ終了の方向へ向かわせて頂きます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -598,13 +656,15 @@
       "role": "counselor",
       "time": "2022-09-30T11:30:57",
       "utterance": "そうですね。。。相談者様の置かれている状況、一筋縄ではいかないことも認識致しました。今後フォローできる要素が他にはないかも私自身も考えてみたいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:31:28",
       "utterance": "すぐに気持ちが追いつくことも難しいと思います。こちらのほうでお話の続きをいつでもお聞きできますので、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -616,7 +676,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:31:43",
       "utterance": "またご希望があれば、こちらにいらしていただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -628,19 +689,22 @@
       "role": "counselor",
       "time": "2022-09-30T11:32:12",
       "utterance": "本日はご相談いただきありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:32:30",
       "utterance": "それでは終了させて頂きます。失礼致します。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-09-30T11:32:56",
       "utterance": "（時間が過ぎてしまいすみませんでした・・・貴重なお時間ありがとうございました！終了でよろしいでしょうか）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -658,7 +722,8 @@
       "role": "counselor",
       "time": "2022-09-30T11:33:22",
       "utterance": "（何かありましたら、評価のコメントのほうでお伝えくださいませ。ありがとうございました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Suggest"
     }
   ],
   "topic": {

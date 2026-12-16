@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-08-02T20:52:24",
       "utterance": "（こんばんは。入室しました。本日はよろしくお願いします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-08-02T20:55:05",
       "utterance": "わざわざありがとうございます。特にありませんので、お任せします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2023-08-02T20:57:23",
       "utterance": "（お時間になったら再度メッセージをお送りして、はじめさせて頂きますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:00:13",
       "utterance": "こんばんは、相談員です。はじめに年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:02:46",
       "utterance": "教えて頂きありがとうございます。お話しやすいところからで大丈夫なので詳しくお話聞かせていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +81,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:06:28",
       "utterance": "自傷行為をしないように頑張っていらっしゃるんですね。頑張っているけどやめられないのはとても辛いですよね…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:07:46",
       "utterance": "今は退院してご自宅にいらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,13 +107,15 @@
       "role": "counselor",
       "time": "2023-08-02T21:09:42",
       "utterance": "相談者様の状況を理解したいので、いくつかご質問させてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:10:00",
       "utterance": "答えたくないことがあれば、答えなくて大丈夫です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -118,7 +127,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:10:35",
       "utterance": "ありがとうございます。今はご家族と一緒に暮らしていらっしゃるのですか？それともお一人暮らしですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +140,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:12:07",
       "utterance": "そうなのですね。一人暮らしは長いのですか？一人で身の回りのことをやるのは大変ではありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,13 +153,15 @@
       "role": "counselor",
       "time": "2023-08-02T21:14:59",
       "utterance": "ご家族が近くにいらっしゃるんですね。自傷行為がやめられないと相談してくださったと思うのですが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:17:16",
       "utterance": "それくらい辛くてしんどい状況なんですね…。自傷行為をしてしまうときは、何かきっかけや原因がありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +179,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:19:46",
       "utterance": "そうなんですね。他の人と一緒にいるときはしたい気持ちにならないのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,7 +192,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:21:28",
       "utterance": "頑張ってしないようにしているわけではないんですね。他の人と一緒だとそういう気持ちにならないのはなぜなんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,13 +205,15 @@
       "role": "counselor",
       "time": "2023-08-02T21:24:58",
       "utterance": "大丈夫ですよ。やめようと思っていてもなかなか難しいと思うのですが人と一緒だとしたい気持ちにならないというのはしないことに近付く何かヒントになるかなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:25:51",
       "utterance": "一人でいるより誰かと一緒にいるときの方が気持ちが楽だったり、楽しかったり、寂しくないようなことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,7 +225,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:27:54",
       "utterance": "そうなんですね。一緒にいて楽しいと思えるご友人がいらっしゃるのは素晴らしいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -220,7 +238,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:29:19",
       "utterance": "一人で過ごすときは、ご自宅で過ごすことが多いですか？またどのような気持ちで過ごすことが多いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +257,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:33:47",
       "utterance": "相談者様が普段どんな風に過ごされているのか教えて頂きありがとうございます。気持ちに波があるという感じなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -250,7 +270,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:35:19",
       "utterance": "気分が沈んだ状況で過ごすのは、気持ちがしんどいですよね。出来れば楽しい気持ちで過ごせたらいいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -262,13 +283,15 @@
       "role": "counselor",
       "time": "2023-08-02T21:38:44",
       "utterance": "ダメではないですが、本人が一番辛いと思うので相談者様のことが心配です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:39:22",
       "utterance": "迷惑をかけるとあったのですがやはりご家族やご友人は心配していらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -286,7 +309,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:41:18",
       "utterance": "そういったお気持ちになるのですね。なぜ安心するのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -298,13 +322,15 @@
       "role": "counselor",
       "time": "2023-08-02T21:43:14",
       "utterance": "そんな風にお思いになるのですね。嫌われたくないと思うのは、ご家族やご友人が大切な存在だからなのかなと思いました。そしてきっとご家族やご友人も相談者様のことを同じように大切に思っていらっしゃるのではないかと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:43:57",
       "utterance": "病院の環境に安心するということなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -328,13 +354,15 @@
       "role": "counselor",
       "time": "2023-08-02T21:47:22",
       "utterance": "入退院を繰り返しているとおっしゃっていたけどご家族やご友人が変わらず相談者様のそばにいらっしゃることが、大切に思ってくれている証だと相談員は思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:48:54",
       "utterance": "病院を出ると、誰かとずっと一緒は難しいかもしれないけれど誰かがいる環境は相談者様にとって安心できる良い環境なのかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -358,19 +386,22 @@
       "role": "counselor",
       "time": "2023-08-02T21:50:49",
       "utterance": "愛想つかされないか、嫌われないか心配なんですね。そんなことはないと思いますが相談者様ことが大事だからこそきっとすごく心配すると思います…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:52:38",
       "utterance": "どうすればいいのか分からないですよね…何かできることがないか一緒に考えていきたいと思っています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:52:43",
       "utterance": "良い時はいいというのはどういうことでしょう？もう少し具体的に教えてもらえますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -388,13 +419,15 @@
       "role": "counselor",
       "time": "2023-08-02T21:56:04",
       "utterance": "人は鏡という言葉がありますが本当に嫌われていたら、相談者様ご自身も家族に嫌われているとか見捨てられていると感じるのではないかと思いました。嫌われたくないと思うのは、それだけ周りの人が自分のことを大切にしてくれていて、自分もその人たちを大切にしたいからこそ出てくる気持ちなのかなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T21:57:10",
       "utterance": "気楽で楽しいのは、一人暮らしの特権ですよね。グループホームでの生活には不安があるのですね。実家に帰れないのは何か理由があるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -412,7 +445,8 @@
       "role": "counselor",
       "time": "2023-08-02T21:59:02",
       "utterance": "相談員が感じたことなので、相談者様が同じように考えたり、感じていないは普通のことですよ。そんな考えもあるんだなと思って頂ければ結構ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -424,19 +458,22 @@
       "role": "counselor",
       "time": "2023-08-02T22:00:14",
       "utterance": "そういう考えもあるんだなと思って頂いて結構ですよ。皆いろんな考えがあると思うので。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T22:00:59",
       "utterance": "そういった状況なのですね。お母様の一緒に住むことを望んでいないというのは直接そういったお話しがあったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T22:01:42",
       "utterance": "（相談の途中ですみません。そろそろ終了のお時間が近づいてきました。よろしければまた次回、今日のお話の続きをさせてもらえたらと思うのですが、いかがでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -448,13 +485,15 @@
       "role": "counselor",
       "time": "2023-08-02T22:03:33",
       "utterance": "今日は大事なお話を聞かせて頂いてありがとうございました。最後途中になってしまったご家族のお話や、相談者様の今後希望する生活についてもぜひお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T22:03:56",
       "utterance": "それでは相談を終了させて頂いてもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -466,19 +505,22 @@
       "role": "counselor",
       "time": "2023-08-02T22:05:14",
       "utterance": "今日は相談に来てくださってありがとうございました。それでは相談を終了させて頂きます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T22:05:24",
       "utterance": "（こちらこそありがとうございました！とても難しかったですが、大変勉強になりました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-08-02T22:06:17",
       "utterance": "（評価からぜひアドバイス頂けますと幸いです。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

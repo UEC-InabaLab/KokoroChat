@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-06-03T12:55:55",
       "utterance": "（こんにちは。今日はよろしくお願い致します。時間になりましたら始めさせて頂きます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:00:04",
       "utterance": "こんにちは。今日はご相談頂きありがとうございます。まず、ご年齢と性別を教えて頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2022-06-03T13:01:45",
       "utterance": "教えて下さりありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2022-06-03T13:02:04",
       "utterance": "では、本日のご相談内容を教えて頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,13 +50,15 @@
       "role": "counselor",
       "time": "2022-06-03T13:05:26",
       "utterance": "そのようにお感じなのですね。それではご一緒に考えていきたいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-06-03T13:06:06",
       "utterance": "人を怖いとお感じなるというは、具体的にどんな場面でそうお感じになられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:09:48",
       "utterance": "そうお感じになられるのですね。自分が話しかけた後に、話が途切れてしまったりすと、どうしたんだろう考えてしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -76,13 +83,15 @@
       "role": "counselor",
       "time": "2022-06-03T13:12:24",
       "utterance": "そうなんですね。そうなると、確かにとても不安になりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-06-03T13:13:15",
       "utterance": "そういう事はよくあるんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,13 +103,15 @@
       "role": "counselor",
       "time": "2022-06-03T13:15:35",
       "utterance": "そうなのですね。自分が悪いと考えてしまうことが多いのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-06-03T13:16:23",
       "utterance": "それは、ずいぶん昔からそういう考え方なのですか？それとも最近になってからですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,7 +129,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:19:23",
       "utterance": "そうだったんですね。そういうお考えで生きて来られて、おつらくなかったですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +142,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:24:14",
       "utterance": "そうなんですね。「自分が悪い事をしたのではないか」と考えてしまった時に、原因が分からない事も多いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +155,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:28:04",
       "utterance": "相談者さんのお気持ち分かるような気がします。私も同じような考えをしていて苦しんだ経験がありますので。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -154,7 +168,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:30:06",
       "utterance": "まだ完全には解決はできていないというのが正直なところなのですが…私の場合は、人を意識し過ぎていたように感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -166,7 +181,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:32:52",
       "utterance": "人はそんなに私のことなど意識していなかったというか、そんなに深く考えていないという感じでした。私だけが過剰に人を意識していました。その思考を止めたくて少しずつ練習していったという感じです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -178,7 +194,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:39:44",
       "utterance": "私の話ばかりして申し訳ありませんが、頭の中で考えているとモヤモヤしてしまって落ち着かないので、自分の思考を紙に書いて整理してみるようにしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:41:48",
       "utterance": "「本当に私は悪い事をして相手に嫌な想いをさせたのか？」「本当にそうなのか？」「根拠は？」みたいな感じてどんどん書いていきました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -202,13 +220,15 @@
       "role": "counselor",
       "time": "2022-06-03T13:45:35",
       "utterance": "はい。相手に何か言われた訳じゃないし、結局自分の思い過ごしだったという経験を何度もしました。時には、気になってどうしようもなく人に聞いたりしました。そしたら何も考えてなかったと言われたこともありましたよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-06-03T13:46:08",
       "utterance": "私の話ばかりですみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -220,7 +240,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:48:15",
       "utterance": "相談者さんも、やってみたらできそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:52:01",
       "utterance": "たぶん相談者さんは、人のことをすごく大事にされる方なのではないかなと思いました。すごくお優しい方なんだろうと思います。だからこそ人のことを意識してしまうのではないかと。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -250,13 +272,15 @@
       "role": "counselor",
       "time": "2022-06-03T13:54:40",
       "utterance": "そうお感じなのですね。でも私は、弱いというのではなく、他者よりアンテナが敏感なのではないかなと思います。決して弱くはないと思う。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-06-03T13:55:03",
       "utterance": "そろそろお時間ですが、他に何かお話になりたいことはありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +298,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:57:22",
       "utterance": "こちらこそありがとうございました。何か話がしたくなったり、お悩みができた際は遠慮なくご相談下さい。女性のスタッフもおりますので。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -286,7 +311,8 @@
       "role": "counselor",
       "time": "2022-06-03T13:58:47",
       "utterance": "こちらこそありがとうございました。それではこれで終わりにさせて頂きます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",

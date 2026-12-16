@@ -16,13 +16,15 @@
       "role": "counselor",
       "time": "2023-11-14T18:51:27",
       "utterance": "(こんばんは。こちらこそ19時からよろしくお願いいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-11-14T18:52:28",
       "utterance": "（ありがとうございます。希望のケースは特にはございません、お任せします。よろしくお願いします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -34,7 +36,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:00:11",
       "utterance": "こんばんは。相談員です。本日ご相談にお越しいただきありがとうございます。まず、差し支えなければ、性別と年齢を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +49,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:01:07",
       "utterance": "ありがとうございます。それでは、本日のご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +62,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:03:13",
       "utterance": "お答えいただき、ありがとうございます。「自分を大切にするということ」がわからないのですね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:05:14",
       "utterance": "なるほど、相談者さんはどういったきっかけで、そのような考え方をするようになったのか、教えていただいてよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:08:05",
       "utterance": "そうなんですね。「自分を大切にする」ということについて一緒に考えていきましょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:11:29",
       "utterance": "他人に対してもそのような言葉をかけることに対して、何か思うきっかけがあったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +120,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:16:12",
       "utterance": "そのように思うのですね。「何、それ」と思うのは、どのようなお気持ちでしょうか？例えばおかしいと思う？変だと思う？のようなお気持ちですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +139,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:18:24",
       "utterance": "わかりました。一緒に考えていきましょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -142,7 +152,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:20:23",
       "utterance": "相談者さんは自分自身の性格について考えたことありますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +177,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:28:26",
       "utterance": "遅くなり、すいません。自分を大切にすることは、自分の性格や好きなこと、嫌いなことを理解をして、大切にしていくことであると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -190,7 +202,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:30:43",
       "utterance": "わかりずらくてすいません。相談者さん、教えてください。相談者さんは今現在、自分のことは好きですか？嫌いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,7 +221,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:33:50",
       "utterance": "お答えいただき、ありがとうございます。相談者さんは、何として「好き」でも「嫌い」でもないのでしょうか？好きでもあるし、嫌いでもあるということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +240,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:37:50",
       "utterance": "なるほどですね。「自分を大切にする」ということは好きなことは好きに思う。嫌いなことは嫌いに思う。そのことを自分自身で思うだけで大切というのではないでしょうか、、どう思われますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +253,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:42:14",
       "utterance": "はい、どのように思われますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +272,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:46:08",
       "utterance": "お答えにならずに、申し訳ございません。相談者さんは「自分を大切にすること」がわからないとおっしゃっていますが、身の周りのどなたかに、言われたことがあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -268,7 +285,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:48:43",
       "utterance": "なるほどですね。そのように言われたことがあるのに、その言葉を受け取れないのは、何がひっかかっていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +304,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:51:05",
       "utterance": "いえいえ、理解できないということは、何か違和感に感じるということですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,7 +323,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:55:24",
       "utterance": "なるほどですね。相談者さんは今までずっと頑張ってきたのに、そのように言われると不思議に感じるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -316,7 +336,8 @@
       "role": "counselor",
       "time": "2023-11-14T19:57:25",
       "utterance": "そうなのですね。とても苦しい思いをしているのですね。申し訳ございません。本日はそろそろお時間となります。今日はご相談いただきありがとうございました。今日はお話しされていかがでしたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -328,7 +349,8 @@
       "role": "counselor",
       "time": "2023-11-14T20:00:44",
       "utterance": "ご感想、ありがとうございました。また改めてご相談頂いてもよろしいでしょうか？これで相談を終わりに致します。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -346,7 +368,8 @@
       "role": "counselor",
       "time": "2023-11-14T20:02:58",
       "utterance": "（お疲れさまでした。本日は貴重な時間をありがとうございました。本日私は2回目のカウンセラー役でしたので、まだまだであると実感しております。まだ勉強のみですので、ロールプレイ評価のところには遠慮なく、コメントを頂ければありがたいと思っております。本日はありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

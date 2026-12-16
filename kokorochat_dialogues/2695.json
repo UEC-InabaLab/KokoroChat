@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:21:04",
       "utterance": "（本日はお時間いただきありがとうございます。お時間になりましたら、始めさせていただきます。宜しくお願い致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:30:06",
       "utterance": "こんにちは。相談員です。本日はよろしくお願いします。もしよろしければ、ご年齢（年代でも大丈夫です）と性別を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:30:47",
       "utterance": "ありがとうございます。本日はどうなさいましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,19 +43,22 @@
       "role": "counselor",
       "time": "2021-11-11T13:33:08",
       "utterance": "そう思っているんだね…。大変な中、ご相談にきてくださってありがとうございます。もう少し詳しくお話を伺いたいのですが、お話聞かせていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-11-11T13:33:21",
       "utterance": "その前に…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2021-11-11T13:34:17",
       "utterance": "少なくとも私はこうしてお話をしにきてくれたこと、とてもうれしく思っています。気持ちが少しでも軽くなるよう、一緒に考えさせてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:35:08",
       "utterance": "ありがとう。１４歳ということは中学生かな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:35:56",
       "utterance": "そうなんだね。学校で何かあったのかな？それともほかのお友達かな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +96,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:38:56",
       "utterance": "そうなんだね。ご両親と病院にいったんだね。病院にいくことになったのは、ご両親の意向なのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:40:49",
       "utterance": "そっか…無理やりだったんだね。そのとき、どんな気持ちだったかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:44:02",
       "utterance": "そう思ったんだね…。無理やり連れていかれたりしたら悲しくなっちゃうよね。「行きたくない」ということはご両親にお話ししたのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:45:25",
       "utterance": "そっか、話したんだね。その時、ご両親はどんな反応だったのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:49:40",
       "utterance": "そっか…聞いてくれる感じはなかったんだね。それは悲しいよね。ご両親はいつもどのように接しられますか？優しいですか？今回のようにあまり聞いてもらえない感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,13 +161,15 @@
       "role": "counselor",
       "time": "2021-11-11T13:53:39",
       "utterance": "そう思っているんだね…。ご両親は優しい時もあるんだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-11-11T13:54:31",
       "utterance": "子供が親にイライラをぶつけてしまうことはよくあることだよ。他人よりおとっていると感じるのはどんな場面かな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,7 +187,8 @@
       "role": "counselor",
       "time": "2021-11-11T13:58:22",
       "utterance": "うん、うん。そういうことで思うんだね。忘れ物、私もとっても多かったです。筆箱を何回もなくしてしまったり。中学生ということだけど、学校ではお友達とどうかな？（冒頭ではお友達とのことだと勘違いしてしまい、ごめんなさいね）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +200,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:03:01",
       "utterance": "そっか…学校でも常に気を遣っているんだね。変わっていると思われないか心配になってしまうんだね。こうした辛い気持ちをお話できる人はそばにいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +213,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:05:34",
       "utterance": "そうだったんだね…。そして、相談したら病院にいくことになったんだね。ご両親以外に気持ちに寄り添ってくれそうな人は周りにいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,13 +226,15 @@
       "role": "counselor",
       "time": "2021-11-11T14:07:20",
       "utterance": "そっか…。でも、今日はこうして勇気を出してお話きてくれたんだね。本当にありがとう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-11-11T14:07:40",
       "utterance": "今日は皆んな私の事が嫌いって思っているような気がして辛いという気持ちをお話にきてもらったと思うんだけど、相談者さんの中で、どうなったらそのキモチが楽になるかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:11:54",
       "utterance": "そっか…。一番理解してほしいご両親にお話しを聞いてもらえなかったのも悲しいし、無理やり病院に…というのも辛いよね。とてもお辛いお気持ちだと思うので、誰か力になってもらえる人がいたらいいな、と思うのですがどうかな？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:16:14",
       "utterance": "ありがとう。もちろん、ここでもおちからになれたら、とも思っていますからね。ただ、すぐ近くにちからになってくれる人がいたらより心強いのかなっと思いました。通っている学校にスクールカウンセラーは学校にいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:18:58",
       "utterance": "ご両親は既にお話をされたんだね。相談者さんから直接話してみるというのはどうかな、と思ったんだけど‥どう思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,7 +285,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:22:10",
       "utterance": "そっか…そう感じるんだね。スクールカウンセラーはプロなので、きっとご両親が何を話されたとしてもお話を聞いてくれるような気がするのだけど、あまり気が進まないかな…？守秘義務があるので、もちろんご両親に話してほしくないときは秘密にしてくれますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,13 +298,15 @@
       "role": "counselor",
       "time": "2021-11-11T14:33:27",
       "utterance": "そっか‥先生にいうのも勇気がいるよね。担任の先生は話を聞いてくれそうな感じかな？話がしにくいかんじかな？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-11-11T14:34:45",
       "utterance": "（返信が遅くなってごめんね、お返事を待っていまっていました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -292,7 +318,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:35:30",
       "utterance": "そっか…そう思うんだね。電話相談や対面カウンセリングも行っているんだけど‥どれはどうかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,7 +331,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:35:53",
       "utterance": "もちろんこのLINEでも大丈夫です。お話がしやすい方法で今後も私とお話をしていってもらえたら嬉しいな、と思うんだけど…どう思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +344,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:38:37",
       "utterance": "ありがとう。とっても嬉しいです。後ほどご紹介させてくださいね。病院で診断をされたということなんだけど、その子の「個性」という見方もできると思います。いる環境にあっていれば輝くものだと思うんです。ひとはロボットではないし、全く同じカタチではなくで、違うからこそ素晴らしいと思うんだ。少なくとも私はこれからも相談者さんとお話がしたいし、お会いしたいと思っています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -328,7 +357,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:40:23",
       "utterance": "辛くなったら、いつでも相談にいらしてくださいね。ここでいつでも待っています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -340,7 +370,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:41:02",
       "utterance": "本日はこちらで終了とさせていただこうと思いますが、よかったかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -352,7 +383,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:42:34",
       "utterance": "では、これで終了させていただきますね。またお話できるのを楽しみにしています。対面カウンセリング、電話相談については追ってご連絡しますね。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -364,7 +396,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:43:08",
       "utterance": "（貴重なお時間ありがとうございました。もしよろしければ、評価のコメントに率直なご感想をいただけますと嬉しいです。今後の参考にしたいと思います。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -376,7 +409,8 @@
       "role": "counselor",
       "time": "2021-11-11T14:44:16",
       "utterance": "（本日カウンセラー役二回目で緊張しておりましたが、大変勉強になりました。ありがとうございました。これで失礼いたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

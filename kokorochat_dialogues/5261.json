@@ -10,13 +10,15 @@
       "role": "counselor",
       "time": "2023-06-12T19:56:26",
       "utterance": "(こんばんは　本日はよろしくお願いします　お時間になりましたら始めさせていただきます)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T20:00:04",
       "utterance": "こんばんは　相談員です　はじめに年齢、性別、相談したい内容を教えてください",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,13 +48,15 @@
       "role": "counselor",
       "time": "2023-06-12T20:05:45",
       "utterance": "教えていただきありがとうございます",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T20:06:33",
       "utterance": "お医者さまには、他にどんなことを言われましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +68,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:10:06",
       "utterance": "そう言われたのですねお父様のアルコール依存気味になったのは、退職されたのがきっかけでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +81,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:13:02",
       "utterance": "そうだったのですね、、一日中お酒を飲んでるのを見ると不安になってきますよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:13:57",
       "utterance": "今はお父様は、お医者さまからお酒をやめるよう言われてからは、どんなご様子ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:16:29",
       "utterance": "そうだったのですね、それではあなたが本当に心配になるのは当然なことだと思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -112,7 +120,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:18:33",
       "utterance": "お医者さまからは、お酒をやめることに何かアドバイスなどは言ってませんでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:20:25",
       "utterance": "そうだったのですねそれだと、やめてほしくてもどうやればいいか分からないですよね…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,13 +146,15 @@
       "role": "counselor",
       "time": "2023-06-12T20:21:49",
       "utterance": "そんな中あなたは、今までなんとかお酒を辞めさせようと努力されてきたのですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T20:22:16",
       "utterance": "父親想いの素敵な娘さまだと思いました",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -160,7 +172,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:25:20",
       "utterance": "アルコール依存は、自分の意思ではどうしても抑えられないこともあります、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -172,7 +185,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:26:54",
       "utterance": "なので、無理やり禁酒させるなどの強行手段はあまり良くはないと思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -184,7 +198,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:27:35",
       "utterance": "1番は専門的な医療施設で治療を行うことがよろしいかと思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -196,13 +211,15 @@
       "role": "counselor",
       "time": "2023-06-12T20:28:59",
       "utterance": "ただ、アルコール依存症治療を開始するうえで、お父さまが依存症であることを否認して自分の症状を認めず専門医療機関への受診を拒否する可能性も考えられます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T20:29:31",
       "utterance": "そうなんですね行き違いになりまして申し訳ありません",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -220,13 +237,15 @@
       "role": "counselor",
       "time": "2023-06-12T20:31:47",
       "utterance": "はい、アルコール依存は「否認の病」と呼ばれるくらい、患者さん自身がアルコール依存症ということ自体を認めたがらないと言われておりますので、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T20:32:13",
       "utterance": "もしかすると、お父さまもそうである可能性も考えられます",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -238,7 +257,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:33:53",
       "utterance": "なので、まずはどうやったらお父さまを医療施設へ導くことができるのかについて一緒に考えていければと思っておりますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -250,13 +270,15 @@
       "role": "counselor",
       "time": "2023-06-12T20:34:20",
       "utterance": "こちらこそよろしくお願いします",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T20:35:45",
       "utterance": "まずは、強制的、高圧的な態度で臨んだりしないということがお父さまを医療施設へ導くためにはポイントとなります。そこらへんは普段はどんな感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +308,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:39:13",
       "utterance": "ええ、そうだったんですね冷静に質問をすることができたのですねお父さまも理解はされているのですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -304,7 +327,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:42:15",
       "utterance": "そう思われるのですねちなみにお父さまが毎日飲んでて何かお母様やあなたに危害を加えたりはないですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -316,7 +340,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:44:24",
       "utterance": "そうだったのですねひとまず安心しました",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -328,7 +353,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:45:18",
       "utterance": "あなたは、お父さまの思いを尊重したいとおっしゃいましたが、もし本心をお父さまに言うとしたらどんな気持ちがあなたにはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -340,7 +366,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:46:30",
       "utterance": "そう思われるのですね例えばどんなことがありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -358,7 +385,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:48:50",
       "utterance": "そうだったのですねお母様だけに負担をかけ続けるのは、許せなくなるのもごもっともだと思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -370,13 +398,15 @@
       "role": "counselor",
       "time": "2023-06-12T20:50:44",
       "utterance": "そうですよね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T20:51:16",
       "utterance": "お父さまは退職前は家ではどんな感じだったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -388,13 +418,15 @@
       "role": "counselor",
       "time": "2023-06-12T20:52:49",
       "utterance": "そうだったんですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T20:53:55",
       "utterance": "あなたは、ご両親のことを心配することができる素敵な方だと私は感じております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -406,7 +438,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:54:30",
       "utterance": "はい、私には十分その気持ちは伝わっておりますよ！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -418,7 +451,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:56:28",
       "utterance": "お母さまへの気持ちが大きいのですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -430,7 +464,8 @@
       "role": "counselor",
       "time": "2023-06-12T20:59:18",
       "utterance": "私は、母さまの負担を減らすためにも、お父さまを医療施設へ治療するのをおすすめしたいと思います一度専門的な医療施設へ頼ってみませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -442,7 +477,8 @@
       "role": "counselor",
       "time": "2023-06-12T21:01:39",
       "utterance": "ええ、そのするのが一番いいかと思っておりましたので、そう言っていただけて安心しました",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -454,7 +490,8 @@
       "role": "counselor",
       "time": "2023-06-12T21:02:17",
       "utterance": "今後はどうやったら、お父さまを医療施設へ導くことができるのか考えていければと思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -466,7 +503,8 @@
       "role": "counselor",
       "time": "2023-06-12T21:02:59",
       "utterance": "お話のところ申し訳ないのですが、そろそろお時間となってまいりました",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -478,7 +516,8 @@
       "role": "counselor",
       "time": "2023-06-12T21:03:43",
       "utterance": "今日の履歴は残しておきますので、続きをお話しされるときは前回の続きからお聞かせくださいね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -490,7 +529,8 @@
       "role": "counselor",
       "time": "2023-06-12T21:04:40",
       "utterance": "お母さまの負担、あなたの心配な気持ちを少しでも楽にできることを応援しております",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -502,13 +542,15 @@
       "role": "counselor",
       "time": "2023-06-12T21:04:57",
       "utterance": "本日はお話しくださりありがとうございました",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T21:05:19",
       "utterance": "それでは本日は以上とさせていただきます",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -520,7 +562,8 @@
       "role": "counselor",
       "time": "2023-06-12T21:06:11",
       "utterance": "(お疲れさまでした本日はありがとうございましたお時間ある時に評価をお願いいたします)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

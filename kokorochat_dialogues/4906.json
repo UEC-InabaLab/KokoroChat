@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-04-19T10:51:28",
       "utterance": "（こんにちは。本日はよろしくお願いします。時間になりましたら開始させていただきますので、それまでお待ちくださいませ。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:00:11",
       "utterance": "あらためて。本日は相談にお越し下さりありがとうございます。相談員です。ではまずはじめに性別とご年齢、本日の相談内容についてお伺いできますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +42,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:03:05",
       "utterance": "学校に行きたくないのですね。もう少し詳しくお話し聞かせていただいてもよいですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +67,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:04:26",
       "utterance": "（すみません。LINECOの受信機能が大変遅く、相談者様からのメッセージの確認がとても遅い状況となっています。申し訳ございません）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -76,7 +80,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:05:07",
       "utterance": "うんうん。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -100,7 +105,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:07:02",
       "utterance": "そうなのですね。コロナがだいぶ緩和されてきたとはいえ、まだまだ心配ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -124,7 +130,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:08:35",
       "utterance": "ちなみにクラスのお友達などは、どんな感じですか？マスクは外している人多いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +161,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:10:40",
       "utterance": "そうなのですね。相談者さんにとって、マスクを外すということが嫌だなーと思い、お気持ちの理由は、コロナ感染の心配でないとすると、どんなところが心配なのですか？教えていただいていいですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,7 +180,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:12:24",
       "utterance": "なるほど。そうですよね。だって、これまでマスクが当たり前だったものが、基本外すなんてなると、それ自体、抵抗ありますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -184,7 +193,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:14:50",
       "utterance": "でも、マスクのつける、つけないは最後は本人の判断とい状況でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,7 +218,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:17:53",
       "utterance": "確か、5類になったら、、というやつですよね。でもそれも曖昧で、基本は本人意思とさせてもらいたいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -226,7 +237,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:19:58",
       "utterance": "この時期は確かに花粉症もありますし、コロナだって、私は決して油断できない状況が続いていると思っています。でも何より、マスクが基本でコミュニケーションとっていたのをこれからは外すとなると、なんか恥ずかしいというか、やっぱり抵抗ありますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,7 +256,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:21:45",
       "utterance": "仲の良い、お友達なんかはどんなこと言ってますか？やっぱり外したくないとか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,13 +275,15 @@
       "role": "counselor",
       "time": "2023-04-19T11:23:45",
       "utterance": "なるほど。でもそういう声多いと思ってます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-04-19T11:25:12",
       "utterance": "ちなみに私の娘は高校2年生なのですが、やっぱりマスク外すの絶対嫌だっていつも言ってます。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -286,7 +301,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:26:41",
       "utterance": "相談者さんと同じで、見られたくない、というのと、マスクが基本になっているので、違和感あるって言ってます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -304,7 +320,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:28:06",
       "utterance": "そぼくな、、地味な感じの子ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -316,7 +333,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:29:07",
       "utterance": "でも、割とよく話などしてくれて明るい子何で、性格美人かもしれません。親ばかですね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -334,7 +352,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:30:17",
       "utterance": "いえいえ、何か私が照れてきました（笑）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -346,7 +365,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:34:14",
       "utterance": "個人的には、このマスク問題は、個人の意思が尊重されるべきで、100％みんなが同じようにするなんて、ありえないと思っています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -382,7 +402,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:37:42",
       "utterance": "そうなんですね、、、なんか納得いかないですね。仕方がないとはいえ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -406,7 +427,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:39:38",
       "utterance": "確かに。いままで見たことなかった人の顔が見れるとなんか嬉しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -418,7 +440,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:41:37",
       "utterance": "うん！空気読めるっていうところ、すごく分かる気がします。表現するのは難しいですが、顔の表情だけでも、、色々分かりますもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -436,7 +459,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:45:26",
       "utterance": "あー、そういうのわかる。大人の世界でも一緒ですよ。強面のおじさんが、実はハンサムな方で、実はいい人じゃんって感じるようになった人もいますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -448,7 +472,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:47:05",
       "utterance": "こうやって考えてみると、新しい発見やら嬉しさやら、マスクを外すメリットもなくはないですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -472,7 +497,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:48:57",
       "utterance": "少しづつ、外すことになれてくると、いつのまにか、外すのが基本になってくるのかなって思ったりします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -490,7 +516,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:53:15",
       "utterance": "今日はほんとに色々お話しうかがいましたが、少しお気持ちに変化とか出てきましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -514,7 +541,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:56:08",
       "utterance": "なるほど。私は相談者さん自身のお気持ちを大切にされることを一番に考えて良いと思ってますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -526,7 +554,8 @@
       "role": "counselor",
       "time": "2023-04-19T11:59:33",
       "utterance": "個人の考えを尊重してもらえるような学校教育になってもらいたいです。将来的には。今回のマスク問題はそのいいきっかけになるのではと。だって、相談者さんと同じように思う中高生が、いーーっぱいいますからね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -538,7 +567,8 @@
       "role": "counselor",
       "time": "2023-04-19T12:01:14",
       "utterance": "今日はお時間になりましたので、こちらで終了とさせていただければと思いますが、今後もよかったらいつでも相談しにきてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -550,7 +580,8 @@
       "role": "counselor",
       "time": "2023-04-19T12:02:28",
       "utterance": "こちらこそありがとうございました。受信スピードが遅くて、途中噛み合わない返信をしてしまい、本当に申し訳ございませんでした。それでは、今日はこれで終了とさせていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

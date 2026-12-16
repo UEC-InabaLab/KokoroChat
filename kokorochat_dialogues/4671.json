@@ -10,7 +10,8 @@
       "role": "counselor",
       "time": "2023-02-21T19:53:16",
       "utterance": "（本日はどうぞよろしくお願いします。定刻になりましたら、始めさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -22,13 +23,15 @@
       "role": "counselor",
       "time": "2023-02-21T19:53:50",
       "utterance": "（お願いします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-02-21T20:00:11",
       "utterance": "こんばんは、相談員です。始めに、性別・ご年齢・ご相談内容をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:03:15",
       "utterance": "そうなんですね。努力できる人を目指されているとのことですが、どのようなところからそのようなお気持ちになられているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:06:52",
       "utterance": "そうなんですね。仕事が終わってからも試験の勉強ができるぐらい努力できる人になりたいとのことなんですね。とても志を高く持たれているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:09:24",
       "utterance": "そうですよね。勉強しなければ、前に進まないですね。できていないとお感じになられている要因は、今ご自身で何か思い当たることはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:13:32",
       "utterance": "なるほど。仕事後ですので、ゆっくり自分の時間を取ろうとするのはもっともですね。でもあなたは、その時間を勉強に充てようとがんばられている。とても自分自身を大切にされていると感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:16:09",
       "utterance": "そう思われているのですね。頑張っていないとお感じになられているのは、仕事後だらけてしまうことでしょうか？それとも他にもあられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:19:39",
       "utterance": "勉強できていない自分に情けなく思われているのですね。やろうと思っているのに、できないと気持ちが下がるし、なんでできないのだろうと自分を責めてしまうことがありますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:20:21",
       "utterance": "どのように勉強できるのが理想と思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,13 +134,15 @@
       "role": "counselor",
       "time": "2023-02-21T20:23:56",
       "utterance": "大体の人は仕事で疲れ切って、自己研鑽までいあないことが多いのに、さらに自分自身を高めようと頑張られるお気持ちが素晴らしいです。そんな中でもだらだらしてしまう理由は何か考えられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-02-21T20:24:30",
       "utterance": "いあない→いかない　の間違いです。すみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:26:00",
       "utterance": "そう思われるのですね。どのようなところが甘いとお考えですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:28:20",
       "utterance": "ええ、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:30:59",
       "utterance": "本気度が足りないとお考えなんですね。勉強等では、ぎりぎりまでエンジンをかけられない状況は、よくあることですよね。ちなみに、帰宅後の状況は毎日どのような感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +199,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:34:39",
       "utterance": "なるほど。夕食後、自分で思うよりのんびりしすぎてしまうとお感じになられているということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -196,7 +212,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:36:43",
       "utterance": "その時間を勉強の時間に変えていきたいと思われているけれども、なかなかできない自分にいら立ちを感じてしまうのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -208,7 +225,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:38:38",
       "utterance": "どのような考えになると、その時間を短くできそうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +238,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:42:19",
       "utterance": "時間があると思ってしまうとなかなか手がつかないとお考えなのですね。どのぐらいの期間であったら、やり始めると思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,7 +251,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:47:53",
       "utterance": "焦る気持ちでエンジンをかける感じだったのですね。しかし、今回は焦る気持ちでエンジンをかけるのではなく、工夫しようと思われている。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -244,7 +264,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:48:37",
       "utterance": "焦らずにエンジンをかけるには、どのような方法が自分にあっていると思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +277,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:52:07",
       "utterance": "〇〇しなきゃ、～できないも方法の一つであると思います。他に思いつくもの等ありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +290,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:55:34",
       "utterance": "試験までにやることを書き出してみて計画を立てるややる日を決めるや朝にしてみて時間帯を変える等ありますが、ご自身が一番集中しやすいやり方を探してみられるのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -280,7 +303,8 @@
       "role": "counselor",
       "time": "2023-02-21T20:58:23",
       "utterance": "仕事をしながらも自分の人生を豊かにしようと思い実行されようとしている様子が伝わってきて、きっと素敵な人生を歩まれて行かれる方だと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -292,13 +316,15 @@
       "role": "counselor",
       "time": "2023-02-21T20:59:41",
       "utterance": "今まではうまくいかないと感じておられたかもしれませんが、相談までして前に進もうとされていることは、もうすでに今を大切にして行動し、先の未来につながると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-02-21T21:01:02",
       "utterance": "お仕事もされているので、自分の休憩時間とバランスをとりながら、試験に向けてがんばってください。応援しています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -316,7 +342,8 @@
       "role": "counselor",
       "time": "2023-02-21T21:02:02",
       "utterance": "お時間になってしまいましたが、何かお話足りなかったことはありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -328,7 +355,8 @@
       "role": "counselor",
       "time": "2023-02-21T21:02:57",
       "utterance": "また、行き詰ったり、前に進めなくなったりした際にはお越しください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -340,7 +368,8 @@
       "role": "counselor",
       "time": "2023-02-21T21:03:52",
       "utterance": "ありがとうございました。これにて相談終了とさせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -352,7 +381,8 @@
       "role": "counselor",
       "time": "2023-02-21T21:04:35",
       "utterance": "（遅くなってしまいすみません。勉強させていただきました。ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

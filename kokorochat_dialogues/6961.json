@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-06-02T16:52:30",
       "utterance": "こんにちは。時間になりましたら始めさせていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-06-02T16:55:34",
       "utterance": "はい、自殺などの重要な案件はまだ不安がありますので避けたいと思いますが、その他の内容でしたら大丈夫です。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2024-06-02T16:56:05",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T17:00:04",
       "utterance": "こんにちは。こちらは相談員です。はじめに年齢、性別、今日話したいことを教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,13 +50,15 @@
       "role": "counselor",
       "time": "2024-06-02T17:02:12",
       "utterance": "そうですか。話してくれてありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T17:03:12",
       "utterance": "誰かにそのことを言われたりしたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:06:06",
       "utterance": "うんうん。誰かに言われていなくてよかったです。自分の写真を見るのが嫌なんですね。どうしてそう思われるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:07:21",
       "utterance": "そうなんですね。どうして「カッコ悪い」と思われるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +96,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:09:58",
       "utterance": "そうなんですね。私は痩せすぎよりも健康的でいいと思いますが、自分のことって結構気になりますよね。そう思うのには、なにかきっかけになる出来事などがあったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:12:16",
       "utterance": "そうなんですね。自分の写真映りって、気になりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -112,13 +122,15 @@
       "role": "counselor",
       "time": "2024-06-02T17:13:28",
       "utterance": "そうなんですね。写真を撮られるの嫌な時もありますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T17:14:11",
       "utterance": "嫌なのに、どなたかに無理やり撮られるようなことがあったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +142,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:15:50",
       "utterance": "そうなんですね。そういう時はどうしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +155,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:17:59",
       "utterance": "うんうん。いろいろと工夫されているんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -154,13 +168,15 @@
       "role": "counselor",
       "time": "2024-06-02T17:19:12",
       "utterance": "そうですよね。簡単にはうまくいかないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T17:21:33",
       "utterance": "これまでのお話を伺って、ご自分の容姿が気になる。写真にも写りたくないほどと伺いましたが、ご自身でこれからどうしていきたいとお考えですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,7 +188,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:24:01",
       "utterance": "そうなんですね。「嫌じゃないくらい」というのは具体的にどうすれば、よいと思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:27:15",
       "utterance": "そうなんですね。ジムにいったり、マッサージ受けたりされているのですね。自分磨きをされていて素晴らしいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -202,7 +220,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:28:37",
       "utterance": "すみません。全く効果は感じないとのことですが、どのぐらいジムに行ったりされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:32:35",
       "utterance": "いいえ、違いますね。相談者様はどなたからも否定的なことは言われていないということでしたし",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -232,7 +252,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:35:31",
       "utterance": "そうなんですね。ではご自身を嫌でなくなるためにはどうありたいと思われていますか？容姿がすべてではないとは思いますが・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +265,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:36:04",
       "utterance": "健康面では特に不安なことはありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -256,7 +278,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:38:04",
       "utterance": "ご健康とのことで安心しました。過度なダイエットで健康でないということがあるのが心配でしたので安心しました。自分が嫌というのは、どれぐらいそう思われているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -268,7 +291,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:38:56",
       "utterance": "どれくらい前からそう思われているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -280,7 +304,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:42:34",
       "utterance": "社交的な方だったのですね。どうして人前に出るのが嫌になってしまったのですか？なにか変化点というか、容姿に関してなにか変わったことがあったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,7 +329,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:46:22",
       "utterance": "そうなんですね。体形が変わると自信もなくなってしまいますよね。何か太ってしまったのには原因となることがあったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +342,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:48:57",
       "utterance": "そうでなんですね。年齢を重ねると若い時より代謝が悪くなるので、なかなか痩せるのが難しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -328,7 +355,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:50:21",
       "utterance": "ここまで、昔から体系が変わり自分に自信なくなった。自分の写真を見るのも嫌ということでしたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -346,7 +374,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:52:16",
       "utterance": "ご自身でジムに通ったり、いろいろと努力をされている。他の人からも体系を揶揄されることはない。ご自身の健康も保たれているということでしたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -358,7 +387,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:55:32",
       "utterance": "相談者様は、ご自身の容姿に自信を取り戻すために努力をつづけている素晴らしい方だと思います。きっと周りの方にもよい影響を与えていると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -370,7 +400,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:56:39",
       "utterance": "周りにいる方、ご家族など相談者様のことを応援するような方、一緒に寄り添ってくれる方など、相談できるような方はいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -388,7 +419,8 @@
       "role": "counselor",
       "time": "2024-06-02T17:58:17",
       "utterance": "お友達など、お話できる人はいらしゃいませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -412,7 +444,8 @@
       "role": "counselor",
       "time": "2024-06-02T18:00:21",
       "utterance": "大変申し訳ありませんが、本日はまもなくお時間となってしまいました。十分にご相談にのることができず、申し訳ありませんでした。努力を続けているあなたはきっと、自分らしいを取り戻せると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:52:15",
       "utterance": "(こんにちは。本日はどうぞよろしくお願いいたします。お時間になりましたら始めます。どうぞよろしくお願いいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:00:08",
       "utterance": "こんにちは。相談員です。本日はご相談に来て下さり、ありがとうございます。はじめに、年齢、性別、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +36,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:01:45",
       "utterance": "お答えいただき、ありがとうございます。そうなのですね。それはしんどいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -46,7 +49,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:03:15",
       "utterance": "そのように感じているきっかけは、どのようなことが、ありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +62,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:06:03",
       "utterance": "そうだったのですね。子供を育てながら生活をすることに不安を感じているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:08:07",
       "utterance": "お子さんを出産する前までは、苦しい気持ちはあったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,13 +88,15 @@
       "role": "counselor",
       "time": "2024-03-17T11:09:24",
       "utterance": "そうだったのですね。最初にお話しいただいた、「先が見えていない不安」とはどのような不安なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T11:10:00",
       "utterance": "お話しできるところからで、大丈夫なので自由にお話しください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:13:26",
       "utterance": "そうなのですね。体調が本調子にならずに、苦しい気持ちを抱えるのは自然なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -118,13 +127,15 @@
       "role": "counselor",
       "time": "2024-03-17T11:16:43",
       "utterance": "そのような状況で、やる気が出ないし、途方に暮れてしまうのも誰でもそのように感じると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T11:17:17",
       "utterance": "子供がかわいいと思えないと思うのも、子育てが大変だからだと思うのですが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,7 +147,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:19:49",
       "utterance": "そのように感じているのですね。誰にでも初めてのことはわからないことだらけで、焦ったりイラついたりもすると思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:23:20",
       "utterance": "そのように感じているのですね。人それぞれ感じ方は十人十色なので、あなたはあなたの感じ方で良いんですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -166,13 +179,15 @@
       "role": "counselor",
       "time": "2024-03-17T11:25:35",
       "utterance": "そのようにあなたは感じているのですね。今、退院をして生活をされていると思いますが、「一緒に子育てをしていただける人」どなたかいるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T11:25:54",
       "utterance": "例えばパートナーさんや親せきの方やご両親などいると思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,7 +205,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:27:51",
       "utterance": "そうだったのですね。旦那さんは子育てに関しては協力的なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,13 +218,15 @@
       "role": "counselor",
       "time": "2024-03-17T11:29:38",
       "utterance": "そうだったのですね。普段の日常生活に加えて、子育てをほぼ一人でされていると子供がかわいくないと思ったり、楽しく思わなかったりするのは自然なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T11:30:15",
       "utterance": "旦那さんに、子育ての今の状況に関して、ご相談されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,7 +238,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:31:46",
       "utterance": "そうだったのですね。お一人で不安な気持ちを抱えながら子育てをここまでされてきたのですね。それは先が見えなくなるのも当然だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -232,7 +251,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:32:49",
       "utterance": "旦那さんに対して、今はどのようなお気持ちがありますか？（子育てのことだけでなくても自由に話してください）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +264,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:36:37",
       "utterance": "そうなのですね。旦那さん自身のことも考えて、仕事生活を尊重しているのですね。あなたの身体のこと、子育てのことで誰かに頼りながらの生活も一つだと思いますが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -256,7 +277,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:38:12",
       "utterance": "そうだったのですね。それは孤独というものも感じると思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,13 +290,15 @@
       "role": "counselor",
       "time": "2024-03-17T11:41:01",
       "utterance": "そのように感じているのですね。今現在このような状況ですが、、子育てや今の生活に関して、どのようになれば良いとあなたはお考えでしょうか？？（理想や想像でも良いので、お考えをお聴きしたいです）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T11:42:08",
       "utterance": "（ゆっくり考えていただいて大丈夫です。この時間はあなたの時間なのでどうぞじっくり考えて、自由にお話ししてみてください）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -286,7 +310,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:45:00",
       "utterance": "お答えいただき、ありがとうございました。そのように感じているのですね。今は子育てをしているけれども、お仕事をやりたいと感じているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -304,7 +329,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:46:25",
       "utterance": "そのように考えているのですね。仕事は子育て前までされていたのでしょうか？どのようなお仕事でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +342,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:47:20",
       "utterance": "そうだったのですね。もし、今仕事するとしたら、販売業をまたやりたいということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -328,7 +355,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:49:22",
       "utterance": "そうなのですね。何かお仕事をして、自分の身体を動かして、自分の為にも働きたいお気持ちがあるということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -340,7 +368,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:53:29",
       "utterance": "そのように感じているのですね。今まで色々なお話をしていただきましたが、お子さんの2週間検診や１か月検診、また病院からの子育て相談など、色々あると思いますが、一度、ご相談してあなたの考えをお話しするのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -352,7 +381,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:54:52",
       "utterance": "病院の方にお話をされて、どのような応対をされたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -364,13 +394,15 @@
       "role": "counselor",
       "time": "2024-03-17T11:56:01",
       "utterance": "そうだったのですね。それはやるせない気持ちになりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T11:56:24",
       "utterance": "区市町村サービスなどはご相談されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -388,7 +420,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:59:33",
       "utterance": "そうなのですね。色々あなた自身努力をされてきて、先が見えないと不安で悲しい気持ちになるのはもっともだと思います。外に出なくても、横になりながら、携帯電話でメールや相談をして、近所のサービスを受けて第三者を頼るのも一つだと思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -400,7 +433,8 @@
       "role": "counselor",
       "time": "2024-03-17T12:00:37",
       "utterance": "申し訳ございません。もうそろそろお時間が近づいてまいりました。ここまでお話をしてきましたがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,7 +446,8 @@
       "role": "counselor",
       "time": "2024-03-17T12:03:34",
       "utterance": "ありがとうございます。産後の体調もままならないまま、この場所に、勇気ある決断をしてお越しいただき本日はありがとうございました。自分一人で抱えるのではなく、必ず、どなたか第三者で頼れる人はいますので、今は先が見えずに苦しいと思いますが、きっとトンネルの先には光があるように、、あなたにも必ず光があると思います。ぜひ、あなたのペースでゆっくりと光に向かって進んでください。私は応援しております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -424,7 +459,8 @@
       "role": "counselor",
       "time": "2024-03-17T12:04:15",
       "utterance": "これで本日の相談を終了いたします。またいつでもここの相談に来てください。お待ちしております。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -436,7 +472,8 @@
       "role": "counselor",
       "time": "2024-03-17T12:04:58",
       "utterance": "（今日は、ありがとうございました。アドバイスをお願いいたします。このあと、終了の合図をいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-04-11T09:52:11",
       "utterance": "(おはようございます。よろしくお願いいたします。時間になりましたら、始めさせていただきます。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:00:02",
       "utterance": "こんにちは。相談員です。年齢・性別・相談したいことを、教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:01:25",
       "utterance": "教えてくれて、ありがとうございます。娘さんのことですね。どんなことですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2024-04-11T10:08:06",
       "utterance": "そうでしたか。ご心配ですね。今までも、いろいろあったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:09:33",
       "utterance": "昨年夏頃行けなくなったとのこと。何かきっかけなどありましたか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,13 +63,15 @@
       "role": "counselor",
       "time": "2024-04-11T10:13:25",
       "utterance": "そうなのですね。そんな娘さんを、見守ってきたのですね。ご不安もご苦労もあったでしょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:14:05",
       "utterance": "高校生のとき行けなくなったのも、友だち関係が関係していた様子でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,25 +83,29 @@
       "role": "counselor",
       "time": "2024-04-11T10:17:38",
       "utterance": "話してくれないと、よけいに心配が募りますよね。それでも、通信制編入を親子で決断されたのですね。そして、おそらく通信制は居心地がよかった…。アルバイトも経験できたこと、よかったですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:17:47",
       "utterance": "いい決断でしたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:17:59",
       "utterance": "でも…なのですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:19:13",
       "utterance": "今、娘さんのようすを見ていると、あなたにはどんなお気持ちがあるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,13 +117,15 @@
       "role": "counselor",
       "time": "2024-04-11T10:24:25",
       "utterance": "そうなのですね。見守る方は、気が気ではないですよね。焦りもあるでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:25:07",
       "utterance": "サポステに行ってみて、どうお感じになりましたか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +137,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:26:57",
       "utterance": "なるほどです。娘さんは、そのことをご存じではない感じですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,25 +156,29 @@
       "role": "counselor",
       "time": "2024-04-11T10:30:41",
       "utterance": "そうなのですね。あなたから働きかけはするものの…なのですね。少し整理させてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:32:39",
       "utterance": "20歳の娘さん。通信制では楽しく過ごせていたものの、台閣はいきづらくなり、退学を選ぶ。最近は昼まで寝ていることも多く、外出もほとんどしない。夫さんとの折り合いも悪い状況。あなたご自身は、サポステなど、行動をおこしてみているものの、娘さんの反応は芳しくはない。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:33:02",
       "utterance": "というご様子なのですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:33:23",
       "utterance": "ごめんなさい。大学…です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -172,7 +190,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:34:05",
       "utterance": "そんな中、今日ご相談くださったのは、何を一番相談したかったですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +203,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:36:14",
       "utterance": "まずは、そうお考えなのですね。何か、とっかかりになれば…と願いますものね。サポステさんが言われる、本人が動く気になる…というところ、なにか案がありそうですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,25 +216,29 @@
       "role": "counselor",
       "time": "2024-04-11T10:38:23",
       "utterance": "難しいところですよね。親子とはいえ、娘さんの気持ちを動かすとなると…ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:39:02",
       "utterance": "これは、こんな視点もあるのでは…という、ご提案ではあるのですが…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:40:09",
       "utterance": "これは、こんな視点もあるのでは…というご提案なのですが…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:40:36",
       "utterance": "(すいません！システムが反応していないです)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -226,31 +250,36 @@
       "role": "counselor",
       "time": "2024-04-11T10:41:30",
       "utterance": "（あ、送れました！）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:41:57",
       "utterance": "これは、こんな視点もあるかな…というご提案ではあるのですが…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:43:09",
       "utterance": "娘さんの気持ちを動かすのは、確かに難しい。でも、娘さんのエネルギーがたまってくれば、娘さんがあなたの提案に反応する可能性は出てくる…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:43:42",
       "utterance": "今の娘さんのエネルギー充電度は、どれくらいなのでしょうね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:44:06",
       "utterance": "日々ご一緒に過ごされていて、どう感じられますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,19 +291,22 @@
       "role": "counselor",
       "time": "2024-04-11T10:46:00",
       "utterance": "そうお感じなのですね。親としては、つらいですね。ならば、もしかしたら今娘さんは、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:47:23",
       "utterance": "安全なお家とあなたの見守りのもとで、エネルギーを充電しているところなのかもしれない。そう考えると、遠回りかもしれないですが、エネルギー充電のために、あなたが今できることを考えて見るのも、ひとつかな…と思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:47:41",
       "utterance": "何か、ありそうでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +318,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:49:56",
       "utterance": "いくつか提案してみても、よいですか。いまいちなところは、どうぞ聞き流してくださいね。少しでもお役に立てば…と思って、試しに伝えてみますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -298,13 +331,15 @@
       "role": "counselor",
       "time": "2024-04-11T10:51:32",
       "utterance": "まずは、雑談から…は、ひとつかなと思います。エネルギーが低下しているところに、本題に迫る話があると、お互いのエネルギーが、さらにとられてしまいます。そう…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:52:48",
       "utterance": "あなたのエネルギーも…なのですよね。だいじなポイントなのかもしれないです。何でもいいので、あなたも娘さんもここちよく感じる会話を、今は重ねていくときなのかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -316,7 +351,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:53:54",
       "utterance": "もちろんです。雑談ですもの。なにか思いつくこと、ありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -328,19 +364,22 @@
       "role": "counselor",
       "time": "2024-04-11T10:55:22",
       "utterance": "いいですね。楽しそう。あと、今日はいいお天気だね。ご飯、何食べたい？今日の目玉焼き、めっちゃいい感じにできたよ…とか、どうでしょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:55:38",
       "utterance": "そして、あなたはもうすでにやっておられるように(サポステにいってみたように)",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:56:09",
       "utterance": "あなたなりに情報を集めておく…というのは、ひとつ大事なところかもしれないと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -352,25 +391,29 @@
       "role": "counselor",
       "time": "2024-04-11T10:57:02",
       "utterance": "娘さんとあなたのエネルギーがたまってくる中で、きっとその情報たちは、役に立つ時が来ると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:57:33",
       "utterance": "そうなのですね。夫さんとのことも、気にされていましたものね。まずは、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:58:23",
       "utterance": "夫さんはいったんおいておいて、あなたと娘さんが…で、いいと思います。同じ空間にいれば、やがてその空気は、夫さんにも伝わっていくと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T10:58:39",
       "utterance": "ここまでお話しされてみて、いかがですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -388,13 +431,15 @@
       "role": "counselor",
       "time": "2024-04-11T11:00:25",
       "utterance": "こちらこそです。もちろんです！今日はありがとうございました。また、いつでもお話にいらしてくださいね。一緒に考えていきたいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T11:00:50",
       "utterance": "それでは、終了させていただきますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,7 +457,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:01:13",
       "utterance": "(ありがとうございました。お疲れ様でした！)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

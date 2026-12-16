@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-01-30T14:51:58",
       "utterance": "（こんにちは。本日はどうぞよろしくお願いいたします。15時になりましたら、始めさせていただきます。宜しくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -22,7 +23,8 @@
       "role": "counselor",
       "time": "2024-01-30T14:53:47",
       "utterance": "（ありがとうございます。特にはございません。よろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -34,7 +36,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:00:05",
       "utterance": "こんにちは。相談員です。本日はご相談に来てくださり、ありがとうございます。はじめに、年齢、性別、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,13 +55,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:01:08",
       "utterance": "教えて下さり、ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:01:53",
       "utterance": "そのことについて、どのようなことか、もう少しお話ししていただくことはできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,13 +75,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:03:17",
       "utterance": "そうなのですね。それは、お辛いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:03:44",
       "utterance": "その上司のどのようなことが嫌なのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,13 +95,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:05:27",
       "utterance": "そうだったのですね。それは、しんどいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:05:54",
       "utterance": "例えば、その上司はどのように怒るのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:08:03",
       "utterance": "そうだったのですね。それは、とても苦しいお気持ちになると思いますが、あなたは、上司に怒られてどのような気持ちになりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -118,13 +128,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:09:31",
       "utterance": "そうですよね。そのような厳しい言い方をされて、へこんでしまうのは自然なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:10:22",
       "utterance": "あなたは、その上司とどのくらいの期間一緒に仕事をしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:11:31",
       "utterance": "そうだったのですね。半年の間、最初からずっとそのような状況なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +161,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:13:54",
       "utterance": "そうなのですね。外目から見て、そのように感じていたのですね。一番最初にその上司から怒られて、どのように感じましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,13 +174,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:15:23",
       "utterance": "そうなのですね。そのようにあなたは感じたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:16:05",
       "utterance": "それは、ミスをしたのは自分だから怒られるのは当たり前だという気持ちでしょうか？それとも別な気持ちがあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +194,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:19:09",
       "utterance": "そうだったのですね。その上司にミスをしたときに怒られると話していただきましたが、その位の頻度で怒られている状況なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -190,13 +207,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:22:12",
       "utterance": "そうだったのですね。毎日出勤をして、怒られる状況であるとへこんでしまい、会社を辞めたくなるのはもっともなことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:23:04",
       "utterance": "ここまで、色々話をしていただきましたが、あなたはここの相談でどのようなことがお話しできれば良いとお考えでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,7 +227,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:26:00",
       "utterance": "お答えいただきまして、ありがとうございます。この相談では今の状況が少しでも変化させることについて、ゆっくり一緒に考えていきたいと思うのですが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -226,13 +246,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:26:40",
       "utterance": "うんうん、そのように思っているのですね。ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:27:39",
       "utterance": "あなたは今の会社入社されて、どの位の期間がたちますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -244,13 +266,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:29:50",
       "utterance": "そうだったのですね。新入社員という立場で上司に色々言われてしまうのはとても混乱すると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:30:05",
       "utterance": "お仕事内容はどのようなことをしているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,13 +286,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:32:29",
       "utterance": "そのようなお仕事ですと、チームでみなさんと協力して仕事を行っていくことと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:33:00",
       "utterance": "会社の中での雰囲気はあなたはどのように感じていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -280,13 +306,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:35:14",
       "utterance": "そうなのですね。そのように感じているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:36:06",
       "utterance": "あなたが今その上司に対しての思いをどなたかに相談されたことはありますか？会社以外の方でもいらっしゃれば教えて欲しいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -298,13 +326,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:37:26",
       "utterance": "教えていただき、ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:38:18",
       "utterance": "同期の方とはお話しされているのですね。その同期の方とはどのような内容を話されていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +346,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:39:51",
       "utterance": "そうなのですね。その他にはどのようなことを前にはお話しされましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -328,7 +359,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:42:08",
       "utterance": "そうだったのですね。その同期の方と様々なお話をされて、あなたはどのように感じられましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -340,7 +372,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:45:30",
       "utterance": "そうなのですね。その上司は少なからずとも同期の方からも、あなたと同じ印象でいる状況なのですね。それは、途方に暮れてしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -352,7 +385,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:46:39",
       "utterance": "さきほど、会社の雰囲気は悪くないと話してくださいましたが、その問題ある上司以外の、周りの上司でよく話をする上司はいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -370,19 +404,22 @@
       "role": "counselor",
       "time": "2024-01-30T15:49:52",
       "utterance": "そうなのですね。そのようにあなたは感じているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:51:37",
       "utterance": "今の状況である仕事に対して、どのように今後なれば良いと考えたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:52:35",
       "utterance": "その上司に対することとか、想像とか理想でも構いませんので、考えていることがありましたら教えていただきたいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -394,13 +431,15 @@
       "role": "counselor",
       "time": "2024-01-30T15:55:29",
       "utterance": "あなたは色々なことを真面目に考えているのですね。教えていただきありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T15:57:07",
       "utterance": "そうですよね。自分の好きなことを実現できると思い、希望をもって入社されたのに、半年前から上司との関係に悩んでいるのはとても真剣に自分のことを考えているからこそだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -412,7 +451,8 @@
       "role": "counselor",
       "time": "2024-01-30T15:59:22",
       "utterance": "こちらこそ、そのように言っていただきありがとうございます。なかなかその上司との状況を変えることは難しいと思いますが、その他の上司とのコミュニケーションを大事にして、その他の上司から仕事を丁寧に教わるのも一つの手だと思いますがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -424,7 +464,8 @@
       "role": "counselor",
       "time": "2024-01-30T16:00:19",
       "utterance": "ありがとうございます。申し訳ございません、そろそろ相談終了の時間が近づいてまいりました。ここまで話してきましたが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -436,7 +477,8 @@
       "role": "counselor",
       "time": "2024-01-30T16:03:05",
       "utterance": "そのように感じているのですね。時間をかけてじっくり考えることも一つだと思いますので、また次回この場所で私は待っておりますので、お越しください。今日はお話に来て下さり、ありがとうございました。最近寒くなってきましたので、お身体に気をつけてお過ごしください。それではこれで相談を終わらせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -448,13 +490,15 @@
       "role": "counselor",
       "time": "2024-01-30T16:03:34",
       "utterance": "ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-01-30T16:03:50",
       "utterance": "（お疲れ様でした。本日はありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

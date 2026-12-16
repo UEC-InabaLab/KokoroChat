@@ -10,7 +10,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:01:34",
       "utterance": "大丈夫です!初めてですが、よろしくお願いします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -22,7 +23,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:02:17",
       "utterance": "カウンセラーの方からスタートですか？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -34,25 +36,29 @@
       "role": "counselor",
       "time": "2022-09-07T10:04:09",
       "utterance": "一度、講座でラインコでやっただけなので、こちらから始めるのかよくわからなくなってしまって。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-09-07T10:04:39",
       "utterance": "まだ相談役もやってなかったので、流れが分かっておらず、すみません。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-09-07T10:05:17",
       "utterance": "では、私の方からメッセージ送らせていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-09-07T10:06:05",
       "utterance": "こんにちは。今日はどのようなご相談内容で来られましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:07:15",
       "utterance": "そうなんですね。部屋が片付かなくて困ってらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:07:47",
       "utterance": "部屋が片付かないと、どんなことが困るのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +96,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:09:23",
       "utterance": "うんうん。そうですね。心地よくない気持ちになるんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:09:53",
       "utterance": "しろねこさんの心地よい気持ちとはどんな気持ちなのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:13:56",
       "utterance": "心地よさを感じることと片付けはつながらないとお感じなのですね。今、片付かない状態とはどのような状態か教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:15:05",
       "utterance": "物が整理できない状態を見ると、辛いですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:16:05",
       "utterance": "どのような状態にしたいとお考えですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,7 +161,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:17:44",
       "utterance": "そうですね。きれいだと心地よいですよね。きれいに整理されている状態は、具体的に物がどのようになっていることでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +174,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:19:29",
       "utterance": "そうなんですね。今は、散らかっているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,13 +187,15 @@
       "role": "counselor",
       "time": "2022-09-07T10:21:11",
       "utterance": "散らかっていると居心地がよくないですよね。どなかと一緒にお住まいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-07T10:21:33",
       "utterance": "どなたかと一緒にお住まいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:22:39",
       "utterance": "そうなんですね。きれいに片づけたいのは、お家全体ですか？それとも部屋やリビングのように限られたところでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +220,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:24:21",
       "utterance": "お家全体なんですね。普段、気を付けて片づけていることはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:26:52",
       "utterance": "そうなんですね。特に気になっている場所、片づけたいところはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:30:08",
       "utterance": "そうなんですね。とにかく家全体がきれいになってほしいとお考えなんですね。では、なぜ片付けられないとお思いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:32:34",
       "utterance": "そうなんですね。分からないと辛いですよね。今まで、何か片付けの行動はできたことがありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:36:55",
       "utterance": "食事の際の片付けはすることもあるんですね。片付けがうまくできないと思うようになったのは、いつごろからですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,7 +285,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:38:39",
       "utterance": "そうだったんですね。ご家族と暮らしている時からうまく片付けられないと思ってらしたんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -274,7 +298,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:40:33",
       "utterance": "食事の片付けはできていることがあるとのことでしたので、その近くから片づけていくことは、できそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -286,7 +311,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:42:05",
       "utterance": "今までもしようと努力されてきたのですね。苦しかったですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -298,7 +324,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:43:31",
       "utterance": "そうだんたんですね。やる気が出ないのに片付けはできませんよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -310,7 +337,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:46:05",
       "utterance": "辛い気持ちでいる中、家が散らかっていたら、さらに苦しい気持ちになりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,7 +350,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:47:17",
       "utterance": "辛い日々ですね。他に散らかっている以外で気になっていることはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -334,7 +363,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:49:20",
       "utterance": "煩わしい気持ちになるのですね。今までこのことについてどなたかにご相談されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -346,7 +376,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:50:33",
       "utterance": "ご家族にはお話されているのですね。やる気がでないお気持ちはいつごろからですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -358,7 +389,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:52:38",
       "utterance": "昔からお辛い気持ちを持って、生きてこられたんですね。苦しかったですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -370,7 +402,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:54:58",
       "utterance": "そうだったんですね。なぜやる気がないと、片付かないとお考えですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -382,7 +415,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:59:17",
       "utterance": "やる気がなくても片付けられたことは今までにありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -394,7 +428,8 @@
       "role": "counselor",
       "time": "2022-09-07T10:59:59",
       "utterance": "食事の片付けをしたときは、やる気があって、片づけたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -412,19 +447,22 @@
       "role": "counselor",
       "time": "2022-09-07T11:02:16",
       "utterance": "（ありがとうございます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2022-09-07T11:03:02",
       "utterance": "そうだったのですね。今日は、お話してみてどういかかでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-07T11:03:20",
       "utterance": "いかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -436,7 +474,8 @@
       "role": "counselor",
       "time": "2022-09-07T11:04:52",
       "utterance": "解決までお話できなかったので、またご相談にお越しくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -448,7 +487,8 @@
       "role": "counselor",
       "time": "2022-09-07T11:05:40",
       "utterance": "今日はご相談ありがとうございました。それでは、これで、本日の相談を終わりにいたします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -460,13 +500,15 @@
       "role": "counselor",
       "time": "2022-09-07T11:06:27",
       "utterance": "ありがとうございました",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2022-09-07T11:06:56",
       "utterance": "終了させていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

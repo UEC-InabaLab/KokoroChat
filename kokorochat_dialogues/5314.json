@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:25:30",
       "utterance": "（こんばんは。本日はよろしくお願いいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:27:37",
       "utterance": "（お時間になりましたらはじめさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:30:03",
       "utterance": "こんばんは。相談員です。本日はご相談に来てくださりありがとうございます。まず初めにご年齢、性別、本日のご相談内容を教えていただけますでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2023-06-20T20:32:50",
       "utterance": "よろしくお願いいたします。高いお金を払ってしまって後悔しているのですね。それは悔しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T20:33:12",
       "utterance": "もう少し詳しくお話いただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:35:48",
       "utterance": "いまの状況もう少しお聞かせいただけますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:38:38",
       "utterance": "はい、それでその会社に連絡したのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:39:55",
       "utterance": "ええ、そうなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:41:46",
       "utterance": "そうでしたか。高額と感じながらも思い切って申し込んだのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -118,13 +127,15 @@
       "role": "counselor",
       "time": "2023-06-20T20:42:09",
       "utterance": "実際はどうだったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T20:44:03",
       "utterance": "正社員の仕事は紹介してもらえなかったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +153,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:46:10",
       "utterance": "仕事は紹介してくれないけど、サポートはしてくれるのですね。なかなかうまくいかないと不安にもなりますよね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:46:48",
       "utterance": "お金を支払ったのはいつごろの話で転職活動はどのくらいしているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,7 +185,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:49:33",
       "utterance": "もう半年ですね、、半年も転職活動をしているのでしたら不安にもなりますよね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -184,7 +198,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:50:39",
       "utterance": "そうですよね、、その会社のサポートには満足しているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +211,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:52:56",
       "utterance": "そうなのですね。どのような点が不満でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +230,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:55:34",
       "utterance": "確かに半年間も正社員として就職できないと疑念をいだいてしまいますよね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -232,7 +249,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:56:54",
       "utterance": "そうでしたか。サポートする期間はいつまでなのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -244,7 +262,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:57:57",
       "utterance": "もうすぐですね、、焦りますよね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -256,7 +275,8 @@
       "role": "counselor",
       "time": "2023-06-20T20:59:25",
       "utterance": "転職活動はどのような状況なのでしょうか？書類審査で落ちるのか、面接で落ちるのか。なにか受からない原因などでこれかなと思われるものはあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +288,8 @@
       "role": "counselor",
       "time": "2023-06-20T21:01:51",
       "utterance": "そうだったのですね。理由もよくわからないというのも精神的にしんどいですよね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -280,13 +301,15 @@
       "role": "counselor",
       "time": "2023-06-20T21:04:49",
       "utterance": "一人で活動することを考えるとかなり心細いですよね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:05:04",
       "utterance": "いままでのお話まとめると転職サポートの会社に100万円支払ってしまった。半年ほど転職活動をしているが正社員の仕事が決まらない。転職サポートの会社のサポートに疑問を抱いている。もうそろそろサポートの期限が終わってしまい焦っている。ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -304,7 +327,8 @@
       "role": "counselor",
       "time": "2023-06-20T21:07:01",
       "utterance": "そうだったのですね。仕事が決まらないかもしれないのと、お金を支払ってしまった後悔以外でもなにか悩んでいることはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,13 +340,15 @@
       "role": "counselor",
       "time": "2023-06-20T21:09:02",
       "utterance": "悪い方向に考えてしまうのですね、、嫌なことを想像してしまい不安になりますよね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:09:27",
       "utterance": "もし転職活動がうまくいって正社員になれたらこれらの後悔・不安はなくなりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,13 +372,15 @@
       "role": "counselor",
       "time": "2023-06-20T21:11:31",
       "utterance": "体調にも影響がでてしまっているのですね、、本当にお辛いのですね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:11:49",
       "utterance": "夜不安で眠れないのですね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -370,13 +398,15 @@
       "role": "counselor",
       "time": "2023-06-20T21:13:51",
       "utterance": "嫌な夢ですね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:14:35",
       "utterance": "お辛い中ご相談に来ていただきありがとうございます。お話を聞いていてご相談者様は正社員になるという目標を立ててきちんと行動していらっしゃり志を高く行動していらっしゃるる方なんだなと私は感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -388,19 +418,22 @@
       "role": "counselor",
       "time": "2023-06-20T21:17:33",
       "utterance": "そうだったのですね。正社員として働きたいと強くお思いなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:18:21",
       "utterance": "では次のステップとして「転職活動がうまくいくようにする」「転職サポートの会社に対する不満に対処する」「身体の不調を直す」などあるかと思いますが、どれから手をつけていくのがよさそうに思えますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:20:32",
       "utterance": "もしわからなければわからないと言ってくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,7 +445,8 @@
       "role": "counselor",
       "time": "2023-06-20T21:21:41",
       "utterance": "そうでしたか。失礼しました。例えば解決策のひとつとして転職サポートの会社に不満があるので消費生活センターに相談してみるということも考えましたがそれは不要ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -424,7 +458,8 @@
       "role": "counselor",
       "time": "2023-06-20T21:23:14",
       "utterance": "そうですか、ありがとうございます。また眠れなく身体の不調がひどいということでしたら一度病院に行くことも考えた方が良いかと思いましたが、これも不要そうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -436,13 +471,15 @@
       "role": "counselor",
       "time": "2023-06-20T21:25:15",
       "utterance": "そうでしたか。たしかに身体の不調が現れていて生活に影響が出ているようでしたら一度病院に相談にいかれるのがよいかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:25:51",
       "utterance": "ではあと「転職活動がうまくいって正社員になる」という部分が一番気になるところですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -454,13 +491,15 @@
       "role": "counselor",
       "time": "2023-06-20T21:27:36",
       "utterance": "いまはその転職サポートの会社だけに頼ってしまっているかもしれませんが、例えばそれ以外の転職エージェントなどに相談するなどはどう思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:28:28",
       "utterance": "ハローワークなどでも相談が受けれるかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -472,7 +511,8 @@
       "role": "counselor",
       "time": "2023-06-20T21:31:02",
       "utterance": "そうでしたか。失礼しました。ハローワークは相談に載ってくれるのと求人も紹介してくれるので一度いかれてみるとよいかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -484,19 +524,22 @@
       "role": "counselor",
       "time": "2023-06-20T21:31:43",
       "utterance": "若者向けハローワークもあるところもありますので、そちらも調べてみてはいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:31:50",
       "utterance": "お話の途中ですがそろそろ終了のお時間になってしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:32:42",
       "utterance": "今回の相談履歴は残っており、途中からお話いただけますのでまたご相談にいらっしゃってください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -508,19 +551,22 @@
       "role": "counselor",
       "time": "2023-06-20T21:33:06",
       "utterance": "いまはお辛い状況かと思いますがきちんと行動されているご相談様でしたらきっと大丈夫だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:33:26",
       "utterance": "はい、お待ちしております。本日ご相談に来ていただきありがとうございました。それでは失礼いたします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-06-20T21:33:57",
       "utterance": "（時間オーバーしてしまい申し訳ありません。ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -532,7 +578,8 @@
       "role": "counselor",
       "time": "2023-06-20T21:34:40",
       "utterance": "（それでは失礼いたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     }
   ],
   "topic": {

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:04:05",
       "utterance": "すみません、遅くなりました。始めても宜しいでしょうか?",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:04:50",
       "utterance": "ありがとうございます。最初に年齢と性別を教えて頂けますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:05:46",
       "utterance": "ありがとうございます。今日のご相談は何でしょう?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:07:23",
       "utterance": "そうなんですね…。死にたいほど苦しんでいらっしゃって…。具体的に教えて頂けますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +62,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:08:37",
       "utterance": "そうなんですね。生活が大変で借金も抱えていらっしゃる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:09:19",
       "utterance": "なかなか返せないとの事ですが、借金の金額はどのくらいでしょうか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:10:09",
       "utterance": "ありがとうございます。そうなんですね。現在お仕事はしていらっしゃいますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:10:55",
       "utterance": "ご家族は他にいらっしゃいますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:11:34",
       "utterance": "そうでしたか。息子さん二人を育てていらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -118,7 +127,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:12:46",
       "utterance": "そうなんですね…。疲れていらっしゃるのですね。借金の返済はどのようにされていますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +140,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:14:24",
       "utterance": "そうなんですね。収入の中から少しずつ、という訳にはいかないのでしょうか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +153,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:15:53",
       "utterance": "そうだったのですか。自治体からの支援金は受給されていますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:17:13",
       "utterance": "そうなんですね。お住いの地域の市役所や役場にご相談されてはいかがでしょう?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -166,13 +179,15 @@
       "role": "counselor",
       "time": "2022-05-02T20:18:12",
       "utterance": "母子家庭を対象とした補助金等があるかと思いますが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-05-02T20:18:37",
       "utterance": "息子さんはおいくつですか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +211,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:20:49",
       "utterance": "そうなんですね、これから学費にお金がかかる時期ですよね、収入によっては社会福祉協議会から資金を借りることも出来るかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -208,7 +224,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:23:16",
       "utterance": "それも一つの方法ですが、まず今の生活について一緒に考えてみませんか? 　カードは便利ですが、いつの間にか借りた金額が膨らんでしまうようです。必要な物は現金で購入するとか、いかがでしょう?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -220,7 +237,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:25:45",
       "utterance": "そうでしたか。生活する上で足りないものとはどのようなことでしょう?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +250,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:27:24",
       "utterance": "分かりずらくてすみません、カードで購入しているものとは、どのようなものでしょう?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +263,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:29:27",
       "utterance": "そうなんですね。ありがとうございます。ご主人とは離婚されているのでしょうか?養育費等はいかがでしょう?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -256,7 +276,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:30:20",
       "utterance": "そうだったのですね…。それはお辛いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,13 +289,15 @@
       "role": "counselor",
       "time": "2022-05-02T20:31:18",
       "utterance": "そうでしたか、言いたくないことを聞いてしまい、すみませんでした。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-05-02T20:32:22",
       "utterance": "月々の収入についてお伺いしてもよろしいですか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -286,7 +309,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:34:49",
       "utterance": "そうでしたか、三人で生活していくには厳しいように思われますが、どなたか援助をお願いできる親族等いらっしゃいますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -304,13 +328,15 @@
       "role": "counselor",
       "time": "2022-05-02T20:37:11",
       "utterance": "そうですよね、今はそのような状況になっていますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-05-02T20:37:45",
       "utterance": "生活保護を受けたくない理由をお聞かせ頂けますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -322,7 +348,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:39:46",
       "utterance": "うんうん、そのようにお母さまは頑張っていらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -334,7 +361,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:41:36",
       "utterance": "そのようなお気持ちなんですね…。お母さまの頑張っている姿を息子さん達は応援していらっしゃいますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -346,7 +374,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:44:07",
       "utterance": "そうですよね。　生活保護、といっても具体的には家賃の扶助、医療扶助等、働きながら一部の補助を受けられることもあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -358,7 +387,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:47:01",
       "utterance": "このまま借金が増え続けるよりは、公的支援を受けられてはいかがでしょう。息子さん達に悟られないようにすることも可能かと思われます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -370,7 +400,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:50:56",
       "utterance": "無理、ではなく、これからも家族で一緒に頑張っていくための、一つの方法かと思われます。　公的支援を受ける際に、息子さん達に知られたくない旨をご相談されてはいかがでしょう?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -382,7 +413,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:53:50",
       "utterance": "一生懸命頑張って生きてこられたのですね。苦しいでしょうね。上の息子さんにはお母さまの弱い部分を見せても、と思われますが、いかがですか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -394,7 +426,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:57:25",
       "utterance": "そうお思いなのですね。少しずつ大人に近づいていらっしゃる息子さんに、状況を伝えていっては、と思われますが、いかがでしょう?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -406,7 +439,8 @@
       "role": "counselor",
       "time": "2022-05-02T20:59:23",
       "utterance": "ダメなことはありません。そのままでも大丈夫です。　申し訳ありません。そろそろお時間となりますが、また相談に来て頂けますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -418,7 +452,8 @@
       "role": "counselor",
       "time": "2022-05-02T21:00:34",
       "utterance": "申し訳ありません。何かありましたら、またいらしてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -430,7 +465,8 @@
       "role": "counselor",
       "time": "2022-05-02T21:01:06",
       "utterance": "これで終了とさせていただきますが、宜しいでしょうか?",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -442,7 +478,8 @@
       "role": "counselor",
       "time": "2022-05-02T21:01:31",
       "utterance": "ありがとうございました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

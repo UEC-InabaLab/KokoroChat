@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-02-11T09:51:17",
       "utterance": "こんにちは。本日は宜しくお願いいたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2022-02-11T09:52:12",
       "utterance": "時間になりましたら始めさせていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-02-11T10:01:00",
       "utterance": "こんにちは。相談員です。本日はお越しいただきありがとうございます。はじめに、年齢と性別を教えて頂けますでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:01:49",
       "utterance": "お答えありがとうございます。本日のご相談されたい内容をお聞かせいただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:06:15",
       "utterance": "それはお困りですね。保健所にも連絡されているんですね。少しづつで結構ですのでお隣さんとの関係やいつからなのかなど具体的な内容をおきかせいただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,13 +63,15 @@
       "role": "counselor",
       "time": "2022-02-11T10:10:20",
       "utterance": "それはお辛いですね。5年間も我慢されていたのでしょうか。保健所にも連絡されたのに改善されないとはさらにお悩みになりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-02-11T10:10:48",
       "utterance": "夜もうるさいとなると眠れない夜が続いているのではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:13:19",
       "utterance": "そうですよね。睡眠不足では体調も崩されやすくなるかと思います。5年間もいろいろと試行錯誤されたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +96,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:16:54",
       "utterance": "なるほど。手紙を出されて苦情は伝えていらっしゃるんですね。しかしそれでも改善されないとは困りますね。ご家族の方やご近所さんもお困りなのではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,13 +109,15 @@
       "role": "counselor",
       "time": "2022-02-11T10:19:22",
       "utterance": "そうでしたか。一番、音や鳴き声がダイレクトに響く場所にいらっしゃるのではそうとう大変な想いをされているかとお察しします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-02-11T10:20:02",
       "utterance": "お隣の老夫婦の方とは面識はおありでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,7 +129,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:20:49",
       "utterance": "その時は何かお話されましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +142,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:23:08",
       "utterance": "そうでしたか。なかなか直接お話しできる状況ではないんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -142,7 +155,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:24:23",
       "utterance": "犬の鳴き声は特に夜がうるさいとのことですが昼間はいかがでしょうか？今の環境ですと、ご自宅でリモートで仕事などの影響はありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +168,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:26:04",
       "utterance": "それはお辛いですね。そうしますと昼間も自宅にいらっしゃることが多いという環境でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,7 +181,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:27:45",
       "utterance": "うるさくて困る時などは何かされている事などはあるのでしょうか。そのまま、我慢・・・・でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,13 +194,15 @@
       "role": "counselor",
       "time": "2022-02-11T10:29:19",
       "utterance": "それは、本当に何年もご苦労されてきましたね・・・・我慢にも限界がありますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-02-11T10:29:58",
       "utterance": "保健所に相談された時はどのような回答だったのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +214,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:31:37",
       "utterance": "そうですね。すぐに解決の回答がでるかどうかわかりませんが一緒に考えさせていただきたいと思いますがいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -208,7 +227,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:32:33",
       "utterance": "保健所への相談以外に何かやってみようという何かお考えや、方法などありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +240,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:35:12",
       "utterance": "そうでしたか。いろいろとやってらしたんですね。すでに、やってらっしゃるのかと思いますが、ご近所さんや、自治会へのご相談などはいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -232,13 +253,15 @@
       "role": "counselor",
       "time": "2022-02-11T10:41:44",
       "utterance": "なるほど。たしかに、そうかもしれません。本当の辛さを一緒に考えて解決してくれるために動いてくれる近い方が必要ですよね。役所の方や、町の議員さんへの相談という手もあるかと思います・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-02-11T10:43:14",
       "utterance": "苦情が多いと、訴えることもできるので飼い主さんにとっては訴えられては困ると思います。犬や動物愛護の活動をしている議員さんがいるはずですのでその方に仲介に入ってもらうこともできるかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -250,7 +273,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:47:03",
       "utterance": "そうですか。役所へも相談されているにもかかわらず保健所の管轄と、たらいまわしのような感じなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -268,13 +292,15 @@
       "role": "counselor",
       "time": "2022-02-11T10:48:26",
       "utterance": "何年もお辛い状態が続いているのですから一つでも何か前に進めることができればと思ったのですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-02-11T10:49:14",
       "utterance": "こちらにせっかく、ご相談いただいたのに解決にいたらず申し訳ありません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -286,7 +312,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:50:07",
       "utterance": "承知しました。最後に何かお話しされたいことなどありますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -298,13 +325,15 @@
       "role": "counselor",
       "time": "2022-02-11T10:51:16",
       "utterance": "わかりました。貴重なお時間をありがとうございました。引き続き何かありましたらいつでもご相談いただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-02-11T10:52:27",
       "utterance": "（それでは終わらせていただきますがよろしいでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -316,7 +345,8 @@
       "role": "counselor",
       "time": "2022-02-11T10:53:48",
       "utterance": "ありがとうございました。では、失礼いたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

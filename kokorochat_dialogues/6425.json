@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:56:22",
       "utterance": "（こんにちは。マッチングありがとうございます。本日の目標は受容と共感に重きをおき丁寧にお話を聴いていくです。よろしくお願い致します。お時間になりましたら始めさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:00:22",
       "utterance": "こんにちは。相談員です。本日はご相談に来てくださりありがとうございます。はじめに、年齢、性別、ご相談内容を教えていただきますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2024-02-12T11:03:24",
       "utterance": "教えて下さりありがとうございます。お子さんについてのご相談ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:04:14",
       "utterance": "お話しできることからで大丈夫ですので具体的にどのようなことでお悩みですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,13 +50,15 @@
       "role": "counselor",
       "time": "2024-02-12T11:06:21",
       "utterance": "そうなのですね。せっかく働いたお金が理不尽消えていくのはとても腹立だしい気持ちになりますよね。しかも、育児で大変な中働いているわけですから。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:07:10",
       "utterance": "お子さんの年齢を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:08:53",
       "utterance": "保育園に通われているお子さんが１歳なのですね？上の子は何歳でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:11:12",
       "utterance": "７歳違いなのですね。保育園にはまだ通われていないということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:13:09",
       "utterance": "なるほど。では今はまだ育児休暇中でいつから仕事復帰するのかを悩んでいるということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:14:15",
       "utterance": "保育料は、居住地により違いますよね？あなたの住むところではどのような感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:18:02",
       "utterance": "大体は、二人目が半額が主流かと思われますが、そういう感じなのですね。また、保育料は収入によって金額が違ったりすると思います。あなたの育児休暇は最大どのくらい取ることができるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:19:44",
       "utterance": "そうなのですね。時間が迫って来てお悩みなのですね。それは焦りますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -148,7 +160,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:21:04",
       "utterance": "三歳を過ぎると保育料はかなり下がりますが、まだ一歳ということなので該当しませんもんね。もう少しお話しを聴かせていただいてよいですか？上のお子さんの時は、どのようにされていましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,13 +173,15 @@
       "role": "counselor",
       "time": "2024-02-12T11:22:50",
       "utterance": "そうですね。政府は三人目を産めば色々と優遇するような政策を立てているようですが、結局そこにも年の差のある兄弟姉妹に対しては何のメリットもない政策となっていますのでね。本当に腹立だしい限りですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:24:05",
       "utterance": "上の子は何歳から通っていたのですか？その時は高い保育料を払っていたのですね？家計的にはどうでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,19 +199,22 @@
       "role": "counselor",
       "time": "2024-02-12T11:26:34",
       "utterance": "保育料に関しての理不尽な対応は、どこでも不満の声が寄せられていると思います。それでも政府は違う政策を考え保育料を改善してくれない現状だと思われます。そこで、他に工夫できることはないのでしょうか？という話になろうかと思うのですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:27:48",
       "utterance": "そうなんですよね。本当に悔しいし、不平等ですよね。同じく二人の子供を産んだのに。なぜ自分は？となりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:28:36",
       "utterance": "本当に悲しくなりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -214,13 +232,15 @@
       "role": "counselor",
       "time": "2024-02-12T11:30:02",
       "utterance": "勿論、お子さんをみてくださる方がいらっしゃらないから保育園にお預けになる感じですよね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:30:31",
       "utterance": "こちらでの工夫で何とかではなく、自治体に世直しして欲しいのですね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -238,13 +258,15 @@
       "role": "counselor",
       "time": "2024-02-12T11:32:14",
       "utterance": "世直しして貰うためには、時間がかかると思います。あなたのお子さんには間に合わないかも知れません。今、あなたの状況を何とかするよりも世直しを優先に願う感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:33:20",
       "utterance": "なるほと。そうなんですね。時短勤務で保育園にお預けになる感じなのですね。今、あなたが生活している家族構成を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -262,7 +284,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:35:55",
       "utterance": "四人家族なのですね。働き方としては、時短勤務をして育児と仕事を両立していく事をお望みなのですね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -274,13 +297,15 @@
       "role": "counselor",
       "time": "2024-02-12T11:37:11",
       "utterance": "ちなみに、時短勤務は希望するシステムでしょうか？希望しなければフルタイムとかなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:37:40",
       "utterance": "また、このようなお悩みを市役所などに相談とかしたことはおありですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -298,7 +323,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:39:31",
       "utterance": "生活がかかっていると思いますので、本当に深刻な状況かと思います。自治体に世直しして貰う前にあなたの気持ちが参ってしまうのではないかと私は心配です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -310,7 +336,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:42:47",
       "utterance": "では、こちらの窓口で自治体へお願いしていくこともしたいと思います。しかし、今あなたがお悩みの状況に対しての解決策も考えていきたいと思うのですがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -322,7 +349,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:43:49",
       "utterance": "復帰する半年前にできることを一緒に考えていきましょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -340,13 +368,15 @@
       "role": "counselor",
       "time": "2024-02-12T11:45:11",
       "utterance": "時短勤務にせず、フルタイムにしたら経済的には大丈夫なのでしょうか？しかし、フルタイムにしたらあなた側のデメリットもあると思います。そこのところを教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:46:15",
       "utterance": "また、お仕事の方の福利厚生はしっかりしているように感じますがどのような現状でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -358,7 +388,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:47:34",
       "utterance": "それは、保育園が終わる時間の関係なのですね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -376,7 +407,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:49:36",
       "utterance": "そのようなお悩みを市役所に相談したら、色々と情報提供してくれるかも知れません。保育園以外の方法や他の方法も含めて。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -388,7 +420,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:51:44",
       "utterance": "こちらの窓口で市役所などに問い合わせをしてお伝えする形をお望みですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -400,7 +433,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:55:53",
       "utterance": "ご自分でお話しするよりも、こちらの窓口で問い合わせをしてお伝えする形がよろしければ、そのようにしたいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -412,13 +446,15 @@
       "role": "counselor",
       "time": "2024-02-12T11:56:20",
       "utterance": "とてもお辛い気持ちが伝わってきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:57:04",
       "utterance": "市役所にお問い合わせしたいと思いますので、お住まいの市役所を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -430,7 +466,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:57:42",
       "utterance": "本当ですよね。本当に理不尽な話だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -442,7 +479,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:58:07",
       "utterance": "子供を産んでいるのはみなさん平等ですのでね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -460,7 +498,8 @@
       "role": "counselor",
       "time": "2024-02-12T11:59:59",
       "utterance": "自治体へのお願いで承知いたしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -472,7 +511,8 @@
       "role": "counselor",
       "time": "2024-02-12T12:00:52",
       "utterance": "あなたの他にもたくさんの方が同じ悩みを抱えているかと思います。勇気を出してご相談にきてくださり本当にありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -484,19 +524,22 @@
       "role": "counselor",
       "time": "2024-02-12T12:02:13",
       "utterance": "自治体へのお願いはしっかりとしていきますので、どうかお子さんと夫さんと平穏な暮らしが続きますように、お祈りしております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T12:02:47",
       "utterance": "本日は、ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T12:03:41",
       "utterance": "（本日は、ありがとうございました。全然上手く話をすすめられず、すみませんでした。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -508,13 +551,15 @@
       "role": "counselor",
       "time": "2024-02-12T12:05:29",
       "utterance": "（カウンセラー役２回目ということで、タジタジでした。貴重な経験をありがとうございました。また機会がございましたら、よろしくお願い致します。評価の方も合わせてよろしくお願い致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T12:05:52",
       "utterance": "（はい、終了させていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-06T09:50:35",
       "utterance": "(こんにちは。本日は、よろしくお願いいたします。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-07-06T09:59:22",
       "utterance": "(お返事いただき、ありがとうございます。時間になりましたら、始めさせていただきますね。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T10:00:07",
       "utterance": "こんにちは。相談員です。ここでは、どんなことでも安心してお話ください。まずはじめに、年齢、性別、相談内容をお聞かせきださい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:01:21",
       "utterance": "ありがとうございます。パートナーさんとのことに関してですね。具体的には、どのような状況でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:02:31",
       "utterance": "なるほど・・。それは、お辛いですね・・。いつ頃から、そのように感じられていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:05:03",
       "utterance": "４ヵ月もの間、悩んでいたのですね・・。パートナーさんとの関係がうまくいかないと、悲しいですよね・・。どのようなときに、うまくいっていないなと感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:06:36",
       "utterance": "そうでしたか・・。常に、となると、ますます苦しいですね・・。４か月くらい前とのことですが、その頃どのようなことがありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +89,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:09:37",
       "utterance": "そうなのですね。思い当たることが無いとなると、余計にモヤモヤしますね・・。ちなみに、相談者さんの家族構成はどのようになっていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:11:52",
       "utterance": "なるほど。パートナーさん、子供さんお２人の、４人で住まわれているということでお間違えないでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:13:18",
       "utterance": "ありがとうございます。ちなみに、お子さんはおいくつですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:15:29",
       "utterance": "小学生なのですね。小学生となると、なかなか手がかかる時期ですね・・。パートナーさんは、子供さんたちと、どのように接していますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:17:12",
       "utterance": "例えば、関係がうまういっていなさそうだとか、大変そうにしている等、どのようなイメージがうかびますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:20:30",
       "utterance": "なるほど。相談者さんは、そのように感じられているのですね。ありがとうございます。ちなみに、パートナーさんは、どのような方でしょうか？例えば、静かだとか、怒りっぽいなど。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:22:59",
       "utterance": "そうなのですね。なかなか言ってくれないとなると、相談者さんも困惑するときもありますよね・・。相談者さんは、パートナーさんとの関係について、どのように感じていますか？辛い、悲しい、疲れる、など、ありますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:25:19",
       "utterance": "なるほど。言ってくれないと、分からないときもありますよね。普段は、そのようなパートナーさんに対して、どのように接していますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +193,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:30:12",
       "utterance": "聞く努力をされることもあるのですね。そんな風に言われたら、余計によく分からなくなってしまいますよね・・。少しまとめさせていただくと、４か月くらい前から、思い当たることは無いのに、パートナーさんとの関係が上手くいっていない。溜め込むタイプで、何を考えているのか分からない。とのことですが、パートナーさんとの関係で、今、一番気になっていることは、どのようなことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,7 +206,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:33:19",
       "utterance": "なるほど・・。そうですね。そのような状況では、なかなか心が休まらないですよね・・しんどいですね・・。心配なのでお聞きしますが、リラックスできる時間はとれていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +219,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:37:35",
       "utterance": "一人でお酒を飲むことが心が落ち着く時間なのですね。そのような状況ですと、ストレスも溜まってしまうと思います・・。まずは相談者さんの心休まる時間を意識的にとってあげるといいかもしれませんね。パートナーさんと、今後どうなっていきたいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +232,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:41:53",
       "utterance": "うんうん。気を遣わずに、普通に過ごしたいと思われているんですね。最近は、理由も分からずに気を遣うことが多くて、しんどいですよね・・。では、相談者さんは、パートナーさんにどう関わっていったらいいかな、という具体的な考えはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +245,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:47:51",
       "utterance": "ええ。そのような状況なのですね・・。拒否されたら、辛いし、悲しいですよね・・。例えば、なのですが、溜め込むタイプとのことなので、もしかしたらなにかパートナーさんにも悩みがあるのかもしれません。やはり一緒にコミュニケーションを取るよう努めることも一つですし、パートナーさんの労を労ったり、自由にできる時間を作ってあげることも愛情の一つかなと思ったのですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -238,7 +258,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:53:13",
       "utterance": "そうでしたか・・。相談者さんは、しっかり行動にしめされたのですね。それを、否定されるようなことを言われたら、悲しいですよね・・。ちなみに、「そういう態度をされたら、悲しい」と伝えられていますか？相談者さん自身も、溜め込んでしまっていないか心配なのですが、いかかでしょう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -250,7 +271,8 @@
       "role": "counselor",
       "time": "2023-07-06T10:57:58",
       "utterance": "そうでしたか・・。大切なお気持ちを話してくださり、ありがとうございます。それは、しんどかったですね・・。相手を思っていてもすれ違ってしまうことはあります。なので、たまに自分の感情も伝えてみてもいいかもしれませんね。相談者さん自身も、ストレスが溜まっていることと思いますので、このような場所で自由に思いを吐き出していただいてもいいですし、先ほど教えてくださったような、自分の時間をしっかりもつこと、温かなものを飲んだり、好きな音楽を聴くなどでリラックスできる時間をとることも大切かなと思います。抱え込まずに、どんなことでもまたお話にきてください。今回のご相談も、引き継ぎますので、続きからお話いただくことができます。具体的に、どのようにパートナーさんと接していったらいいか次回一緒に考ませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -262,7 +284,8 @@
       "role": "counselor",
       "time": "2023-07-06T11:01:17",
       "utterance": "お力になれるよう、全力でサポートさせていただきますね。相談者さんは、しっかり相手を思って行動できる方です。そんな相談者さんなら、きっと解決できると私は思います、また、ぜひいらしてくださいね。では、終了の時間になりましたので、終了のメッセージを送らせていただいてよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -274,7 +297,8 @@
       "role": "counselor",
       "time": "2023-07-06T11:02:33",
       "utterance": "ありがとうございます。またぜひお話きかせてくださいね。お待ちしております。では、終了させていただきます。(ありがとうございました。大変勉強になりました！)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

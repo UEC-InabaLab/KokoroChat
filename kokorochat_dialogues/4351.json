@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-12-17T20:51:49",
       "utterance": "(こんばんは。本日はよろしくお願いいたします。時間になりましたら、始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:00:18",
       "utterance": "こんばんは、相談員です。本日はお越しいただきありがとうございます。初めに、よろしかったら年齢・性別・相談内容をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:01:52",
       "utterance": "お話しくださってありがとうございます。特に具体的にどんなことでお悩みですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2022-12-17T21:05:14",
       "utterance": "そうなんですね。それはお悩みですね。お母様とはどんなことで喧嘩をされるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-12-17T21:06:02",
       "utterance": "あるいはどんなことがうるさいと感じられるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:08:12",
       "utterance": "うん、うん。それは疲れてしまうのももっともだと思います。ご両親と同居されるきっかけはどのような事でしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,13 +88,15 @@
       "role": "counselor",
       "time": "2022-12-17T21:11:10",
       "utterance": "なるほど。長女さんという事もあり、責任感がおありなんですね。うるさいと感じながら、見捨てられないお優しさを感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-12-17T21:11:41",
       "utterance": "ごきょうだいはいらっしいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:14:06",
       "utterance": "なるほど。お母さまの干渉であなたが一番いやだと感じることは、どんなことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:17:06",
       "utterance": "そうなんですね。そう思われるのはもっともだと思います。腹が立つし、悲しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +146,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:19:09",
       "utterance": "うん、うん。お疲れがたまってきたんですね。妹さんはご両親に対して、助けてくれたりしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +159,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:22:20",
       "utterance": "そうだったんですね。お一人で頑張ってらしたんですね。それはお辛いと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -160,7 +172,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:24:09",
       "utterance": "お母さまのお話だけでしたが、お父さまはいかがですか？お父さまも同じように干渉なさいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,7 +185,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:26:20",
       "utterance": "そうなんですね。お父さまも助けにならないと感じていられるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -184,13 +198,15 @@
       "role": "counselor",
       "time": "2022-12-17T21:29:16",
       "utterance": "長女という責任感・妹さんやお父さまからの助けは得らない。そんな中で、お歳と取られて益々口うるさくなるお母さまに一人たえていらっしゃる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-12-17T21:30:47",
       "utterance": "仕事にも意欲をなくしていらっしゃるようなので、何か一つだけでも気持ちが軽くなるように考えていきたいと思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -208,7 +224,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:32:21",
       "utterance": "なるほど。実は私も長女なんです！母も80歳になり、お気持ちはよくわかります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -220,7 +237,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:34:45",
       "utterance": "相談者さんのお子様やご主人様は、どう言っておられますか？協力はしてくれますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +292,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:43:44",
       "utterance": "なるほど。そうだったんですね。相談者さんの周りには、ご主人・子供さんお二人・お父さん・妹さんお二人とたくさんの方に囲まれているので、もしかしたら助けてと信号を出すのを待っているのかもしれません。いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -286,7 +305,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:44:39",
       "utterance": "相談者さんは、助けてと信号を出されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -298,7 +318,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:47:33",
       "utterance": "うん、うん。あなたは子供の頃から、人を助ける方だったのですね。人に助けて欲しいというのは抵抗がありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -310,7 +331,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:51:07",
       "utterance": "例えば、先ずご家族にご自分の気持ちを素直に話すことから始めませんか？辛いとか、しんどいわーとか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -328,7 +350,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:54:20",
       "utterance": "やってらんないーというのもいいと思います。この状況を相談者さんの感情を素直に家族の方に聞いてもらう事が、協力にもつながると思います。いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -346,7 +369,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:56:45",
       "utterance": "家族会議・・素敵なご家族ですね！相談者さまが頼ってくれるのをご家族は待っておられかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -358,7 +382,8 @@
       "role": "counselor",
       "time": "2022-12-17T21:58:55",
       "utterance": "お悩みは尽きないとは思いますが、先ずはひとつずつ自分の心を軽くしてあげてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -370,7 +395,8 @@
       "role": "counselor",
       "time": "2022-12-17T22:00:00",
       "utterance": "そろそろお時間になりました。ぜひまた続きをお聞かせください。応援しています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -382,7 +408,8 @@
       "role": "counselor",
       "time": "2022-12-17T22:00:31",
       "utterance": "今日はお越しいただきありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -394,7 +421,8 @@
       "role": "counselor",
       "time": "2022-12-17T22:01:08",
       "utterance": "（ありがとうございました。不慣れで申し訳ありません。勉強になりました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,7 +440,8 @@
       "role": "counselor",
       "time": "2022-12-17T22:02:27",
       "utterance": "終了させていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-05-17T10:51:46",
       "utterance": "(こんにちは。本日は１１時より、よろしくお願い致します）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:00:06",
       "utterance": "こんにちは。相談員です。本日はご相談に来て下さり、ありがとうございます。はじめに、年齢、性別、本日のご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:01:28",
       "utterance": "お答えいただき、ありがとうございます。そうなのですね。お母さまのどのようなところが、にくいとかんじていらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:02:36",
       "utterance": "いつ頃から、お母さまが憎いと感じていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:04:24",
       "utterance": "昔から母親に憎い気持ちを抱えながら、今まで過ごされてきたのですね…とてもしんどいですね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:06:15",
       "utterance": "小さい時に母親とどのようなことがありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,13 +82,15 @@
       "role": "counselor",
       "time": "2024-05-17T11:09:08",
       "utterance": "そうだったのですね。それは怒りも感じますよね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-05-17T11:11:35",
       "utterance": "特に印象に残っているのは、どのようなことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:15:30",
       "utterance": "そうだったのですね、それは腹が立ちますよね。ちなみに、ごきょうだいはどなたかいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:17:33",
       "utterance": "そうでしたか…弟さんには言わないで、あなたにだけ昔から色々言われて今まで過ごされてきたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:19:38",
       "utterance": "きょうだいで接し方が違うと頭にきますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +147,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:21:25",
       "utterance": "とてもあなたのお気持ちが伝わってきます…。ちなみに、お父さまについては、どのように感じていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:23:26",
       "utterance": "そうなのですね。とても対照的な親御さんでいらっしゃるのですね…。母親にあなたの気持ちを今まで伝えたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,13 +179,15 @@
       "role": "counselor",
       "time": "2024-05-17T11:26:40",
       "utterance": "今まで何十年もの間、ずっと我慢されて過ごされてきたいのですね…。とても苦しかったですね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-05-17T11:27:09",
       "utterance": "言っても無駄って思うのは、どんな理由があるのでしょうか？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,25 +205,29 @@
       "role": "counselor",
       "time": "2024-05-17T11:29:03",
       "utterance": "そうだったのですね、母親のどんな性格や行動が正しいと思いこんでいると、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-05-17T11:29:15",
       "utterance": "あなたは感じたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-05-17T11:34:09",
       "utterance": "（答えづらい質問でしたら、無理なさらないでくださいね。聴いております…）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-05-17T11:35:50",
       "utterance": "（ご相談を続けても、よろしいでしょうか？）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,7 +239,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:37:02",
       "utterance": "大変失礼いたしました…。ご相談を続けていきたいと思います…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -232,7 +252,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:39:51",
       "utterance": "そうだったのですね。理不尽にも感じますよね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,7 +265,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:41:48",
       "utterance": "そのようにも感じているのですね。何十年も前から母親のそのような行動を見てきて、ここ最近ではどんなことがありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +278,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:45:00",
       "utterance": "そうなのですね…具体的にはどのような状況でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +291,8 @@
       "role": "counselor",
       "time": "2024-05-17T11:50:03",
       "utterance": "そうだったのですね。今まで色々なことをされてきて、今さら面倒をみるのは、戸惑うと思うのですが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -280,13 +304,15 @@
       "role": "counselor",
       "time": "2024-05-17T11:53:39",
       "utterance": "呆れるのも当然のことだと思います…。その中で、あなたは母親に憎い気持ちを持ちながら、あなたを産んでくれた気持ちを心の片隅に置きながら揺れ動いているのて、本日勇気を持って相談に来てくれたのですね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-05-17T11:55:28",
       "utterance": "この機会に、どこか近くの落ち着いた喫茶店に行き、母親への、あなたの我慢していた気持ちを全て正直にお話ししてみるのはいかかでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -310,13 +336,15 @@
       "role": "counselor",
       "time": "2024-05-17T11:59:29",
       "utterance": "そのようなこともあったのですね。ボケていても、聴いているかわからなくても…母親への何十年も我慢している気持ちをお話する機会が来たのかと思いました…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-05-17T12:00:09",
       "utterance": "お話の途中で申し訳ございません。そろそろお時間が近づいてきました。ここまでお話をしてきていかがでしたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -328,7 +356,8 @@
       "role": "counselor",
       "time": "2024-05-17T12:01:57",
       "utterance": "はい、次回はこのお話の途中からまたぜひ聴かせていただければと思います。本日は申し訳ございませんが、これで相談を終了したいと思います。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -340,7 +369,8 @@
       "role": "counselor",
       "time": "2024-05-17T12:02:38",
       "utterance": "（ありがとうございました。このあと終了の合図をいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

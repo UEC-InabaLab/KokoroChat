@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-10-06T16:51:40",
       "utterance": "（こんにちは。本日はよろしくお願い致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-10-06T16:53:47",
       "utterance": "（特にございません。お気遣いくださり、ありがとうございます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:00:24",
       "utterance": "こんにちは。相談員です。はじめに、年齢と性別、ご相談内容をお知らせいただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:02:07",
       "utterance": "ありがとうございます。お話できる範囲で良いので、少し具体的にお聞かせいただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,13 +56,15 @@
       "role": "counselor",
       "time": "2023-10-06T17:03:53",
       "utterance": "ありがとうございます。リーダーを引き受けるかどうかで迷われているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T17:04:40",
       "utterance": "リーダーというのは、パートリーダーということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:05:32",
       "utterance": "そうなのですね。迷われているとおっしゃいましたが、どんなことで迷っておられるか、お話いただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +89,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:07:10",
       "utterance": "そうでしたね、失礼いたしました。迷っておられるのには、何か理由がおありでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,13 +102,15 @@
       "role": "counselor",
       "time": "2023-10-06T17:10:00",
       "utterance": "そうなのですね、言葉にできない思いがおありなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T17:11:47",
       "utterance": "相談者様はどんな楽器を演奏なさっているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:13:11",
       "utterance": "相談者様のことを知りたいと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:14:40",
       "utterance": "ご相談にいらしてくださったので、何かお力になれることがあればと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -136,13 +148,15 @@
       "role": "counselor",
       "time": "2023-10-06T17:19:49",
       "utterance": "不信感を感じさせてしまい、申し訳ございません。吹奏楽部でどのよう楽器で、どのぐらいの人数のいるパートでリーダーを頼まれたのかを知ることができたら、相談者様が今いらっしゃる状況を少しでも理解できるかもしれないと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T17:23:54",
       "utterance": "今回こうしてご相談に来てくださったので、お話を聞かせていただきたいと思っているのですが、どんなことだったらお話いただけそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,19 +168,22 @@
       "role": "counselor",
       "time": "2023-10-06T17:24:54",
       "utterance": "パートリーダーを引き受けるか断るか、ということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T17:25:15",
       "utterance": "何度も同じことをお話しさせてしまい申し訳ございません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T17:26:56",
       "utterance": "パートリーダーを引き受けたらどうなるか、断ったらどうなるか、など、何か考えていることはございますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +195,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:30:56",
       "utterance": "迷っておられると言うことなので、引き受けるにしても断るにしても気になることがおありなのかな、と思ってお尋ねしました。例えば引き受けたら大変そうだ、とか、断ったら誰かに何か言われそうだ、とか。例えばのお話ではありますが・・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -190,7 +208,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:36:41",
       "utterance": "そうなのですね。一緒に考えていければと思っているのですが・・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -202,13 +221,15 @@
       "role": "counselor",
       "time": "2023-10-06T17:37:36",
       "utterance": "パートリーダー引き受けるか断るか、についてです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T17:37:52",
       "utterance": "パートリーダーを、です。失礼いたしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -220,7 +241,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:41:18",
       "utterance": "今日ご相談にいらしたのは、部活でリーダーをお願いされて、引き受けるかどうかを迷っていらっしゃるのだと相談員は理解しておりました。ですので、引き受けるか断るかについてお話ししていければと思っているのですが、もしかして相談員の見当違いでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +254,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:46:22",
       "utterance": "わからないところを教えてくださって、ありがとうございます。どちらかの返事をしなければならないのだと思いましたので、それぞれのメリットデメリットなどを出して見ていただいて、答えを見つけることをお手伝いできればと思っての言葉でした。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -244,7 +267,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:48:31",
       "utterance": "返事をするまでにまだ時間があって、じっくり考える時間がある、ということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -256,7 +280,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:51:18",
       "utterance": "ありがとうございます。もしかして、リーダーをお願いされたばかりで、急なことだったから気持ちも考えもよくわからない、ということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +293,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:56:00",
       "utterance": "そうなのですね。いつ頃までに返事をしなければいけないのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -280,7 +306,8 @@
       "role": "counselor",
       "time": "2023-10-06T17:57:28",
       "utterance": "そうなのですね。今日の相談終了時間が近づいてまいりました。もし返事をするまでに期間があるようでしたら、またこちらにご相談に来ていただければと思い、お尋ねしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -292,7 +319,8 @@
       "role": "counselor",
       "time": "2023-10-06T18:00:07",
       "utterance": "（お疲れ様でした、ありがとうございました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     }
   ],
   "topic": {

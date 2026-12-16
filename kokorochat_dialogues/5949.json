@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-11-16T13:51:13",
       "utterance": "(こんにちは。今日はよろしくお願いいたします。お時間になりましたら、こちらからおよびかけ致します。よろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:00:06",
       "utterance": "こんにちは。相談員です。きょうは、ご相談に来てくださり、ありがとうございます。まず、差し支えなければ、性別、ご年齢を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:00:41",
       "utterance": "ありがとうございます。では、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:02:03",
       "utterance": "そうなんですね。それはいきなりで、びっくりされてしまいますよね。いつ頃、そのようなお話をされたのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:03:54",
       "utterance": "そうなんですか。遠距離でいらっしゃるのですね。もう数年前ということですが、その時から、離れて暮らしていらっしゃったのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:06:40",
       "utterance": "そうなんですね。それは、長い間、お子さんとも離れてくらしていらっしゃるんですね。それは、いろんな大変な思いもされてきたんでしょうね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:08:16",
       "utterance": "そうなんですか。それは、随分とさみしい思いもされてきたでしょうね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:09:49",
       "utterance": "そうなんですか。それは切ないですね。ずっとおひとりで、遠い北海道で、頑張ってこられてきたんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:12:08",
       "utterance": "そうなんですね。それはお辛いでしょう。これまで、パートナーさん、お子さんとは、どういったふうに、ご連絡を取られてきたんですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:14:10",
       "utterance": "なるほどですね。では、パートナーさん、お子さんとは、実際にはお会いしたりとかはあるんでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +140,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:16:00",
       "utterance": "なるほどですね。お休みもなかなかとりづらい状況で、なかなか会うこともできないんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -142,7 +153,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:18:13",
       "utterance": "ええ、ええ、ずっと頑張ってこられたこと、よくわかりますよ。そういった中で、もう数年前に、パートナーさんが離婚を切り出されたとのことですが、その時の様子をもう少し詳しく教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:20:37",
       "utterance": "そうなんですか。その時は、どういった感じで、離婚を切り出されたんでしょうか。実際に、会って、でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,13 +185,15 @@
       "role": "counselor",
       "time": "2023-11-16T14:22:30",
       "utterance": "そうなんですか。いきなり離婚届だけ送り付けられたんですね。突然のことで、それは、ショックもあるでしょうし、驚いてしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-11-16T14:23:05",
       "utterance": "今は、どういった状態なのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +211,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:26:47",
       "utterance": "そうなんですね。そういった状態がもう数年も続いているんですね。それでは気持ちもすり減ってしまいますよね。。一度もパートナーさんとお話も出来ていない状態なんでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -208,7 +224,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:30:20",
       "utterance": "そうなんですね。電話ですら、お話もできていないんですね。どうしようもなく、気も滅入ってしまいますよね。あなたとしては、今、どんなことを一番、望まれていますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +237,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:32:12",
       "utterance": "えっ、そうなんですか。その男性は、最近、おうちに出入りし始めたのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,7 +250,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:34:39",
       "utterance": "そうなんですね。ちなみにお子さんは、その息子さんと、何人いらっしゃるのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -244,7 +263,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:37:10",
       "utterance": "ありがとうございます。お子さんのことがご心配になるのも、無理はないと思います。率直に伺いますが、その男性が、離婚の原因になったのではとお考えですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +276,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:39:36",
       "utterance": "そうなんですね。離れていると、様子だけでなく、気持ちも理解しづらくなってしまいますよね。ご自分としては、パートナーさんのおっしゃる通り、優しくなかった、とお思いでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +289,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:42:20",
       "utterance": "そうなんですね。お子さんを大切に思うお気持ち、とても伝わってきますよ。お子さんたちは、パートナーさんが離婚したがっていること、ご存じなのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -292,7 +314,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:48:04",
       "utterance": "うん、うん、そうですよね。お子さんたちのことも考えると、やりきれなくなりますよね。ずっとおひとりで頑張ってこられてきたんですものね。ただ、このままでは、もやもやした気持ちがずっと続きそうな気がします。パートナーさんとは、いずれにしても一度、きちんとお話した方がいいような気がしますが、いかがですか。あなたのお考えを聞かせてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -328,7 +351,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:53:19",
       "utterance": "そうなんですか。子どもさんたちも巻き込まれてしまっているのですね。パートナーさんに対しては、今はもう、怒りの感情になってしまったんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -346,7 +370,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:54:59",
       "utterance": "そうですか。ずっと会わない間、おそらくいろんなことがあったと思いますが、もう、そのような状態でしたら、法的なところできちんと対処した方がいいかもしれないですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -358,7 +383,8 @@
       "role": "counselor",
       "time": "2023-11-16T14:58:21",
       "utterance": "慰謝料とかについても言ってこられてきているのですよね。こちらの言い分もきちんと伝える意味でも、こちら側も、弁護士さんにお願いしたほうがいいかもしれないですね。いきなり裁判に入るのも大変でしょうから、弁護士協会などで、そういった離婚に関する無料相談などもやっていると聞いたことがありますので、一度、協会の方にお問合せしてみてはいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -370,7 +396,8 @@
       "role": "counselor",
       "time": "2023-11-16T15:01:32",
       "utterance": "そうですね。お子さんもそういったことが十分にわかるお年になってきていると思いますので。お子さんには、あなたの本当の気持ちをお話して、理解していただきたいですものね。そろそろお時間となりました。きょうは、相談してみていかがだったでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -388,7 +415,8 @@
       "role": "counselor",
       "time": "2023-11-16T15:02:57",
       "utterance": "よかったです。ありがとうございました。これからいろいろと大変なこともおありかと思いますが、ひとつひとつクリアになっていければと思います。また何かありましたら、いつでもご相談ください。きょうはありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -400,7 +428,8 @@
       "role": "counselor",
       "time": "2023-11-16T15:03:32",
       "utterance": "では、これで相談を終えたいと思います、ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,7 +441,8 @@
       "role": "counselor",
       "time": "2023-11-16T15:04:13",
       "utterance": "（きょうはありがとうございました。お疲れさまでした。これでロールプレイを終了いたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

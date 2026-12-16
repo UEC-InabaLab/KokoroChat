@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-07-31T09:53:08",
       "utterance": "（こんにちは。お時間になりましたら始めさせていただきます。本日は、どうぞよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:00:07",
       "utterance": "こんにちは、相談員です。本日はご相談に来て下さり、ありがとうございます。  はじめに、年齢、性別、相談内容を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:02:08",
       "utterance": "教えていただきありがとうございます。周りの人との付き合い方についてお悩みなんですね。具体的にはどなたとの付き合い方についてでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:04:39",
       "utterance": "病気で大変な中、毎日学校にいってお友達付き合いもがんばっていらっしゃるんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:05:27",
       "utterance": "具体的にはどのような症状がでるのでしょうか。よろしければあなたがお話しやすいところからでいいので、教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:08:16",
       "utterance": "そうなんですね、それは苦しいですよね。もたれ、胃がムカムカしてくると、食べるのも苦痛になってしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -70,13 +76,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:09:29",
       "utterance": "そうなんですね。それだけ苦しいのに、お友達には言えずに普通にふるまおうと必死で頑張っているんですね。ものすごい努力されているのだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:09:50",
       "utterance": "お友達に言えない、というのはどういったお気持ちからでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,19 +96,22 @@
       "role": "counselor",
       "time": "2024-07-31T10:12:03",
       "utterance": "ええ、食べるたびにそのような症状がでているて、かつ普通にふるまう努力をされているとなると疲れ果ててしまうのは当然だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:12:13",
       "utterance": "気を遣われたくない、というお気持ちがあるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:12:30",
       "utterance": "いつごろからそのような症状が出るようになったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,13 +123,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:13:33",
       "utterance": "もう２～３年近く患っているのですね。本当に頑張ってきましたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:13:59",
       "utterance": "中学３年生の頃からとのことですが、何かきっかけで思い当たることはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,13 +143,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:15:28",
       "utterance": "そうなんですね、あなたもよくわからないけれど突然そういった症状がでてきたのですね。今までしんどかったですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:15:42",
       "utterance": "お医者さんには行かれたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +163,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:16:03",
       "utterance": "お医者さんはどのようにおっしゃっていましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +176,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:18:12",
       "utterance": "そうなんですね。病気のことを受け入れるのもとてもお辛かったでしょう・・・お友達との付き合い方でご相談とのことですが、今お友達との関係でどのようなことを改善できたらいいな、と思われていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,13 +189,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:20:24",
       "utterance": "そうなんですね、そのような症状がある中で勉強も部活も良い順位を出していらっしゃるのは、素晴らしいです。あなたの努力のたまものだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:21:01",
       "utterance": "今は病気のことがとても不安で、そしてお友達と一緒にいるのも苦痛に感じているんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -190,13 +209,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:23:49",
       "utterance": "そうですよね。今までも症状の苦痛と不安感とたたかってきて、もう疲れているのですよね。これからのことを思うと本当にご不安でいっぱいだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:24:11",
       "utterance": "ご両親や学校の先生はあなたの病気や症状のことを理解していますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,7 +229,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:25:21",
       "utterance": "そうなんですね。ご両親はどのようにあなたの症状についてどのようにサポートされていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +242,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:26:43",
       "utterance": "そうなんですね。見守ってくれているのは心強いですね。症状がでたとき、あなたはどのように対処しているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +255,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:27:52",
       "utterance": "そうなんですね、薬を飲みながらなんとか耐えている、ということなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -244,13 +268,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:28:59",
       "utterance": "あなたが友達のことを大切に思っているからこそ、悩んでいるのですね。それはとても素晴らしいことです。お友達の前で普通にふるまうのも大変でしょうから、できれば１人でいたいとのことですが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:29:55",
       "utterance": "全部言うのは難しいかもしれませんが、例えば『最近胃があまり強くないんだ』と少しだけ話してみて、休み時間は１人でゆっくり休みたいということを伝えてみる、というのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -262,19 +288,22 @@
       "role": "counselor",
       "time": "2024-07-31T10:32:12",
       "utterance": "ええ、そうですよね。周りのことや人の気持ちを考えられるあなただからこそ、友達がどう思うかは気になりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:34:01",
       "utterance": "今はつらい症状の中で学校でがんばって普通にふるまっているとのことですが、少しでも自分のための休息の時間をとることはできていまうｓか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:34:31",
       "utterance": "（末尾「いますか」と打ったつもりでした。申し訳ありません）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -286,13 +315,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:36:04",
       "utterance": "ええ、そのような体調の中でも勉強も部活も課題をしっかりこなしているのは本当に尊敬に値します。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:36:44",
       "utterance": "お家では無理せず過ごされているとのこと、少し安心しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -304,13 +335,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:38:05",
       "utterance": "そうなんですね、今まで苦しみにも耐え、勉強も部活も頑張って頑張って、心身ともに疲れてそのように思われているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:39:23",
       "utterance": "もしあなたが周りの目を気にせず、「窮屈な生き方」ではなくあなたが「本当にしたい生き方」をするとしたら、どんな風に過ごしたいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -322,7 +355,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:41:53",
       "utterance": "そうなんですね、「みんなと同じように普通に」とは、「病気の症状に耐えることなく、健康に過ごしたい」ということでしょうか？それとも勉強も部活もそんなに頑張らない、ということなのか、あるいはほかの意味なのか、教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -334,13 +368,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:43:20",
       "utterance": "ええ、あなたの切実な思いが伝わってきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:44:06",
       "utterance": "それだけ病気があなたの心身にダメージを与えているのですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -352,7 +388,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:45:43",
       "utterance": "ええ、治って美味しくご飯を食べて、元気に友達とも過ごしたいですよね。当然の願いだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -364,19 +401,22 @@
       "role": "counselor",
       "time": "2024-07-31T10:47:41",
       "utterance": "ええ、自分の以外のみんながうらやましく思ってしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:48:50",
       "utterance": "ご両親は病気を理解しているとのことですが、学校のカウンセラーさんや担任の先生にお話しして知っておいてもらうのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:49:27",
       "utterance": "しんどいとき、保健室を利用したり、安心できる人とお話をすることで、少しラクになるかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -388,13 +428,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:50:52",
       "utterance": "そうなんですね、今さら、と思ってしまうのですね。今まで普通にふるまってきてもう疲れ果ててきてしまったのかな、と感じたので、今さらと思わずにお話してみるのも１つの方法かなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:51:14",
       "utterance": "今より少しでもあなたがラクになれる方法を一緒に考えられたらと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -406,7 +448,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:53:05",
       "utterance": "誰かに言うのも１つの方法だと思いますし、誰かに言うのが気が引けるのであれば、日記にあなたの気持ちをを書き出す、定期的に今日きていただいたようにLINE相談で気持ちを吐き出す、でもいいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -418,7 +461,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:54:04",
       "utterance": "「苦しい」という叫びをあなた自身の中で溜め込まずに、吐き出せると、少しラクになるかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -430,7 +474,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:56:31",
       "utterance": "きっと今まで忍耐強いあなただからこそ、病気とたたかいながら頑張ってこられたのだと思います。吐き出す以外にも、ゆっくりあなたの好きなことをする時間を少しでもとってリラックスしていただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -442,7 +487,8 @@
       "role": "counselor",
       "time": "2024-07-31T10:57:38",
       "utterance": "ありがとうございます。どうかお一人で辛いお気持ちをお抱えにならず、またご相談に来ていただけたらと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -454,13 +500,15 @@
       "role": "counselor",
       "time": "2024-07-31T10:59:11",
       "utterance": "少しでも毎日が過ごしやすくなることを心からお祈りしています。本日はご相談にきていただき、本当にありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-07-31T10:59:38",
       "utterance": "（本日はありがとうございました。忌憚なきFBをお願い致します。このあと終了の合図をいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

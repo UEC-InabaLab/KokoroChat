@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-02-28T10:50:49",
       "utterance": "(こんにちは。本日はよろしくお願いいたします。11時になりましたら始めたいと思います。どうぞよろしくお願いいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:00:09",
       "utterance": "こんにちは。相談員です。本日は相談にお越しいただき、ありがとうございます。はじめに、年齢、性別、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:02:50",
       "utterance": "お答えいただき、ありがとうございます。そのことについて、もう少し詳しくお話しすることはできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2024-02-28T11:05:13",
       "utterance": "そうなんですね。そのように考えているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:06:15",
       "utterance": "２人目のお子さんについて「悩むきっかけ」はどのようなことがありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:07:48",
       "utterance": "そうだったのですね。それはとても落ち着かないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:09:03",
       "utterance": "「周り」というのは具体的にあなたのどのような周りでしょうか？例えば近所とか、保育園とか、仲の良いお友達とかありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,13 +89,15 @@
       "role": "counselor",
       "time": "2024-02-28T11:10:16",
       "utterance": "そうだったのですね。近所やお友達の中でそのような状況だと、気になってしまうのは自然なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:11:05",
       "utterance": "そのような状況で、あなたは２人目の子について、どのように考えましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:13:40",
       "utterance": "そのように感じているのですね。旦那さんには２人目のことはご相談されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:15:14",
       "utterance": "そうだったのですね。周りはこのような状況であることとあなたのお気持ちに対して、どのようにお話しされていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,13 +147,15 @@
       "role": "counselor",
       "time": "2024-02-28T11:18:44",
       "utterance": "そうだったのですね。少し、整理させてください。あなたの周りが２人目がいて、もしも私たちの家庭にいたら、かわいがると思うし、上の子の為にも２人目は欲しいけど、仕事がしんどくなるから迷う。ということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:19:02",
       "utterance": "間違っていましたら、遠慮なくこの場でお話ししてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -154,19 +167,22 @@
       "role": "counselor",
       "time": "2024-02-28T11:21:23",
       "utterance": "教えていただきありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:21:50",
       "utterance": "そうですよね。それはとても不安ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:23:00",
       "utterance": "旦那さんは、あなたの話に、同じく、共働きの子育てはしんどいとお話しされているのでしょうか？それともあなたと違うお考えを話しているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,13 +194,15 @@
       "role": "counselor",
       "time": "2024-02-28T11:24:53",
       "utterance": "そうなんですね。そのように旦那さんはお話ているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:25:40",
       "utterance": "あなたは１人目のお子さんを育ててきて、共働きの子育てについて、どのように感じていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,13 +214,15 @@
       "role": "counselor",
       "time": "2024-02-28T11:28:05",
       "utterance": "そうなんですね。そのようなお話を聴くと子育ては大変だと思うは誰でも自然なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:29:28",
       "utterance": "ちなみに、共働きですが、あなたは旦那さんの子育ての協力について、どのように感じていますか？（嬉しいところや、ちょっと改善してほしいことなどありましたら、教えていただきたいです）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +240,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:31:33",
       "utterance": "そうだったのですね。とても頼りになりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -232,7 +253,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:33:21",
       "utterance": "２人目のを考える中で、仕事と子育ての両立の不安以外で、あなたが気になることはどのようなことがありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +278,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:37:08",
       "utterance": "そうだったのですね。お身体のことと金銭的なことが気になっていらっしゃるのですね。それは心配になりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,7 +291,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:37:55",
       "utterance": "この相談では、今の状況に対して、少しでも前へ進められるお話ができればと思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -280,7 +304,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:38:51",
       "utterance": "ありがとうございます。ゆっくりとあなたを尊重してお話をしていきたいと思いますので、よろしくお願いします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -292,7 +317,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:40:26",
       "utterance": "こちらこそ、よろしくお願いします。今お仕事をされているということですが、どのようなお仕事を週に何時間働いているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -310,13 +336,15 @@
       "role": "counselor",
       "time": "2024-02-28T11:42:02",
       "utterance": "そうだったのですね。そのような時間で勤務されていて、仕事と育児の両立をされていてお身体に負担がかかるのは自然なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:42:22",
       "utterance": "お身体のことで気になることはどのようなことがありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -328,13 +356,15 @@
       "role": "counselor",
       "time": "2024-02-28T11:45:36",
       "utterance": "そうなのですね。その状況で疲れやすくなるのはもっともだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:46:13",
       "utterance": "あなたが仕事をされている間、１人目のお子さんはどなたかにお世話を任せているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,13 +376,15 @@
       "role": "counselor",
       "time": "2024-02-28T11:49:14",
       "utterance": "そうだったのですね。そのような状況ですが、あなたが一番望んでいるのはどのようなお考えでしょうか？理想や想像で構いませんので、教えていただけるとありがたいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T11:50:01",
       "utterance": "ゆっくり考えていただいて、構いませんので教えていただけるとありがたいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -370,7 +402,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:51:35",
       "utterance": "ありがとうございます。そのようなことで大丈夫です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -382,7 +415,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:54:31",
       "utterance": "お考えいただき、ありがとうございます。あなたはそのように、考えているのですね。楽しんで過ごして、お孫さんのことを考えてるのですね。とても素敵ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -394,7 +428,8 @@
       "role": "counselor",
       "time": "2024-02-28T11:56:24",
       "utterance": "こちらこそ、ありがとうございます。あなたは今の状況で、２人目のことについて、どのようになれば良いのか、考えがありましたら、教えていただきたいです。理想や、想像で大丈夫ですので、お願いします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -406,7 +441,8 @@
       "role": "counselor",
       "time": "2024-02-28T12:04:02",
       "utterance": "そのようにあなたは考えているのですね。何度も考えることをしていただき、ありがとうございます。２人目に関してとてもあなたが真剣に考えていることが伝わってまいりました。あなたの身体のこと、お仕事のこと、金銭的なことなど色々あると思いますが、最後に決めるのは夫婦であると思いますので、焦らず、ゆっくり、期日を夫婦で決めて決断されるのも良いと思います。一つの参考にしてみてください。申し訳ございません。そろそろお時間が近づいてまいりました。ここまでお話をしてきましたが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -418,13 +454,15 @@
       "role": "counselor",
       "time": "2024-02-28T12:06:50",
       "utterance": "ありがとうございました。そうですね。今後、あなたの納得する決断ができるように、私も願っております。最近は寒暖差が大きい季節となってきました。お身体には十二分に気をつけて過ごしてください。これで、相談を終了したいと思います。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-28T12:07:43",
       "utterance": "（ありがとうございました。この後、終了の合図をさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

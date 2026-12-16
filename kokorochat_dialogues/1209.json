@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:26:45",
       "utterance": "こんにちは。よろしくお願いします。準備ができましたら、ご連絡下さい",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:27:54",
       "utterance": "それでは、始めさせていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:28:30",
       "utterance": "こんにちは。カウンセラーの若松です。ご相談の前にお名前をお聞かせいただけますか？匿名でも大丈夫です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:29:30",
       "utterance": "ゆうさんですね。今日はどのようなご相談でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:30:31",
       "utterance": "はい。職場の先輩との関係ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:31:09",
       "utterance": "具体的にどのようなお悩みか教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:32:57",
       "utterance": "それは酷いですね！いつ頃からそのような事をされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:34:59",
       "utterance": "それは、ショックですよね！その先輩は前から、ゆうさんと折り合いが悪かったなどの関係だったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:37:31",
       "utterance": "そういう先輩なのですね。そういう方と同じ部署になってしまって、ゆうきさんも毎日気が重いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -118,7 +127,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:38:38",
       "utterance": "それはそうですよね。毎日憂鬱だと思います。他の人にも同じく嫌がらせをしているか感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +140,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:40:37",
       "utterance": "そういう先輩なのですね。厄介ですね。直接仕事で関わることが多いのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +153,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:42:53",
       "utterance": "そうなると、接点も多いですものね。毎日関わる時間も長いですし、本当にお辛い立場ですね。ゆうさんのこの辛い状況を分かってくれる方は会社にいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,13 +172,15 @@
       "role": "counselor",
       "time": "2021-01-20T10:45:49",
       "utterance": "そうですか。分かってくれる味方はいるのですね！それはちょっと心強いですが、さすがに先輩が悪口を言いふらしているとは言いずらいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-01-20T10:46:18",
       "utterance": "どうして、先輩がそんな事をするか、なにか思い当たることなど、ありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +192,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:48:23",
       "utterance": "一緒に高め合おうとは思わない人なのですね。残念な先輩です。ゆうさんが優秀なのも気に食わないのかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -190,13 +205,15 @@
       "role": "counselor",
       "time": "2021-01-20T10:50:45",
       "utterance": "なるほど。そういうタイプなのですね。ゆうさん、その先輩といるだけで修業ですよねー。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-01-20T10:50:51",
       "utterance": "それでは、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -208,7 +225,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:51:18",
       "utterance": "その先輩が機嫌のいい時ってありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,7 +238,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:54:28",
       "utterance": "本人の前では機嫌よく、見えないところで悪口。悪質ですね。ゆうさんは、いちばん今辛いのは、他の人に悪口を言いふらされていることですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -238,7 +257,8 @@
       "role": "counselor",
       "time": "2021-01-20T10:58:24",
       "utterance": "分かります分かります。それはそうですね。ゆうさんの言い分は、もっともだと思います。たとえば、直接「そういうことはやめて」といえるような感じではない？ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -262,7 +282,8 @@
       "role": "counselor",
       "time": "2021-01-20T11:01:14",
       "utterance": "困った人ですね。それでは、一緒にどういう方法が有効か考えさせて下さいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -274,19 +295,22 @@
       "role": "counselor",
       "time": "2021-01-20T11:01:23",
       "utterance": "まずは",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2021-01-20T11:02:45",
       "utterance": "先輩は後輩にマウンティングして、自分を誇示したいタイプだけど、上司から注意されると泣いてしまうような脆いところがある。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2021-01-20T11:02:50",
       "utterance": "そして、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -298,7 +322,8 @@
       "role": "counselor",
       "time": "2021-01-20T11:03:34",
       "utterance": "その先輩がそういう人であることを、周りの多くの人が認識している。あなたの見方をしてくれる人もいる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -310,13 +335,15 @@
       "role": "counselor",
       "time": "2021-01-20T11:05:08",
       "utterance": "こうして考えてみると、立場はゆうさんのほうが上であるような気がしますね。まず、マウンティングする人の特徴として「自分に自信がない」というのが挙げられます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2021-01-20T11:05:55",
       "utterance": "でもプライドが高いから「人に認められたい」とも思っている。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -334,13 +361,15 @@
       "role": "counselor",
       "time": "2021-01-20T11:06:36",
       "utterance": "そうですね。そういう部分はかなりあると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2021-01-20T11:06:49",
       "utterance": "そこで提案ですが",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -352,19 +381,22 @@
       "role": "counselor",
       "time": "2021-01-20T11:08:39",
       "utterance": "先輩の「まあ、ここはいいかも」という小さい部分を見つけて、そこを褒める。という習慣をつけてみませんか？小さなことでもいいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-01-20T11:09:36",
       "utterance": "たとえば、携帯カバーが可愛い！とか髪型に合ってる！とか、その程度の事でもいいです",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-01-20T11:10:11",
       "utterance": "似合ってる　間違いでした",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -376,7 +408,8 @@
       "role": "counselor",
       "time": "2021-01-20T11:11:06",
       "utterance": "いいです。いいです。まずは、小さいことなら、ゆうさんも「ま、それくらい言ってあげるか」って思えますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -394,7 +427,8 @@
       "role": "counselor",
       "time": "2021-01-20T11:12:54",
       "utterance": "そうですね。大きい事は褒めたくないですよね（笑）でも、こんな小さなことからでも、確実に変わっていきますよ。「小さな承認」の積み重ねで、先輩の意識にも変化があると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -406,7 +440,8 @@
       "role": "counselor",
       "time": "2021-01-20T11:15:17",
       "utterance": "その時に大切なのは、ゆうさん自身にストレスをためない事です。「先輩の承認欲求を満たして職場を円滑にしている仕事を行っている」と思うのはどうでしょうか？先輩の事は好きじゃないとしても、あくまでも業務と割り切るのです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -424,7 +459,8 @@
       "role": "counselor",
       "time": "2021-01-20T11:19:22",
       "utterance": "そうですね。たまに、ゆうさんのことを分かってくれる同僚に愚痴を聞いてもらうのもいいですね。このミッションに成功して、、ほんの少し、扱いやすい先輩になっているとよいです。そして、ゆうさんの気持ちも楽になるといいなと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -448,7 +484,8 @@
       "role": "counselor",
       "time": "2021-01-20T11:23:43",
       "utterance": "良かったです。できることから、少しつづやってみて下さいね。ゆうさんならできますよ！応援していますね。そろそろ時間ですが、少し心が軽くなったと聞いて安心しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -466,7 +503,8 @@
       "role": "counselor",
       "time": "2021-01-20T11:27:10",
       "utterance": "少しでも役に立てたなら、私も嬉しいです。それでは、今日の相談はここで終了させていただきますね。また何かありましたら、いつでもいらして下さい。少しづつ快適な職場になりますように。ありがとうざいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -478,7 +516,8 @@
       "role": "counselor",
       "time": "2021-01-20T11:28:02",
       "utterance": "おつかさまでした。それでは、終了させていただきます。ありがとうござました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

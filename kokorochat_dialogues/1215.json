@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2021-01-21T12:50:56",
       "utterance": "こんにちは。今日はよろしくお願いいたします。１３時開始でいいですか？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,19 +17,22 @@
       "role": "counselor",
       "time": "2021-01-21T13:00:27",
       "utterance": "１３時が来たので、始めますね。よろしくお願いいたします",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:00:48",
       "utterance": "＜ロールプレイ開始＞",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:01:25",
       "utterance": "こんにちは。相談員です。今日はどのようなご相談で来られましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +44,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:01:46",
       "utterance": "こんにちは。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:04:00",
       "utterance": "なるほど。もう少し詳しくお話をおききしたいので、良かったらあなたの性別とどのようにお呼びすればいいかを教えてもらっていいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,13 +82,15 @@
       "role": "counselor",
       "time": "2021-01-21T13:05:02",
       "utterance": "ミナさんですね。ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:05:31",
       "utterance": "ちなみにお子さんは何歳ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:06:35",
       "utterance": "お2人なんですね。両方とも同じ性別のお子さんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:07:32",
       "utterance": "女の子と男の子なんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:08:08",
       "utterance": "虐待かもしれない・子育てがわからないというお話ですが、どういったときにそう感じやすいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,13 +147,15 @@
       "role": "counselor",
       "time": "2021-01-21T13:10:12",
       "utterance": "そうなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:10:30",
       "utterance": "それは2人ともですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:12:12",
       "utterance": "感情的になってしまうと、ついつい怒ってしまう感じですか…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -166,13 +180,15 @@
       "role": "counselor",
       "time": "2021-01-21T13:13:21",
       "utterance": "手を挙げてしまうというお話がありましたが、結構ひどく叩いてしまったり、怒鳴ってしまったりという感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:14:12",
       "utterance": "他の家族の方は止めたり、注意はされませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,7 +200,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:15:13",
       "utterance": "なるほど。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -196,13 +213,15 @@
       "role": "counselor",
       "time": "2021-01-21T13:16:04",
       "utterance": "そうなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:16:17",
       "utterance": "見てるだけって感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,13 +239,15 @@
       "role": "counselor",
       "time": "2021-01-21T13:17:38",
       "utterance": "あまり、育児に協力的ではない…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:18:16",
       "utterance": "お子さんの世話はミナさんがほとんど1人でしている感じなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:20:27",
       "utterance": "上のお子さんは小学生で、それなりに自分の意見もいうでしょうし、2歳のお子さんはまだまだ手がかかる時期でしょうから、ミナさん一人でというのは、なかなか大変ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:22:05",
       "utterance": "余裕がないと、いっぱいいっぱいになりがちですものね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,13 +291,15 @@
       "role": "counselor",
       "time": "2021-01-21T13:24:02",
       "utterance": "そうなんですか。…虐待されたというのは、小さい時から、よく怒られたという事でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:24:25",
       "utterance": "叩かれたり、怒鳴られたり。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -286,7 +311,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:25:44",
       "utterance": "それは辛かったですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -304,13 +330,15 @@
       "role": "counselor",
       "time": "2021-01-21T13:28:30",
       "utterance": "今までのお話を聞いてて、ミナさん自身も辛い心境にあるというのが、伝わってきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:29:49",
       "utterance": "ご自身が体験されてきたことを、お子さんにはできるだけ避けたいということですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,7 +350,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:32:12",
       "utterance": "…カーッとなるときって、段階があると思うんです。例えば・お子さんがいうことを聞かない・ぐずぐずいう・自分の思い通りに動かない…だんだんそういう段階が重なってくると、イライラしませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -334,7 +363,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:33:49",
       "utterance": "段階がピークに達してくると、多分手が出たり、怒鳴ったりしてしまう状況になってくるのではないかと思うのですが、その点はどうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,7 +376,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:37:30",
       "utterance": "…ピークに達する時って、ご自身で（もう我慢できない！）とか感じたりしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -358,7 +389,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:38:57",
       "utterance": "怒っている最中なんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -370,19 +402,22 @@
       "role": "counselor",
       "time": "2021-01-21T13:39:28",
       "utterance": "なるほど。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:41:24",
       "utterance": "怒りをコントロールする方法って、いくつかあって。ぐっと怒鳴りそうな時に、一度深呼吸をしてみる。手が出そうな時に、手を組んでみる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:42:10",
       "utterance": "怒っている最中なのであれば、できるだけ早めに切り上げる感じに持っていくのは、どうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -394,7 +429,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:43:46",
       "utterance": "難しかったですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -412,7 +448,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:45:47",
       "utterance": "そうなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -424,7 +461,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:46:33",
       "utterance": "…感情的になっている時って、その感情が収まるまで、コントロールもしにくいし、その状況を続けてしまうと思うんです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -436,7 +474,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:51:24",
       "utterance": "全く怒らないというのが難しいのなら、怒った状況をできるだけ早く終わらせるようにしていくというのはどうでしょう？ぐずぐず言ったり、いう事を聞かない・動かない等の状況が出てきたら、少しだけでもいいから、距離を置いてみる。放っておけるなら、少し放っておく。処置や対応をしなければいけないのなら、処置や対応のみして、少し離れる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -448,7 +487,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:54:03",
       "utterance": "試されたことがあるんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -460,13 +500,15 @@
       "role": "counselor",
       "time": "2021-01-21T13:54:25",
       "utterance": "ネットで調べたり、色々ご自身で努力もされていらっしゃるんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T13:54:53",
       "utterance": "離れられない状況もあるなら、心理的に距離を置いてみてはどうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -484,7 +526,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:57:42",
       "utterance": "例えば、お子さんが泣いている時に（子供なりの理由があって泣いているんだな）と客観的に見てみるとか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -496,7 +539,8 @@
       "role": "counselor",
       "time": "2021-01-21T13:58:55",
       "utterance": "子供はまだはっきり言語化がしにくいから、泣いたり、ぐずったり等の態度で、自分の感情を表すことが多いんです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -508,7 +552,8 @@
       "role": "counselor",
       "time": "2021-01-21T14:00:59",
       "utterance": "子供には、子供なりの理由があるし、その責任を母親だからといって、ミナさんがすべて負うのも限界があります。子供は子供なりの視点・ミナさんはミナさんなりの視点がありますから、それぞれの言い分を聞いたり、話したりしてみる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -520,13 +565,15 @@
       "role": "counselor",
       "time": "2021-01-21T14:01:40",
       "utterance": "良かったら、試してみてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T14:02:25",
       "utterance": "どうしたいかがわかると、感情的になることが多分少なくなってくると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -538,7 +585,8 @@
       "role": "counselor",
       "time": "2021-01-21T14:03:59",
       "utterance": "「どうしたの？」と聞いてみたら、反応は何か返ってきませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -556,7 +604,8 @@
       "role": "counselor",
       "time": "2021-01-21T14:07:06",
       "utterance": "ただ泣いていたり、余計ぐずぐず言うこともあるかもしれないし、きっかけで感情的になってしまうこともあるかもしれないけど、その時は数秒でもいいので、その場から距離を置いてみてください。トイレに行ってみるとか。色々試してみてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -568,7 +617,8 @@
       "role": "counselor",
       "time": "2021-01-21T14:08:37",
       "utterance": "焦らず、少しづつやってみてください。…大変申し訳ないのですが、そろそろ終わりの時間が来てしまいます。また、何かあればいつでも気軽に、相談に来てくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -580,13 +630,15 @@
       "role": "counselor",
       "time": "2021-01-21T14:09:16",
       "utterance": "こちらこそ、ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-01-21T14:10:16",
       "utterance": "＜14時を過ぎましたが、ロールプレイ終了でいいでしょうか？＞",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -598,7 +650,8 @@
       "role": "counselor",
       "time": "2021-01-21T14:11:26",
       "utterance": "時間が長引きましたが、ロールプレイありがとうございました。詳細な感想は、レポートでお願いします。では終了しますね。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -610,7 +663,8 @@
       "role": "counselor",
       "time": "2021-01-21T14:12:03",
       "utterance": "こちらこそありがとうございました。お疲れさまでした。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

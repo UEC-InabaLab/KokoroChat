@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-07T20:55:25",
       "utterance": "（こんばんは。こちら入室しました。本日はよろしくお願いします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-07-07T20:56:48",
       "utterance": "（また時間になったらはじめさせてもらいますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-07-07T21:00:54",
       "utterance": "こんばんは。今日は相談に来てくださってありがとうございます。はじめに年齢、性別、相談したい内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2023-07-07T21:03:12",
       "utterance": "教えて頂きありがとうございます。離婚しようか悩んでいらっしゃるのですね。今の状況や相談様のお気持ちを詳しく聞かせていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T21:04:39",
       "utterance": "（誤字があり、大変失礼いたしました。正しくは相談者さまです。）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -58,13 +63,15 @@
       "role": "counselor",
       "time": "2023-07-07T21:07:29",
       "utterance": "そのような状況なのですね。毎日仕事や家事を頑張っているのに否定されるのは辛いですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T21:08:42",
       "utterance": "理解してくれていないと感じるのは否定される時ですか？それ以外にもそうお感じになることがあるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2023-07-07T21:10:26",
       "utterance": "仕事、家事、育児だけでなくお父様のお世話もしていらっしゃるのですね。それをお一人でやっていてはキツイと思われて当然だと思います。よく頑張っていますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2023-07-07T21:13:37",
       "utterance": "認めてもらえない状況が続く中頑張り続けるのはとても辛いことだと思います。認めてくれないというのは、具体的には感謝や労いの言葉がないということなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2023-07-07T21:16:23",
       "utterance": "そうですか…少しでいいので労いや感謝の言葉がほしいところですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -124,13 +134,15 @@
       "role": "counselor",
       "time": "2023-07-07T21:17:12",
       "utterance": "寡黙な方だと素直に気持ちを表現できないところがあるのかもしれませんね。どのようなことで否定されるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T21:17:54",
       "utterance": "もしくはどのような状況で否定されることが多いのか差し支えなければ教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,13 +154,15 @@
       "role": "counselor",
       "time": "2023-07-07T21:23:42",
       "utterance": "そうだったんですね。料理人に手料理を食べてもらうというのはそれだけでプレッシャーになるような気がしますが、それでも食事を作り続けているのはすごいと思います。頑張って作ったものを否定されるのは悲しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T21:25:02",
       "utterance": "パートナーの方は、お世話しにいくことを良く思っていらっしゃらないのですね。でも必要なことですものね…。相談者さまの他にお父様のお世話をしている方はいらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,19 +174,22 @@
       "role": "counselor",
       "time": "2023-07-07T21:28:12",
       "utterance": "教えて頂きありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T21:29:24",
       "utterance": "他にお世話をしてくれる人がいない状況だとやはり相談者さまとしては自分が行くしかないという状況ですよね。それを理解してもらえないのは辛いですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T21:30:22",
       "utterance": "相談者さまはパートナーの方にご自身の気持ちをお伝えしたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,7 +201,8 @@
       "role": "counselor",
       "time": "2023-07-07T21:32:07",
       "utterance": "質問の仕方が悪くてすみません。話せていないというのは離婚に対して悩む気持ちがあることについてでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,13 +214,15 @@
       "role": "counselor",
       "time": "2023-07-07T21:35:22",
       "utterance": "そうですね。離婚という言葉はとても強い言葉だと思うので相談者さまがお考えの通りまだ言わなくていいと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T21:36:45",
       "utterance": "これまでお話してくださった否定されると悲しいし、とても傷つくこと。少しでいいので、労いのや感謝の言葉が欲しいこと。もしかしたらパートナーはこういったお気持ちに気付いていない可能性もあるのかなと相談員は思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -220,7 +240,8 @@
       "role": "counselor",
       "time": "2023-07-07T21:44:29",
       "utterance": "そうですよね。否定されるのはとても辛いことですし、一緒に生活するパートナーだからこそ受け入れてほしいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -232,13 +253,15 @@
       "role": "counselor",
       "time": "2023-07-07T21:46:31",
       "utterance": "一緒にいる意味があるのかな、孤独だなと感じる日々が続くと離婚したほうがいいのかなと思うのは当然だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T21:47:12",
       "utterance": "パートナーの方は相談者さまのそういったお気持ちや話を聞いてくれそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,7 +273,8 @@
       "role": "counselor",
       "time": "2023-07-07T21:51:32",
       "utterance": "日々お忙しいと思いますし、なかなか話すタイミングやきっかけが掴めないかもしれませんがパートナーの方がそのようなお気持ちに気付いていなかったとしたら話すことで何か変化がうまれるかもしれませんよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -262,7 +286,8 @@
       "role": "counselor",
       "time": "2023-07-07T21:53:46",
       "utterance": "相談者様は仕事、家事、育児、お父様のお世話と日々本当に頑張っていらっしゃると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -274,7 +299,8 @@
       "role": "counselor",
       "time": "2023-07-07T21:56:29",
       "utterance": "少なくとも相談員はとても頑張っていらっしゃると感じました。その頑張りをパートナーにも認めてもらえたら、自信がもてるかもしれませんよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -286,13 +312,15 @@
       "role": "counselor",
       "time": "2023-07-07T21:58:11",
       "utterance": "相談の途中ですみません。終了のお時間が近づいてきてしまいました。今日は離婚について悩んでいるというご相談の中でパートナーのお話しや相談者様のお気持ちを聞かせていただきました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T21:59:06",
       "utterance": "もしよろしければまた次回、今日のお話しの続きができたらと思うのですが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -310,19 +338,22 @@
       "role": "counselor",
       "time": "2023-07-07T22:00:47",
       "utterance": "先ほどもお伝えしましたが、相談者様は本当に毎日頑張っていらっしゃると思います。お体ご自愛下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T22:00:55",
       "utterance": "ご質問ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-07-07T22:02:30",
       "utterance": "申し訳ありません。次回も同じ相談員ということがお約束できず別な相談員が担当させていただく場合があります。ただその場合、今回ご相談していただいた内容を把握した上でお話の続きを聞かせていただくことになります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -340,7 +371,8 @@
       "role": "counselor",
       "time": "2023-07-07T22:04:05",
       "utterance": "安心してまた次回ご相談ください。他に何か聞いておきたいことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -352,7 +384,8 @@
       "role": "counselor",
       "time": "2023-07-07T22:05:13",
       "utterance": "相談者さまの頑張りが認められて明るい気持ちで毎日を過ごすことができるよう願っております。それでは本日はここで相談を終了させていただいてもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -364,7 +397,8 @@
       "role": "counselor",
       "time": "2023-07-07T22:06:02",
       "utterance": "こちらこそ今日は相談にきてくださってありがとうございました。それでは相談を終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     }
   ],
   "topic": {

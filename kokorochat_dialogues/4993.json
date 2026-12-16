@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-05-05T20:53:18",
       "utterance": "（こんばんは。相談員役です。本日はよろしくお願いいたします。時間になりましたら開始しますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -22,7 +23,8 @@
       "role": "counselor",
       "time": "2023-05-05T20:56:00",
       "utterance": "（違いますよ。なので、内容は気にしないで大丈夫ですよ。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -34,13 +36,15 @@
       "role": "counselor",
       "time": "2023-05-05T20:56:35",
       "utterance": "（はい、こちらこそ、よろしくお願いします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:00:09",
       "utterance": "こんばんは。相談員です。まずはじめに、年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:02:15",
       "utterance": "そうなんですね。パワハラ研修ではどのようなことにモヤモヤしたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:04:24",
       "utterance": "ええ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:07:46",
       "utterance": "ありがとうございます。確認させていただきたいのですが、パワハラを訴えられた３人のうちの１人が訴えられてはいないけど、職場でパワハラをしている人に対して、「あの人変わってないよね」とおっしゃった、という意味でよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:09:11",
       "utterance": "当の本人に反省の色が見えないばかりか他の人の文句を言ってしまうなんて・・・それはモヤモヤしますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -124,7 +132,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:12:21",
       "utterance": "まさにその言葉の通りの出来事が起こったわけですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -142,13 +151,15 @@
       "role": "counselor",
       "time": "2023-05-05T21:13:22",
       "utterance": "そうだったんですね。そのような冒頭の言葉があったにも関わらず、前述の出来事があったのでは、なおさらモヤモヤされますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:14:00",
       "utterance": "当事者、ということは、相談者様がパワハラを受けられたということですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,13 +183,15 @@
       "role": "counselor",
       "time": "2023-05-05T21:17:40",
       "utterance": "それはとてもお辛い経験をされましたね。そして、当の本人が無自覚となると、怒りの気持ちも湧き出てくると思うのですが、いかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:17:59",
       "utterance": "またはあきらめの境地でもいいましょうか・・・相談者様としてはどのようにお思いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,13 +209,15 @@
       "role": "counselor",
       "time": "2023-05-05T21:23:42",
       "utterance": "怒りさえも通りこしてしまったのですね。やるせさなを感じますね・・・。もし、差し支えなければ、パワハラについて、どのようなことがあったのか教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:24:52",
       "utterance": "やるせさな→やるせなさ　の間違いです",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -232,7 +247,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:32:11",
       "utterance": "証明が難しいハラスメントなだけに、職場に与える影響も大きいですね。それだけに大きな課題だと感じました。また、会社の対応が追いついていない点においても、無力感を感じてしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -250,7 +266,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:33:46",
       "utterance": "そんなことがあったのですね。それでは、説明にいくこと自体に苦手意識を持ってしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -262,7 +279,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:34:32",
       "utterance": "録音内容についての検証についても納得がいかない状況だったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -286,13 +304,15 @@
       "role": "counselor",
       "time": "2023-05-05T21:38:25",
       "utterance": "そうなのですね・・・。確かにそういった回答となると、労基所へ行けばよかったのに、と",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:39:10",
       "utterance": "思われますよね・・・。職場でもほかにもパワハラで困っている方は多くいらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -310,7 +330,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:40:18",
       "utterance": "皆さん辛い気持ちを抱えながら頑張っておられるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,19 +343,22 @@
       "role": "counselor",
       "time": "2023-05-05T21:41:21",
       "utterance": "相談者様も、長年そういった思いを抱えながら、ここまで本当によく頑張ってこられましたよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:41:59",
       "utterance": "一方では、大好きだといえる仲間が近くにいる幸せも・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:42:34",
       "utterance": "その大好きな仲間たちとはいろいろな思いを共有うできているんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -346,7 +370,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:46:05",
       "utterance": "相談者様はそのように考えることができるんですね。素晴らしいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -358,7 +383,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:48:24",
       "utterance": "女性の職場なのですね。相談者様がおっしゃられるように、お互いの理解はとても大切ですよね。お互いを認め合ってこそ、良い職場の雰囲気も創られますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -370,7 +396,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:49:37",
       "utterance": "本当にそうですよね。一度に全部やろうとするととても難しいことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -382,7 +409,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:50:34",
       "utterance": "少しずつでも、今からでも何かできそうなこと、考えてみませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -394,19 +422,22 @@
       "role": "counselor",
       "time": "2023-05-05T21:51:02",
       "utterance": "例えば、挨拶も一つのコミュニケーションだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:51:22",
       "utterance": "そんなの当たり前、という見方もあると思いますが",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:51:55",
       "utterance": "ご自身を表現することの一つであり、相手に対して関心を持っているよ、というサインでもあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -424,7 +455,8 @@
       "role": "counselor",
       "time": "2023-05-05T21:53:59",
       "utterance": "パワハラ研修でモヤモヤされてお越しいただいたわけですが、相談者様はお互いの理解とハラスメントの限度のバランスが大切かなぁ、といった、とても大事な視点をお持ちですよね。なので、そういった相談者様なら、たとえ無視されていると感じても、積み上げることができるのでは？？と思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -442,13 +474,15 @@
       "role": "counselor",
       "time": "2023-05-05T21:55:49",
       "utterance": "相談者様はお強い方ですね。そしてあたたかいお気持ちを持たれたお母さんのような方ですね。ご自身のことよりも周りの方を常に感じながら時間を過ごされているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:56:22",
       "utterance": "お仲間さんがへっちゃらって言ってくれてるのは、相談者様が明るく対応されているからだと、私は思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -466,13 +500,15 @@
       "role": "counselor",
       "time": "2023-05-05T21:57:08",
       "utterance": "それはとても素晴らしいことですよ。ご自身を大切にできているから、周りの方も大切にできている、ということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:57:28",
       "utterance": "そんな相談者様がいるから、周りの方も明るい気持ちでいられるのだと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -484,13 +520,15 @@
       "role": "counselor",
       "time": "2023-05-05T21:58:45",
       "utterance": "パワハラについては、とても大変な思いを抱えられていると思いました。しかし、相談者様や周りのお仲間さんとの仲がとてもよさそうなので、今は少し安心しています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T21:59:53",
       "utterance": "パワハラを起こす相手のことを変える、ということはむずかしいけれでも、そういった職場において、相談者様がどのように在りたいのかを思いながら、お仲間たちと共に頑張っていく、ということはできるのかな？とおもいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -508,7 +546,8 @@
       "role": "counselor",
       "time": "2023-05-05T22:00:47",
       "utterance": "相談者様の視野の広さに驚いております。前向きな気持ちに、たくさんのエールを送りたいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -520,7 +559,8 @@
       "role": "counselor",
       "time": "2023-05-05T22:02:05",
       "utterance": "こちらこそ、今日は相談に来ていただきありがとうございました。相談者様の太陽のような明るさにこれからの希望を感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -532,7 +572,8 @@
       "role": "counselor",
       "time": "2023-05-05T22:03:02",
       "utterance": "情の深さを感じます。また何かありましたら、いつでもいらしてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -544,7 +585,8 @@
       "role": "counselor",
       "time": "2023-05-05T22:03:48",
       "utterance": "ありがとうございました。では、今日の相談窓口は終了させていただきますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -556,13 +598,15 @@
       "role": "counselor",
       "time": "2023-05-05T22:04:10",
       "utterance": "（ありがとうございました！ロールプレイを囚虜うしますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-05T22:04:27",
       "utterance": "（終了しますね　笑）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

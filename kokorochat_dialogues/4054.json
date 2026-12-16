@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-09-28T10:53:08",
       "utterance": "（こんにちは。本日はよろしくお願いいたします。時間になったら始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2022-09-28T10:59:47",
       "utterance": "(よろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2022-09-28T11:00:12",
       "utterance": "こんにちは、相談員です。はじめに、年齢、性別、相談内容をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:02:08",
       "utterance": "お子さんの部活動についてどんなことに悩んでいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:04:57",
       "utterance": "そうなんですね。雑用が集中している子達がいるのですね。例えば、どのような雑用があるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:07:05",
       "utterance": "ええ、そのような雑用をする人たちは部活動そのもの以外にも時間や体力を使いますよね。差し支えなければ何の部活動をされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:09:50",
       "utterance": "そうなんですね。私は卓球に詳しくないのですが、準備や片付けにどのくらいの時間がかかるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,13 +89,15 @@
       "role": "counselor",
       "time": "2022-09-28T11:10:33",
       "utterance": "ええ、そうなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2022-09-28T11:12:59",
       "utterance": "毎回、決まった子達が準備や片付けをするのは負担も大きいと感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:14:41",
       "utterance": "ええ、そうなんですね。あなたのお子さんは自らすすんで雑用をされているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:17:37",
       "utterance": "ええ、そうなんですね。そうすると逃げない子達が残ってやっている感じなのですね。理不尽に感じますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:19:34",
       "utterance": "ええ、それは不公平でもあるとも思いますが、あなたのお子さんは雑用についてどう感じているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:23:18",
       "utterance": "ええ、そうですよね。一部の子に集中していいたらそう思うのは自然なことと思います。顧問の先生がこのことを知っていた方がいいと思いますが、雑用については担当の先生はご存じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:26:45",
       "utterance": "そうなんですか。顧問の先生がすごい剣幕でどのっていたらお子さんたち、萎縮してしまいますね。緊張もするでしょうね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:28:23",
       "utterance": "ええ、それは心配ですね。そうしますと、顧問の先生としては誰が準備をしているかは気にしていない、気づいていない感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,7 +193,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:29:50",
       "utterance": "そうなんですね。このような状況ですと親御さんも不安になりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -196,7 +212,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:32:38",
       "utterance": "ええ、そのようなことを言われるのですね。お子さんの前でそのようなことを…、腹立たしいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -208,7 +225,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:34:53",
       "utterance": "卓球部に入っているお子さんは先生の言動から、準備などの雑用をせざるを得ないので、何とかやっているけれど本当は嫌だ、何とかしたいと思われているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -226,7 +244,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:39:33",
       "utterance": "ええ、なかなかそのような張り詰めた空気の中、言いにくいですよね。親御さんが言うのもどうかなと思う反面、間違っていることを正したいとも思われているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,7 +263,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:41:30",
       "utterance": "ええ、そうですよね。お子さんは一生懸命に頑張って卓球をされてきたのだと思いますから、このようなことでつらい思いをさせたくないと思われているのですね。お子さんのこと、とても大切に思われているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,7 +276,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:44:09",
       "utterance": "ええ、ただ親子で会話が少なかったりしてお子さんの状況に気づけなかったり関心が薄い方もいますので、そのように感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -268,13 +289,15 @@
       "role": "counselor",
       "time": "2022-09-28T11:45:17",
       "utterance": "ええ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2022-09-28T11:46:33",
       "utterance": "そうなんですね。きっと愛情や信頼があって安心して話せるのかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -292,7 +315,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:50:13",
       "utterance": "ええ、お友達とも部活動のお話ができるといくらかガス抜きができるのかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -304,7 +328,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:51:16",
       "utterance": "では、今日はどうしたらこの状況を改善できるかを一緒に考えたいと思いますがいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,13 +341,15 @@
       "role": "counselor",
       "time": "2022-09-28T11:51:50",
       "utterance": "ありがとうございます。こちらこそよろしくお願いします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2022-09-28T11:53:14",
       "utterance": "卓球部に所属している子の親御さんの集まりや繋がりはありますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -334,7 +361,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:55:04",
       "utterance": "そうなんですね。顔を合わせる程度ですと深い話はできにくいですよね。お子さんは今何年生でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,7 +374,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:56:47",
       "utterance": "小学生、中学生、高校生、どちらですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -358,7 +387,8 @@
       "role": "counselor",
       "time": "2022-09-28T11:58:21",
       "utterance": "そうなんですね。中学生でしたら、一つの提案になりますが、卓球部で話し合いの場を作り、当番制など導入するのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -370,13 +400,15 @@
       "role": "counselor",
       "time": "2022-09-28T12:00:50",
       "utterance": "すみません。説明が不十分でした。生徒さんだけで話し合って雑用を当番制にしたいと決めるのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-09-28T12:01:37",
       "utterance": "すみません。お時間になってしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -388,7 +420,8 @@
       "role": "counselor",
       "time": "2022-09-28T12:03:20",
       "utterance": "途中になってしまいましたので、よければまたお越しください。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -400,7 +433,8 @@
       "role": "counselor",
       "time": "2022-09-28T12:03:50",
       "utterance": "（時間が過ぎてすみませんでした。終了メッセージを流させていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

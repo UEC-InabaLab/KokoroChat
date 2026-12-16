@@ -10,13 +10,15 @@
       "role": "counselor",
       "time": "2024-06-16T09:51:55",
       "utterance": "(おはようございます、こちらこそよろしくお願い致します。10時になりましたら、始めさせていただきます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:00:09",
       "utterance": "こんにちは、相談員です。本日はお越しいただきありがとうございますはじめに、年齢、性別、本日のご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2024-06-16T10:01:40",
       "utterance": "お答えいただき、ありがとうございます。娘さんの不登校に関するご相談ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:02:27",
       "utterance": "娘さんの不登校について、どのようなことかもう少し詳しくお話しすることはできますか？お話ししやすいことからで大丈夫ですので教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:04:44",
       "utterance": "教えていただき、ありがとうございます。そうだったのですね、とても心配ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -64,13 +69,15 @@
       "role": "counselor",
       "time": "2024-06-16T10:06:36",
       "utterance": "そうなのですね、お父様としてもどうしてよいか、わからないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:07:22",
       "utterance": "娘さんとは、ご自宅でどのようなお話をしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:09:19",
       "utterance": "そのようにお考えていらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:11:47",
       "utterance": "そうなのですね、留年をもし娘さんがすることになるとしたら、お父様はどのように思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,13 +121,15 @@
       "role": "counselor",
       "time": "2024-06-16T10:13:36",
       "utterance": "そうなのですね、大切に思う娘さんの将来のことを心配しているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:14:09",
       "utterance": "ちなみに、娘さんが不登校になるきっかけはどのようなことがあったのか、お話しされていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,13 +147,15 @@
       "role": "counselor",
       "time": "2024-06-16T10:18:49",
       "utterance": "そうなのですね、大切な娘さんと色々お話しされていて、会話をされていたのですね。娘さんのお身体のことが心配ですよね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:19:34",
       "utterance": "そのような様子の娘さんに対しては、お父様はどのように考えましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:21:10",
       "utterance": "そのようにお考えなのですね、病院に行ってもダメであるとさらに落ち着かないですよね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -166,13 +180,15 @@
       "role": "counselor",
       "time": "2024-06-16T10:22:45",
       "utterance": "途方にも暮れてしまいますよね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:22:54",
       "utterance": "大切な娘さんの将来のことも考えつつ、留年のことを気にされていると思いますが、その他のご家族の方はどのようにお話しされているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,13 +206,15 @@
       "role": "counselor",
       "time": "2024-06-16T10:25:59",
       "utterance": "そうでしたか、パートナーさんも同じお考えなのですね。大切な娘さんのことを考えて色々な方法を探されているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:26:51",
       "utterance": "ちなみにパートナーさん（妻さん）は娘さんとはお話しはされていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,13 +226,15 @@
       "role": "counselor",
       "time": "2024-06-16T10:28:53",
       "utterance": "ご家族でもお話ができていないと、モヤモヤしてしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:29:31",
       "utterance": "お食事やお風呂に入る時やトイレに行く時とか顔を合わせる時もあるともいますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +252,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:32:10",
       "utterance": "そうなのですね、自宅での様子は理解しているものの、娘さんとお話しできないとしんどいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,7 +265,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:34:38",
       "utterance": "はい、大切な娘さんの気持ちを考えつつも、留年が親御さんは将来があるので心配であるとのお話をしていただきました。この相談で一緒に考えていきたいと思いますがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -256,7 +278,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:36:01",
       "utterance": "はい、ありがとうございます。もし、今娘さんとお話しできるとしたら、どのようなことを一番お話ししたいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +291,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:38:11",
       "utterance": "なるほどですね、高校二年生で留年が心配されているからこそ、学校のお話をしたいと思っているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -280,7 +304,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:39:30",
       "utterance": "ちなみに、お父様の中で、万が一、学校を辞めて娘さんが就職や専門学校に行きたいとお話になられたら、どのように思っていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +317,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:41:01",
       "utterance": "そうなのですね、高校を卒業することに、こだわっている理由はどんなことがありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,13 +330,15 @@
       "role": "counselor",
       "time": "2024-06-16T10:43:54",
       "utterance": "そうなのですね、お父様が大切に思う娘さんの将来のことも考えつつも、まずは娘さんの今現在のお気持ちを聴いてお話ししたいと考えているのですね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:44:08",
       "utterance": "ゆっくり今の気持ちを聴いてみたいですよね…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,7 +350,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:45:03",
       "utterance": "そうですよね、大切に思う娘さんだからこそ、本人のお考えをお聴きしたいと考えているのですね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -334,7 +363,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:46:19",
       "utterance": "そのように感じているのですね…。今お話を聴いてみて、自宅の中で少し会話をするのは「お食事の時」とうかがいましたが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -346,7 +376,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:47:35",
       "utterance": "そうだったのですね、今の現状で、食事の時にお話しするのはいかかですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -358,13 +389,15 @@
       "role": "counselor",
       "time": "2024-06-16T10:50:11",
       "utterance": "そのように思っているのですね。もし、よろしければ、お食事の時に、今度の週末など、お父様がご都合よい時に、娘さんの好きな場所や、落ち着いた自然のある場所や喫茶店など外に行き、ゆっくりとお話しするのも一つかと思いましたが、いかかでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-06-16T10:51:12",
       "utterance": "（自宅だと現実があるので、場所を変えるということで非日常も味わえると思ってご提案してみました）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -376,7 +409,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:52:34",
       "utterance": "お考えいただき、ありがとうございます。お父様としては高校の留年があり、将来を心配しているということもあると思いますが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -388,7 +422,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:53:36",
       "utterance": "まずは、大切な娘さんとのお話をして、今の娘さんのお気持ちを理解するということが、大切なことなのかと私は感じましたが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -400,7 +435,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:56:10",
       "utterance": "はい、ありがとうございます。お父様の娘さんとのお気持ちを大切にし、また、大切な娘さんを将来を心配して高校を留年させたくないという強い思いが伝わってまいりました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -412,7 +448,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:56:28",
       "utterance": "申し訳ございません。そろそろお時間が近づいてきました。ここまでおはなししてきましたが、いかがでしたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -424,7 +461,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:57:58",
       "utterance": "ありがとうございます。大切な娘さんを思う気持ちを素直にお話ししていただき、ありがとうございました。あなたならきっと娘さんとゆっくりお話しできると信じております。応援しております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -436,7 +474,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:59:02",
       "utterance": "また、お話したいことがありましたら遠慮なくお越しください。私はこの場所でお待ちしております。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -448,7 +487,8 @@
       "role": "counselor",
       "time": "2024-06-16T10:59:47",
       "utterance": "最近暑くなってきておりますので体調に気をつけてお過ごしください。これで相談を終了したいと思います。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -460,7 +500,8 @@
       "role": "counselor",
       "time": "2024-06-16T11:00:07",
       "utterance": "（お疲れ様でした。ありがとうございました。このあと終了の合図をいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:21:19",
       "utterance": "(本日はよろしくお願いいたします。時間になりましたら始めさせていただきます。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:30:51",
       "utterance": "こんばんは、相談員です。ここではどんなことでも、安心してお話ください。はじめに年齢、性別、相談内容を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:32:18",
       "utterance": "教えていただきありがとうございます。彼氏さんについてのご相談ですね。もう少し詳しく教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,19 +43,22 @@
       "role": "counselor",
       "time": "2023-07-03T19:34:40",
       "utterance": "そうだったのですね。ご相談にきていただきありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T19:35:11",
       "utterance": "あなたは束縛が強いかな？と感じてらっしゃるようですが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T19:35:39",
       "utterance": "どのような場面で束縛が強いと感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:39:05",
       "utterance": "それは確かに束縛が強いですね・・・彼氏さんに怒鳴られたり携帯を見せてほしいと言われた時は、あなたはどのような対応をとられているのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,13 +83,15 @@
       "role": "counselor",
       "time": "2023-07-03T19:41:49",
       "utterance": "確かに携帯を見せてと言われると、信用がないのかなと考えてしまいますよね・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T19:42:27",
       "utterance": "すぐカッとなる彼氏さんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:44:35",
       "utterance": "普段は優しいけど、怒るとすぐ怒鳴るんだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:45:25",
       "utterance": "怒鳴るだけかな？叩かれたり、手を出されたりはされてない？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:48:16",
       "utterance": "そっか・・・。叩かれそうになったことがあるんだね。急に怒鳴られると怖いよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:50:46",
       "utterance": "そうだよね。常に彼氏さんの顔色を伺って過ごしているんだもんね。それは疲れてしまうのもわかります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -148,7 +161,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:51:50",
       "utterance": "好きなんですね。お付き合いされてどれくらいなのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,7 +174,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:52:44",
       "utterance": "いつ頃から束縛が気になるようになったのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,13 +187,15 @@
       "role": "counselor",
       "time": "2023-07-03T19:54:45",
       "utterance": "その日から！彼氏さんはあなたを縛ることが愛情表現だと感じているのかもしれないね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T19:56:11",
       "utterance": "束縛や怒鳴ることが怖いと感じていることを彼氏さんにお話しされたことはあるかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2023-07-03T19:57:49",
       "utterance": "好きな人のために努力したいという気持ちはよくわかるよ。頑張っているんだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -202,19 +220,22 @@
       "role": "counselor",
       "time": "2023-07-03T19:59:25",
       "utterance": "そうなんだね。別れたくないというお気持ちは変わらないんだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:00:00",
       "utterance": "例え直接的に叩かれたりされていなかったとしても、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:01:06",
       "utterance": "怒鳴るという行為は、言葉の暴力にあたると思います。実際にあなたは恐怖を感じて彼氏さんの顔色を伺うようになってしまっているよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -226,7 +247,8 @@
       "role": "counselor",
       "time": "2023-07-03T20:03:12",
       "utterance": "別れたくないんだね。それほど彼氏さんのことが好きなんだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,7 +266,8 @@
       "role": "counselor",
       "time": "2023-07-03T20:06:35",
       "utterance": "そうなんだね。優しい彼氏さんだけどあなたを怒鳴ったり頭が悪いと言うのは、愛情表現だと感じるということかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,13 +279,15 @@
       "role": "counselor",
       "time": "2023-07-03T20:11:20",
       "utterance": "教えてくれてありがとう。今のあなたは彼氏さんのことで頭がいっぱいになっていて彼氏さんがいないと何も出来ないと感じているとのことだけど、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:11:48",
       "utterance": "今の彼氏さんとお付き合いするまではどのような生活を送っていたのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,13 +299,15 @@
       "role": "counselor",
       "time": "2023-07-03T20:14:21",
       "utterance": "実家に住んでいるんだね。きっとお付き合いする前のあなたは彼氏さんがいなくても普通の日常をおくれていたということは、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:15:11",
       "utterance": "彼氏さんがいなくても普通の生活は出来ていたということだよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -292,7 +319,8 @@
       "role": "counselor",
       "time": "2023-07-03T20:18:04",
       "utterance": "そうだよね。誰かに愛されて必要とされるのはとても嬉しいと感じるよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -304,7 +332,8 @@
       "role": "counselor",
       "time": "2023-07-03T20:21:30",
       "utterance": "そっか。初めて必要とされていることを感じたからこそ、別れたくない気持ちが強くなっているのかもしれないね。今あなたは彼に行動も思考も制限されてしまっていることが当たり前になってしまっているから、一人で何もできないと錯覚してしまっているのではないかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -316,7 +345,8 @@
       "role": "counselor",
       "time": "2023-07-03T20:26:24",
       "utterance": "そうなんだね。今は耐えられるのかもしれないけど、言葉で攻められたりすることであなたが傷ついてしまわないか心配です・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -328,19 +358,22 @@
       "role": "counselor",
       "time": "2023-07-03T20:27:45",
       "utterance": "もちろんです！いつでも相談にきてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:28:18",
       "utterance": "今は大好きな彼氏さんだし、別れたくない気持ちが強いということは理解できました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:28:54",
       "utterance": "今後また辛くなったり、何か危険を感じるようなことがあれば",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -352,31 +385,36 @@
       "role": "counselor",
       "time": "2023-07-03T20:29:22",
       "utterance": "いつでも相談に来てくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:30:20",
       "utterance": "どんなに好きな相手であっても、怒鳴ったり、行動を制限するようなことはしてはいけない行為であると思うので、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:30:58",
       "utterance": "お友だちが心配するように、今後何か起きてしまわないか心配になる気持ちはわかります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:31:23",
       "utterance": "時々でも、彼氏さんの行動を客観的に見てみるのも",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:32:21",
       "utterance": "いいのかもしれないですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -388,7 +426,8 @@
       "role": "counselor",
       "time": "2023-07-03T20:34:05",
       "utterance": "いつでもお待ちしています。どんな些細なことであってもいいので、いつでも相談にきてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -400,13 +439,15 @@
       "role": "counselor",
       "time": "2023-07-03T20:35:38",
       "utterance": "今日はあなたのお気持ちを話してくれて、ありがとうございました。またお聞かせしてくれるのをお待ちしています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-07-03T20:36:21",
       "utterance": "それでは終了とさせていただきます。ありがとうございました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

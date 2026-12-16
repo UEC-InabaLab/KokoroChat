@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-10T11:50:30",
       "utterance": "こんにちは。本日はよろしくお願いいたします。時間になったら始めていきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-07-10T12:00:02",
       "utterance": "こんにちは、相談員です。本日は相談にお越しいただきありがとうございます、ここでは安心してなんでもお話ください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:00:18",
       "utterance": "はじめに年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:01:43",
       "utterance": "教えていただきありがとうございます。これからについて不安を感じていらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:02:19",
       "utterance": "これからというのは具体的にどういうことかありますか？仕事や生活等",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:05:31",
       "utterance": "そうなのですね。ご自身のこれからの人生と、ご両親のことが不安なのですね。それはお辛いですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:05:59",
       "utterance": "収入のことを教えてくれましたが経済的な不安が大きいのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -88,19 +95,22 @@
       "role": "counselor",
       "time": "2023-07-10T12:09:37",
       "utterance": "そうなんですね。一人娘だからご両親の面倒を見ていかなくてはいけない。でも、自分自身の生活、面倒も見ていかなくてはいけない。ご両親のことも、自分のこともとなると、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:10:13",
       "utterance": "責任に感じて不安になってしまうのではないかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:10:27",
       "utterance": "今はどのように生活されているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:12:34",
       "utterance": "そうなのですね。今は一人暮らしということでよろしかったでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:13:42",
       "utterance": "教えていただきありがとうございます。いつ頃から不安な気持ちがありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,19 +148,22 @@
       "role": "counselor",
       "time": "2023-07-10T12:17:04",
       "utterance": "二、三年も、、、長い間一人で抱えてこられたのですね。お辛かったですよね。ご両親とは介護について等お話はされた事があるのかですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:18:27",
       "utterance": "失礼しました、お話された事があるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:22:27",
       "utterance": "何かありましたか？お話できそうでしょうか？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +181,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:30:52",
       "utterance": "そうなのですね。ご両親の衰えを感じるのは受け止めにくかったり、寂しさを感じたり、様々な気持ちで複雑になるのではないかと思います。実家へ帰って来て欲しいと言われたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -178,13 +194,15 @@
       "role": "counselor",
       "time": "2023-07-10T12:33:14",
       "utterance": "直接は言わないけど、そのように感じられたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:33:58",
       "utterance": "あなたはこれからどうしたいとか、こうできたら等お考えでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -202,13 +220,15 @@
       "role": "counselor",
       "time": "2023-07-10T12:35:38",
       "utterance": "そのようなことを言われたのですね。帰ってくることを期待しているように感じられて、どうしたらいいか迷いや不安があるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:36:26",
       "utterance": "ご両親のことを大切に思われているのですね。面倒は見たいとは思っているのですね。でも引っかかる部分がありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +252,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:39:42",
       "utterance": "そうなのですね。そのようなことを考えるとご両親に対して負い目のように感じるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -250,13 +271,15 @@
       "role": "counselor",
       "time": "2023-07-10T12:41:20",
       "utterance": "負い目に感じてしまうとしんどいですよね。ご両親の面倒を見ることで、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:41:43",
       "utterance": "少しは負い目を払拭できそうな感じがしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,13 +291,15 @@
       "role": "counselor",
       "time": "2023-07-10T12:43:06",
       "utterance": "それしか出来ないではなく、ご両親の面倒を見ようとされていることがすでに十分だと思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:43:30",
       "utterance": "大切に思われていて、ご両親も幸せだと思いますがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -292,7 +317,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:44:58",
       "utterance": "実の親だとしても介護は誰でもできることではないです。なのでご両親心配されていて、今後ことを考えていらっしゃるのはすごいことですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -304,7 +330,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:45:47",
       "utterance": "仕事であまり実家に帰れないのですね。今のお仕事にやりがいを感じていらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -322,7 +349,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:48:27",
       "utterance": "やりがいというよりも、人手の関係で忙しいのですねね。転職は難しいとお感じとのことですが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -334,7 +362,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:49:05",
       "utterance": "今まで転職経験はありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,7 +375,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:52:01",
       "utterance": "短大卒業後ずっと同じ会社で勤務されているのですね。長い間頑張ってこられたのですね。介護で実家に戻るとなると職場をどうするかも悩まれますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -364,7 +394,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:53:18",
       "utterance": "そうですよね。不安に感じてしまいますよね。どうして両立は難しいと感じられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -376,7 +407,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:55:19",
       "utterance": "そうなのですね。介護と仕事の両立は今までされていないし難しく感じ、不安になってしまうのも自然なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -388,7 +420,8 @@
       "role": "counselor",
       "time": "2023-07-10T12:55:52",
       "utterance": "ご両親の介護については差し迫った状況なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -400,13 +433,15 @@
       "role": "counselor",
       "time": "2023-07-10T12:57:03",
       "utterance": "そうなのですね、教えていただきありがとうございます。今日はこれからについて不安というご相談で、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T12:59:32",
       "utterance": "ご両親の介護のこと、自分のこれからや仕事についてお話して来ました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -418,7 +453,8 @@
       "role": "counselor",
       "time": "2023-07-10T13:00:21",
       "utterance": "ここまでお話されてみていかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -442,7 +478,8 @@
       "role": "counselor",
       "time": "2023-07-10T13:02:55",
       "utterance": "そうですよね。先のことを考えるとどうしたらいいかわからなくなったり、介護という未経験のことだったり、気持ちが沈んでしまうと思います。今日はお時間となってしまいましたが、また次回どうしていくのがいいのか一緒に考えてみませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -466,13 +503,15 @@
       "role": "counselor",
       "time": "2023-07-10T13:05:44",
       "utterance": "かしこまりました。誰かに話すことで少しは気持ちが楽になったり、方向性が見えてくるかもしれません。またいつでもお気軽にご相談ください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-07-10T13:06:11",
       "utterance": "本日はご相談いただきありがとうございました。終了メッセージを送らせていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

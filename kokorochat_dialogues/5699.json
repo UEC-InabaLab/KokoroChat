@@ -4,25 +4,29 @@
       "role": "counselor",
       "time": "2023-09-04T13:51:12",
       "utterance": "(こんにちは、時間になりましたらはじめさせていただきます。よろしくお願い致します。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-09-04T14:01:11",
       "utterance": "こんにちは、相談員です。よろしくお願い致します。今日はどんなご相談でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-09-04T14:14:05",
       "utterance": "お話しづらい状況でしょうか？もしよろしければ、性別とご年齢を教えていただけたらと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-09-04T14:26:15",
       "utterance": "今はお話難しそうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -40,7 +44,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:30:31",
       "utterance": "はい、大丈夫ですよ。残り３０分ですがよろしくお願い致します。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:32:00",
       "utterance": "ありがとうございます。今日はどんなご相談内容でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:34:38",
       "utterance": "そうなのですね。他にお子さんはいらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:36:32",
       "utterance": "お一人目ですと、なお更一緒に過ごす時間が尊いですもんね。一方でお仕事上、なかなか休みが取りにくい状況なのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -124,7 +132,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:38:20",
       "utterance": "できれば、一緒に過ごしたい気持ちがおありだけれど、周囲が許してくれないんですね。それはジレンマですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -142,7 +151,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:39:32",
       "utterance": "そうかもしれませんね、学校の先生ですと、残業が多いと世間では言われていますが、やはりそうなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +164,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:40:35",
       "utterance": "例えば、平日早く帰ることも難しそうですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,7 +183,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:41:46",
       "utterance": "なるほど、20時まで学校にいらっしゃるということはご自宅には何時に帰宅されますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,7 +196,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:42:53",
       "utterance": "２０時半ですと、奥様とお子さんはどう過ごされていることが多いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +227,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:45:51",
       "utterance": "そうなのですか、毎日大変ですね。相談者様のご家族に対する「思い」が伝わってきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -238,7 +252,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:48:03",
       "utterance": "本当にそうですね。授乳は母親しかできないことですもんね。最近は酷暑で疲れも溜まってきますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -256,13 +271,15 @@
       "role": "counselor",
       "time": "2023-09-04T14:49:31",
       "utterance": "ご自身の疲れもあいまってそう感じざるを得ないのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-09-04T14:50:10",
       "utterance": "今ご自身が辛いと感じていることを気づいているのが大事なことかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -280,7 +297,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:52:00",
       "utterance": "そう感じてらっしゃるのですね。無理かどうかはわかりませんが、考えは人それぞれではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -298,7 +316,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:54:42",
       "utterance": "そうなのですね。今後について検討されているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -316,7 +335,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:56:42",
       "utterance": "希望的観測にはなってしまいますが、少しでも男性が育休とりやすい世の中になればよいと微力ながら考えております。相談者様のようにジレンマを抱える男性の意見がとても重要だと思います。ただ今は体調が優れないようなのでそれが心配です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -328,7 +348,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:57:46",
       "utterance": "申し訳ありません、残念なことにそろそろ時間になってしまいます。ここまででお話足りない事や感じたことはおありでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -346,7 +367,8 @@
       "role": "counselor",
       "time": "2023-09-04T14:58:34",
       "utterance": "まずは周囲の理解が必要ということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -370,7 +392,8 @@
       "role": "counselor",
       "time": "2023-09-04T15:00:12",
       "utterance": "とんでもございません、またよければいつでも話にいらっしゃってください。次回は続きからお話いただけます。その後についてもまたうかがえればと思います。まだまだ暑い日が続きますのでご自愛いただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -382,7 +405,8 @@
       "role": "counselor",
       "time": "2023-09-04T15:01:04",
       "utterance": "（お付き合いありがとうございました。ありがとうございました。それでは失礼致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

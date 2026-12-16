@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:37:19",
       "utterance": "こんにちは、宜しくお願い致します。何だか、システムのトラブルが起きていたみたいで、お手数かけて申し訳ありませんでした。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:38:43",
       "utterance": "ありがとうございます。では、早速始めさせて頂きますが、時間は大丈夫ですか？何かご予定があるのなら、当初通り13時30分までに終わらせますが？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:39:52",
       "utterance": "「承知しました。では、はじめさせて頂きますね。」本日はご相談ありがとうございます。初めに、年齢と性別から教えていただいて宜しいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:41:27",
       "utterance": "ありがとうございます。今日はどうされましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:42:44",
       "utterance": "なるほど、転職ですか。もしよろしければ理由を詳しくお話頂けますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:45:44",
       "utterance": "ええ、ええ。ご家族やご家庭を大切になさっておられるのですね。それは当然だと思います。もしかして、単身赴任になるとかそんな感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:47:51",
       "utterance": "そうなんですね。厳しいという所を具体的にお聞きしてもよろしいでしょうか？もちろん、話せる範囲で大丈夫です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:49:00",
       "utterance": "ああ、進路。例えば、子供さんが転校しないといけなくなるという事でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:52:04",
       "utterance": "なるほど、確かにそれだと転職をお考えになるのも無理ないと思います。ご自分としてはどちらの方に気持ちが傾いていますか？それとも、どちらにも傾いてなく迷っている感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2022-02-19T12:54:49",
       "utterance": "ええ、ええ。そうなんですね。今も転職しようかと考えているけど、少し迷いがある、だからご相談に来られた、そんな所でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -124,13 +134,15 @@
       "role": "counselor",
       "time": "2022-02-19T12:56:23",
       "utterance": "承知しました。このコロナ不況での転職、誰しも迷うと思います。貴方の迷いが晴れて、良い決断ができるように一緒に考えたいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-02-19T12:58:51",
       "utterance": "そう言えば、迷っている事やいずれは転職しようと考えている事はご家族にはお話されたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:00:04",
       "utterance": "うんうん、そうでしたか。奥様は何とお話されてましたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,13 +167,15 @@
       "role": "counselor",
       "time": "2022-02-19T13:01:51",
       "utterance": "なるほど、あけないのならば、転職しても良いという事になりますかね。転職のどのあたりに迷われているのか、思い浮かぶ限りで良いので教えていただければ幸いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-02-19T13:02:03",
       "utterance": "具体的に考えていくと、少しずつ見えてくるかも知れませんので。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -172,7 +187,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:04:39",
       "utterance": "おお、そうなんですね。すでに動いておいでるとは！行動力があるとお見受けしました。その面接に受かったら、転職をお決めになるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -184,7 +200,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:08:49",
       "utterance": "おお、それは良かった。何だか私も安心しました。そうすると、今の少しの迷いというのは？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +213,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:12:38",
       "utterance": "ああ、なるほど！収入面が非常に大切ですね。迷いがあるのは最もです。収入面では今の会社の方が高い、もしく、すぐに給与に反映されるから、家計が助かる、という事ですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -208,7 +226,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:14:53",
       "utterance": "差支えければ、どの位の金額が違うのかお聞きしても良いでしょうか？その違いを別な所で埋める事が可能であれば、迷いも晴れてくるかも知れません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,7 +239,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:19:38",
       "utterance": "数百万、、それは迷いますね。その辺りの事も奥様とはお話されているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,7 +252,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:22:14",
       "utterance": "ええ、ええ、奥様はそこはご存じなのですね。数十万の埋め合わせをどうしようか、ご自分では何か考えておいでるのでしょうか？例えば、副業とか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +265,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:27:09",
       "utterance": "おお、素晴らしい！よりうまく行くように整えておけば、収入面での不安や今の迷いは解決できそうと感じましたが、如何でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,7 +278,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:28:35",
       "utterance": "その頑張り、私も見習いたいです。すみません、今日はそろろろ時間で相談しきれなかったと思いますが、貴方の迷いが完全に晴れ、経済面でも前と変わらず安定できる様にまたご相談下さればと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -268,7 +291,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:29:27",
       "utterance": "こちらこそありがとうございました。では、終了してもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -280,13 +304,15 @@
       "role": "counselor",
       "time": "2022-02-19T13:29:50",
       "utterance": "はい、失礼致します。【相談を終了しました。】",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-02-19T13:30:19",
       "utterance": "（少し遅くなりましたが、ご対応ありがとうございました。お疲れさまでした。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -298,7 +324,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:30:36",
       "utterance": "（お疲れさまでした。ロールプレイを終了してもよろしいでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -310,7 +337,8 @@
       "role": "counselor",
       "time": "2022-02-19T13:31:26",
       "utterance": "（ありがとうございました。また宜しくお願い致します。では、失礼致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

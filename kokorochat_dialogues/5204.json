@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-06-03T10:51:37",
       "utterance": "（本日はよろしくお願いいたします。お時間になりましたら、始めさせていただきます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:00:15",
       "utterance": "ご相談にお越しいただきありがとうございます。まず初めに・ご年齢と性別・ご相談内容を教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:02:20",
       "utterance": "仕事がとてもしんどいということですが、もう少し詳しく教えていただいてもよろしいですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2023-06-03T11:04:09",
       "utterance": "クレーム処理の仕事をされているのですね。なかなか大変そうなお仕事ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:05:04",
       "utterance": "ちなみにどういった関係のクレーム処理なのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:07:29",
       "utterance": "つまり現場監督をしていて、その仕事の一つとしてクレーム処理があるということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:08:19",
       "utterance": "現場監督の仕事はいつごろから始められたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:10:13",
       "utterance": "現場監督になる前はどういう仕事をされていたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:11:03",
       "utterance": "なるほど。すると、大学を卒業されてすぐに現場監督の仕事に従事されるようになったという形ですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -118,7 +127,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:12:55",
       "utterance": "あの・・「気分が落ち込んで　寝られません」とのお話でしたがそれはいつぐらいからなのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +140,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:13:42",
       "utterance": "それまではそうでもなかったということですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,13 +153,15 @@
       "role": "counselor",
       "time": "2023-06-03T11:15:38",
       "utterance": "そうなのですね。眠れないというのは寝つきがく、睡眠時間が短いというような感じでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:16:01",
       "utterance": "寝つきがく、→寝つきが悪くです。すみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -160,7 +173,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:16:31",
       "utterance": "どのくらいの睡眠時間なのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,7 +186,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:18:23",
       "utterance": "ちょっと短いような印象を受けますね。そういうことがたとえ３か月程度といっても続くと、体調面もつらそうな感じがしてしまいますが体調面はどうですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +199,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:19:38",
       "utterance": "その状況の中で日々の仕事をしているのはとても大変な感じがします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -196,7 +212,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:20:59",
       "utterance": "仕事自体に何か支障とか業務上のミスというかそういうのは出ていたりするのですか。あるいは寝坊して遅刻してしまった、とか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,7 +225,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:23:29",
       "utterance": "それは心配ですね。例えば、一緒に働いている人たちから、何か「大丈夫？」とか言われたり、気づかわれたりすることもあったのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,7 +250,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:27:07",
       "utterance": "「話す機会もない」というのは今のあなた様の状況の相談をする機会とかアドバイスをもらう機会ということでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -244,7 +263,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:28:53",
       "utterance": "ありがとうございます。ちょっとここまでをまとめてもよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -256,25 +276,29 @@
       "role": "counselor",
       "time": "2023-06-03T11:29:46",
       "utterance": "ありがとうございます。数分お待ちいただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:32:12",
       "utterance": "①　大卒後、現場監督となった。②　その仕事の一つに　　クレーム処理がある。③　３か月前頃から　　なかなか寝付けないようになり、　　睡眠時間は４～５時間程度。④　常に気だるくて、　　ぼーっとしている感じがある。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:32:21",
       "utterance": "⑤　その他業務に支障は　　今のところ出ていない。⑥　ただ、運転中に眠くなり　　危険を感じることはあった。⑦　職場の人も気にはかけて　　くれている。　　しかし、ちゃんと相談する　　機会もない。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:32:39",
       "utterance": "概ね、このような内容でよろしいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -286,19 +310,22 @@
       "role": "counselor",
       "time": "2023-06-03T11:33:27",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:34:46",
       "utterance": "ちょっと伺いたいのですがあなた様の中でどうなれば寝付きやすくなるとか、イメージはありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:34:51",
       "utterance": "例えば、「どこか気持ちを吐き出せる　所があればいいのに」とか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -310,7 +337,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:36:52",
       "utterance": "どういうことがいいことなのか見当がつきにくいという感じでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,7 +350,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:38:57",
       "utterance": "「心配事」というと「クレームが・・」という感じでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -334,7 +363,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:39:58",
       "utterance": "今直面しているクレームというのは「時期が過ぎれば　去ってくれるようなタイプ」のものなのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,7 +376,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:41:45",
       "utterance": "なるほど、すると「クレームが減ること」それ自体を期待するのは難しそうなかんじですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -358,7 +389,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:43:42",
       "utterance": "なるほど。それはかなりきつい感じがしますね。たまらないですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -370,7 +402,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:44:31",
       "utterance": "ちょっと次からの文章が長くなりますけど良いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -382,19 +415,22 @@
       "role": "counselor",
       "time": "2023-06-03T11:44:46",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:45:02",
       "utterance": "例えばどうでしょうかクレーム処理って相当ストレスがたまる、つまりそれだけ理不尽なこととか場合によっては「それ、現実的に無理ですよ」みたいなことを言われると思うんですけど・・・そういう時に・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:46:15",
       "utterance": "「なんでもあり」「何言ってもOK 」な方法や場所があれば何かあなた様の中で心持ちが変わるなんてことはあったりするのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -406,7 +442,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:48:28",
       "utterance": "ストレスがたまる↓心のモヤモヤを吐き出す↓気持ちが軽くなる↓寝付きやすくなるみたいな感じになれそうですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -418,19 +455,22 @@
       "role": "counselor",
       "time": "2023-06-03T11:51:29",
       "utterance": "そういう場所としてSNS相談の中で「ちょっと聞いてくださいよ」というのもあるでしょうし・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:51:39",
       "utterance": "「もっと毒を吐きたい」みたいなレベルですと",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:52:19",
       "utterance": "「イルカ」というアプリつまり「言いたいことを書き込むだけの　（それでいて、誰からも干渉は　　されない）アプリ」があるのですがそういうのを使うのはどう思いますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -448,13 +488,15 @@
       "role": "counselor",
       "time": "2023-06-03T11:55:13",
       "utterance": "そうですね。今までのはどちらかというと気持ちの扱いだったのですが",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-06-03T11:55:34",
       "utterance": "すみません。かぶってしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -484,7 +526,8 @@
       "role": "counselor",
       "time": "2023-06-03T11:59:01",
       "utterance": "ただ、その状況で睡眠不足で仕事をするとなるとパフォーマンスがなかなか上がりづらいのではないかと思うのですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -496,7 +539,8 @@
       "role": "counselor",
       "time": "2023-06-03T12:01:25",
       "utterance": "なるほど、そうなのですね。その、そういう状況の時に睡眠外来とかの病院に行かれるって人もいますが病院に行かれたりとかはされているのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -508,7 +552,8 @@
       "role": "counselor",
       "time": "2023-06-03T12:02:25",
       "utterance": "そういうところに行って相談をしてみるというのはどうお感じになりますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -520,7 +565,8 @@
       "role": "counselor",
       "time": "2023-06-03T12:03:33",
       "utterance": "お時間が過ぎてしまいましたがここまでお話をしてみていかがでしたか。すこしでも参考になることがありましたでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -532,7 +578,8 @@
       "role": "counselor",
       "time": "2023-06-03T12:04:51",
       "utterance": "ありがとうございます。少しでもお役に立てたら嬉しいです。もしまた、ご相談したいことがあればまたSNS相談をご活用ください。少しでもあなた様の睡眠状況が良くなることを願っております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -544,7 +591,8 @@
       "role": "counselor",
       "time": "2023-06-03T12:05:10",
       "utterance": "それでは終了のメッセージを流しますね。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -556,7 +604,8 @@
       "role": "counselor",
       "time": "2023-06-03T12:05:23",
       "utterance": "（ありがとうございました。　とても勉強になりました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

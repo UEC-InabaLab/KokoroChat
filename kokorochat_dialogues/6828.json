@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-05-06T09:50:56",
       "utterance": "（おはようございます。お時間になりましたら、始めさせていただきたいと思いますので、本日はどうぞよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:00:06",
       "utterance": "こんにちは、相談員です。本日はご相談に来て下さり、ありがとうございます。はじめに、年齢、性別、本日の相談内容を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:02:58",
       "utterance": "お答えいただき、ありがとうございます。そうなんですね。いつ頃からそう思うようになりましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +55,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:05:08",
       "utterance": "そうだったのですね。長い間、ずっとそれを引きずってこられているのはしんどい状態ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -70,7 +74,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:06:27",
       "utterance": "そうですか、その前からずっと疲れていたとは、どういうことですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,13 +87,15 @@
       "role": "counselor",
       "time": "2024-05-06T10:08:32",
       "utterance": "そうだったのですね。長い間、よく頑張ってこられていたのに限界を感じて疲れてしまったので、それが結果にでてしまったということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-05-06T10:09:24",
       "utterance": "ずっと、同じ一番を取り続けるということは、とても大変なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -106,13 +113,15 @@
       "role": "counselor",
       "time": "2024-05-06T10:11:25",
       "utterance": "そうなのですね、あなたはよくご自分のことを見つめておられ、2番になってしまっても、それに気がつけたことは素晴らしいことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-05-06T10:12:26",
       "utterance": "限界を感じられたり、疲れたなと感じられてから、気持ちに何か変化はありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +139,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:15:33",
       "utterance": "あなたは、そう思っておられるのですね。二番になった時からそのように感じているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +158,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:18:51",
       "utterance": "なるほど、あなたはそう思っておられるのですね。今までもあなたは、一番になるために相当の努力をされてきたと思います。だからこそ、ショックが大きかったのではないかと思いますが、あなたが一番にこだわってこられたのには、何か理由がありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +171,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:22:49",
       "utterance": "なるほど、そうだったのですね。それで、あなたは、お兄さまに負けないよう、今までずっと頑張ってこられたのですね。それが、2番になってしまったので、認めてもらえないのではないかと感じておられるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -184,7 +196,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:26:27",
       "utterance": "なるほど、あなたは、とても今でも、それを気にしてしまうくらい、今まで相当頑張ってこられたのだと思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -196,7 +209,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:29:33",
       "utterance": "あなたはそう思っておられるのですね。そう思い続けてしまうと自分を認めれなくて、とてもしんどいのではないかと感じますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -208,7 +222,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:30:41",
       "utterance": "そうですよね、あなたは今、学校の成績だけで優劣を感じてしまっているように感じますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +241,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:33:37",
       "utterance": "なるほど、そう思っておられるのですね。今はそう感じてしまうかもしれませんが、あなたとお兄さまは、同じ兄弟でもそれぞれに、才能や能力や個性があるかと思うのですが、それについてはどう思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +254,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:37:56",
       "utterance": "なるほど、そう思っておられるのですね。バイオリンができるなんて素晴らしいですね。お話をきいてきて、あなたはだれかに勝つために生きているのではないかと感じたですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,7 +267,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:40:31",
       "utterance": "そうですか、今まであなたは、よくできるお兄さまがおられたので、ご家族や周りの人たちに認めてもらうことがなかったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -262,7 +280,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:42:31",
       "utterance": "それはずっと悲しい思いをされてきたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -280,7 +299,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:45:07",
       "utterance": "そうですよね、そんな思いになってしまうのは当然のことだと思います。あなたは、もともとできるお兄さまに近づこうと、人一倍努力をして相当頑張てきたのですから、十分DNAを受け継いでいると思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -292,7 +312,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:47:49",
       "utterance": "頑張るのではなく、まずは周りの人から認めてもらう前に、ご自分をまず認めてあげてほしいなと思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -304,7 +325,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:52:35",
       "utterance": "そうですか、私がお話を聴いてきた中でも十分あなたはお兄さまに近づこうと相当頑張ってこられたこと、また、バイオリンも頑張ってこられたこと、それはお兄さまの影響を受けましたが、それがあったからこそ、がんばれたあなたは、ご自分でよく頑張ってきたよねと褒めてあげて良いことだと思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -322,7 +344,8 @@
       "role": "counselor",
       "time": "2024-05-06T10:59:25",
       "utterance": "そうでしたか、そうであれば新鮮かもしれないですね。それは、あなた今までにない一歩を踏み出している証拠だと感じます。今はそう感じてしまうかもしれないですが、あなたの良さはまだあなたが気がついていないだけで、たくさん眠っていると思います。もっともっとご自分を愛して、ご自分の喜ぶことをみつけて、それを伸ばしてみて下さい。それの基準は、ご自分が楽しいとか、嬉しいとか、喜びを感じることではないかと思いますがいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -334,7 +357,8 @@
       "role": "counselor",
       "time": "2024-05-06T11:02:50",
       "utterance": "ご自分の中に眠っている宝物探しをゆっくりとでいいのでみつけて磨いてみて下さいね。それではそろそろ終了のお時間がきてしまいました、本日はお話をしてみていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -352,7 +376,8 @@
       "role": "counselor",
       "time": "2024-05-06T11:06:58",
       "utterance": "それは良かったです。それはあなたが新しい人生を踏み出しているからそう感じらるのだと思います。こちらこそ、いろいろとお話をきかせていただいて、ありがとうございました。それをこれからはあなたのペースで頑張って下さいね。応援しています。また、何か困ったことがあったら、いつでもお越し下さい。それではこれで、本日の相談を終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -364,7 +389,8 @@
       "role": "counselor",
       "time": "2024-05-06T11:07:30",
       "utterance": "こちらこそ、ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     }
   ],
   "topic": {

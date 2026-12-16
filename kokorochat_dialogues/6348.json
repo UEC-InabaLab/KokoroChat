@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:18:18",
       "utterance": "こんにちは。相談員です。相談に来ていただきありがとうございます。はじめに、年齢と性別、相談内容を教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:19:20",
       "utterance": "教えていただきありがとうございます。どのようなご相談でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:22:44",
       "utterance": "そうなんですね。それは戸惑いや不安を感じますよね。いつ頃解雇されたのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:23:58",
       "utterance": "つい最近のことなのですね。そうなった経緯を教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,13 +74,15 @@
       "role": "counselor",
       "time": "2024-01-28T10:27:22",
       "utterance": "そんなことがあったんですか・・。それは戸惑いも大きいのではないかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T10:27:54",
       "utterance": "ハラスメントとは、具体的にどのようなことがあったのでしょうか。お話できる範囲で大丈夫ですので、教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:31:56",
       "utterance": "ええ、ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -106,13 +113,15 @@
       "role": "counselor",
       "time": "2024-01-28T10:33:12",
       "utterance": "ええ、ええ（聴いていますね）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T10:33:33",
       "utterance": "（分かりました。お待ちしています。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:35:20",
       "utterance": "（いえいえ、大丈夫です。よろしくお願いします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -160,13 +170,15 @@
       "role": "counselor",
       "time": "2024-01-28T10:37:46",
       "utterance": "そんなことがあったんですね。勇気を出して伝えたのにも関わらず、事実無根とされたのはとてもお辛かったと思います・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T10:39:11",
       "utterance": "一つ確認ですが、ハラスメントをした上司（奥様も同じ職場で子供もいる）と、ハラスメントを受けていることを報告した上司は別の方ということで合っていますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,7 +190,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:44:50",
       "utterance": "（私のメッセージは届いておりますでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -190,7 +203,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:45:53",
       "utterance": "（そうなんですね。やはり不具合があるようですね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -208,7 +222,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:47:06",
       "utterance": "（システム上の不具合かもしれませんね。とりあえず、11時まではロールプレイを続けてもよろしいですか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -220,7 +235,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:47:55",
       "utterance": "周囲の方で、誰かご相談できる方はいらっしゃいましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +248,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:49:13",
       "utterance": "ええ、ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -244,7 +261,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:50:02",
       "utterance": "そんなことくらい、、あなたにとってはとても大きな悩みをそのように言われてしまうと、悲しい気持ちになりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -256,7 +274,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:50:55",
       "utterance": "あなたは、今の状況がどうなればいい、とお考えでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,13 +293,15 @@
       "role": "counselor",
       "time": "2024-01-28T10:52:07",
       "utterance": "ええ、ええ、そのようなことがあって、今は気持ちの整理がつかないのも当然ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T10:53:48",
       "utterance": "まずは、あなたが勇気を出してハラスメントを報告したこと自体は、とても大事なことだったと思います。それに対して、事実無根とされたことや、慣れない仕事で失敗が続いたことで解雇されたことに関しては、私は会社に問題があるように感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -292,7 +313,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:54:45",
       "utterance": "一般的に、正当な理由もなく会社を解雇するのは禁じられています。今回のケースは法律上問題ないのかどうか、一度弁護士さんなど専門の方にご相談されるのも一つの方法かと思いましたが、いかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -304,7 +326,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:57:04",
       "utterance": "初回相談は無料で行っているところもございますし、行政（市役所）等で、無料で相談できるところについて聞いてみることもできるかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -316,7 +339,8 @@
       "role": "counselor",
       "time": "2024-01-28T10:59:30",
       "utterance": "はい、一度試してみられるのも良いかと思います。すみません、そろそろ終了のお時間になってしまうのですが、もし弁護士さんに相談できなかったり、悩みが続くようであれば、またいつでもご相談に来てくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:24:28",
       "utterance": "（こんばんは。本日はよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:25:57",
       "utterance": "（お時間になりましたらはじめさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:30:00",
       "utterance": "こんばんは。相談員です。本日はご相談に来てくださりありがとうございます。まず初めにご年齢、性別、本日のご相談内容を教えていただけますでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:30:47",
       "utterance": "よろしくお願いいたします。お子様のことについてですね。もう少し詳しくお聞かせいただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:33:24",
       "utterance": "学校に行きたがらないのですね。実際に学校には行かれるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:35:25",
       "utterance": "そうなのですね。お子様のことについてお話しいただきましたが、一番悩んでいること・困っていることはなんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,19 +88,22 @@
       "role": "counselor",
       "time": "2023-05-30T20:41:01",
       "utterance": "そうですよね。もしかしたら具合が悪いのかもしれないので心配ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T20:41:20",
       "utterance": "また会社も突発で休めないのでハラハラしますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T20:41:47",
       "utterance": "お子様が学校に行きたがらなくなったきっかけなどはなにかあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:43:48",
       "utterance": "特に学校でなにかあるわけではなさそうな感じなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:45:12",
       "utterance": "では勉強が嫌だったり、もしくは面倒くさい気持ちなどがあるのでしょうかか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:48:47",
       "utterance": "そうでしたか、家で勉強もやっていらっしゃるのですね。ではご相談者様も直接は聞いたことはないので原因もあまりよくわからないといった感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:50:58",
       "utterance": "では頭が痛いと言って実際に学校を休んだときは、家ではどのように過ごしているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:53:53",
       "utterance": "午前中には体調が落ち着いているようなのですね。それはよかったですね。ご相談者様からみて頭痛は本当にありそうなのでしょうか？それとも月曜日の朝などに限られているので心因性のものだと思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,13 +180,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:00:34",
       "utterance": "土日に長時間Youtubeやゲームなどで画面を見ていて、それも頭痛の原因になっていそうなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:01:41",
       "utterance": "いままでのお話を要約すると以下のように思いました。小学3年生のお子様が月曜日の朝などに頭痛を訴えて学校に行きたがらない。本当に頭痛があるのか心配なのと、ご相談者様の仕事に影響があって困っている。土日に長時間画面を見ているのが原因の一つかもしれないと考えている。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -184,13 +200,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:02:44",
       "utterance": "ゲームを長くやられているのですね。そのあたりも心配ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:03:02",
       "utterance": "また今回のカウンセリングで追加で話しておきたいこと、まだ話せていないこと、他に気になることや問題などはありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,13 +226,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:06:09",
       "utterance": "そうですよね、なにをすればよいかわからず不安ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:07:35",
       "utterance": "ただご相談者様は今回こちらのカウンセリングに来ていただき、息子様のことについてご相談者していただきました。また息子様のことを非常に思っていらっしゃり、心優しい方なんだなと感じました。これからどうするか一緒に考えていきましょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:08:53",
       "utterance": "まずは息子様と一度この件について直接話してみるのはいかがでしょうか？やはり頭痛の原因、もしくは学校に行きたくない原因を本人がどう思っているかを直接確認するのが一番かなと思いました。息子様と一度頭痛の件についてお話してみるのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -238,19 +259,22 @@
       "role": "counselor",
       "time": "2023-05-30T21:13:55",
       "utterance": "まずは頭痛で学校を休むことがあるのをとても「心配」していることを伝えるのがよいと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:15:11",
       "utterance": "そして一度本当に身体に問題がないか確認するためにも頭痛で学校を休んだ際に病院に行かれるのはどうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:16:58",
       "utterance": "その上でもし病気の心配がないということでしたら、頭痛にならないようにどうすればよいか一緒に取り組んでいきたいと伝えてみるのはどうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -262,7 +286,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:17:47",
       "utterance": "病院に連れていくのは気が進まないでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -274,13 +299,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:22:41",
       "utterance": "そうだったのですね。ご相談者様も「医者ではないのでわかりませんが」とおっしゃっていましたが、なにか本当に病気が潜んでいる可能性もなくはないと思ったのと、また頭痛の対処について実際に行動することでご相談者様が頭痛について心配していることを示せるかとも思ったのですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:23:51",
       "utterance": "では今のところ病院は必要ないということですので、息子様に頭痛にならないようにどうすればよいか一緒に取り組んでいきたいと伝えてみるのはどうですか？そのうえで頭痛の原因となることについて息子様に確認し、ご相談者様は休日の画面の見すぎが原因だと考えていると伝えるなど。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -298,13 +325,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:27:15",
       "utterance": "そうですね。まずは息子様とこのことについて直接話すことが第一歩だと思いますし、とても大きな一歩だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:27:53",
       "utterance": "ご相談者様は息子様のことを心配して今回カウンセリングに来ていただきました。いまは不安が大きいかと思いますが息子様想いのご相談者様ならきっと大丈夫だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -316,7 +345,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:28:57",
       "utterance": "はい、かげながら応援しております。そろそろ終了のお時間となりました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -328,13 +358,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:30:04",
       "utterance": "少しでもお役に立っていれば幸いです。ではこちらで終了とさせていただきます。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:30:26",
       "utterance": "（ありがとうございました！）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -352,7 +384,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:31:02",
       "utterance": "（それでは終了とさせていただきます。失礼いたします。大変お手数ですがお時間あるときにロールプレイの評価もよろしくお願いいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

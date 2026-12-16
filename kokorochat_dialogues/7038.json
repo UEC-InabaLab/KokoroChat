@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-06-22T16:52:42",
       "utterance": "(こんにちは。よろしくお願いします。お時間になったら始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2024-06-22T16:54:33",
       "utterance": "（ありがとうございます。特にリクエストはありませんので、お任せします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:00:06",
       "utterance": "こんにちは、相談員です。今日は相談に来てくださり、ありがとうございます。初めに、年齢と性別、本日の相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:03:22",
       "utterance": "学校がいやだとかんじているのですね。どんなところがいやなんですか。おもいつくことをおしえてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:04:18",
       "utterance": "こわい？それはしんぱいです。なにかこわいことがあるのですか。もうすこしおしえてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:05:31",
       "utterance": "そうなんですね。それはいやですね。どういうところがこわいのかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:06:33",
       "utterance": "それはこわいね。おなじクラスの子なのかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,13 +89,15 @@
       "role": "counselor",
       "time": "2024-06-22T17:08:18",
       "utterance": "そんな大きい子なんですね。大きい子なのにそんなことしてくるなんて、いやだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:08:37",
       "utterance": "どこでそういうことをしてくるのかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:10:12",
       "utterance": "学校の体育館でそんなことしてくるの？いやだね。そんなときは、まわりにお友だちとかはいないの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:11:15",
       "utterance": "そうなんだね。ひとりのときに、大きい子にそんなことされたら、とてもこわいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:12:45",
       "utterance": "みんなはいるけど、あなたがそういうことをやられているときには、どうしているの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:13:58",
       "utterance": "そうか、気がついていないのかな。あなたは、そんなときはどうするの？なんとかしてにげたりしているの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +161,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:14:42",
       "utterance": "そうなの？　じゃあどうしているの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +174,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:15:33",
       "utterance": "おわるまで・・・。そんなの、つらいよね。先生とか、おうちのひとにそうだんしてみた？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,7 +187,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:16:45",
       "utterance": "そうなんだ。そのあいての子は、あなたにだけどういうことをしてくるのかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +200,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:17:47",
       "utterance": "わからないんだね。おともだちにもはなしたことはないのかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,13 +213,15 @@
       "role": "counselor",
       "time": "2024-06-22T17:18:28",
       "utterance": "そうなんだ。そんなこわいおもいをしているのに、ひとりでがまんしているんだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:19:22",
       "utterance": "学校でやられていることなんだったら、先生にはお話してみればいいと思うんだけど。おはなししにくいのかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:20:00",
       "utterance": "お話ししにくいと思うのは、どうしてなのかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:21:01",
       "utterance": "そうなんだね。あなたは、学校のやすみじかんは、どんなふうにすごしているの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:22:19",
       "utterance": "ともだちとあそんでいるんだね。そうしたら、そのともだちは、あなたがこわいおもいをしていることには、きがついていないのかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:23:54",
       "utterance": "お友だちにだったら、こわい人がいるってことはおはなしできそうかな。どうですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,7 +285,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:25:06",
       "utterance": "びみょうなんだね。はんたいに、もしあなたのおともだちがこわい目にあっていたら、どう思う？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +298,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:26:08",
       "utterance": "おともだちといっしょのときは、こわい人は、いやなことはしてこない？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -286,13 +311,15 @@
       "role": "counselor",
       "time": "2024-06-22T17:27:25",
       "utterance": "あいては大きい子で、2年生のあなたにたいして、こわいことをしてくるのだから、ずいぶんひどい子だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:28:21",
       "utterance": "学校の中のことだから、先生にいった方がいいと思うのだけれど、ひとりでいいにくかったら、おともだちといっしょにいってみるのはどうかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -304,19 +331,22 @@
       "role": "counselor",
       "time": "2024-06-22T17:30:06",
       "utterance": "まきこみたくないって思うんだね。やさしいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:31:16",
       "utterance": "どうしてあなたがそんなひどいことをされているのか、わからないし、大きい子にかべにおしつけられたりしていたら、けがとかもしてしまうのではないかとしんぱいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:32:09",
       "utterance": "でも、あいてはおおきいこだから、おとなの力をかりた方がいいと思うのだけれど、どうですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -328,13 +358,15 @@
       "role": "counselor",
       "time": "2024-06-22T17:32:57",
       "utterance": "そうだよね。わたしもとてもしんぱいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:33:13",
       "utterance": "おうちの人にもはなせない？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,7 +378,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:35:04",
       "utterance": "おうちの人は、あなたがけがとかしてしまったら、とてもかなしいし、しんぱいだとおもいます。そうなるまえにそうだんしてほしいっておもうんじゃないかな。はなせないのは、どうしてなんだろう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -358,7 +391,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:36:01",
       "utterance": "はなしづらいってかんじるんだね。ほかのおはなしはしているの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -370,7 +404,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:37:31",
       "utterance": "そうなんだね。学校でどんなことがあったかとか、おうちの人にきかれたりしない？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -382,7 +417,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:38:46",
       "utterance": "そうなんだね。じゃあ、あなたから、どんなことをしたかとか、だれとあそんだとかおはなししてる？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -394,13 +430,15 @@
       "role": "counselor",
       "time": "2024-06-22T17:39:25",
       "utterance": "そうなんだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:40:51",
       "utterance": "さっきも話したけど、だれかおとなの力をかりた方がいいと思うのだけれど、先生もおうちの人もはなしづらいとなると、だれかたすけてくれそうな人はいるかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -412,13 +450,15 @@
       "role": "counselor",
       "time": "2024-06-22T17:41:57",
       "utterance": "きっと、とってもこわい気持ちやいやなきもちがあるから、ここへそうだんにきてくれたんだよね。きてくれてありがとう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:44:12",
       "utterance": "わたしもとってもしんぱいだけれど、ここではおはなしをきくことしかしてあげられないんです。そして、きいていて、だれか近くのおとなや、おとなにちかい人にたすけをもとめるのがいいと思ったんだけど、どうですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -430,13 +470,15 @@
       "role": "counselor",
       "time": "2024-06-22T17:45:38",
       "utterance": "そのこわい大きい子が、あなたにたいしてだけそういうことをしてくるのだったら、なるべくおともだちといっしょにいて、ひとりにならないようにするのもいいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:48:02",
       "utterance": "学校は、楽しいこともありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -448,7 +490,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:49:53",
       "utterance": "そうなんだね。それでも、学校は行っているんだね。がんばってるね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -460,7 +503,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:53:09",
       "utterance": "そうだよね、こわいし、たのしくないなら、いきたくないとおもってもあたりまえだとおもうよ。それでも、今は休まずに行っているの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -472,7 +516,8 @@
       "role": "counselor",
       "time": "2024-06-22T17:55:34",
       "utterance": "そうなんだね、がんばっているね。でもね、そういうきもちって、おうちの人にもはなしていいとおもうよ。あたりまえに学校に行っているのはえらいと思うけど、さっきもいったように、けがとかがあるととてもしんぱい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -484,19 +529,22 @@
       "role": "counselor",
       "time": "2024-06-22T17:57:52",
       "utterance": "おともだちをまきこみたくないともいっていたし、ひとりでなんとかしようとするのは、あなたががんばりやさんでやさしい子だからだと思うし、それはとてもすてきなことです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T17:59:49",
       "utterance": "だけど、あなたがひとりでがんばっていることは、はなしてくれないとわからないかもしれないから、だれか、ちかくの人にも「たすけて」って言えるといいですね。ここにそうだんにきてくれたみたいに。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T18:01:09",
       "utterance": "ざんなんだけど、もうおわりのじかんになってしまいました。そうだんにきてくれてありがとう。あなたが、こわいおもいをしないで、たのしくまいにちがすごせるようになることをねがっています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -508,13 +556,15 @@
       "role": "counselor",
       "time": "2024-06-22T18:01:59",
       "utterance": "「たすけて」っていいたくなったら、またいつでもきてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-06-22T18:03:00",
       "utterance": "（相談終了とさせていただきます。ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

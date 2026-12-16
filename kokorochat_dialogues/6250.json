@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-01-13T09:51:35",
       "utterance": "(こんにちは。本日はどうぞよろしくお願いします。10時になりましたら、始めさせていただきます。よろしくお願いします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:00:20",
       "utterance": "こんにちは。相談員です。本日は相談に来ていただき、ありがとうございます。はじめに、年齢、性別、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:02:52",
       "utterance": "お答えいただき、ありがとうございます。もう少し、詳しくおうかがいしたいのですが、今の会社についてどのようなことがあったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:06:09",
       "utterance": "そうだったのですね。そういう状況ですと、とてもお辛い心境であると思います。お子さんの進学が決まったのはいつ頃でしたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:08:58",
       "utterance": "そうだのですね。お答えいただきありがとうございます。この一週間の間、お辛い気持ちを抱きながら悩まれていたのですね。お子さんの進学が決まった時のお気持ちはいかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,13 +69,15 @@
       "role": "counselor",
       "time": "2024-01-13T10:10:53",
       "utterance": "うんうん。お子様のことを大切に考えているからこそ、現在の会社と進学のことで悩まれることは自然なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T10:11:24",
       "utterance": "そのことについて、パートナーさんやその他の方にはご相談されたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,7 +89,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:15:57",
       "utterance": "うんうん、そうだったのですね。志望校が決まってとても嬉しいことであると同時に、４月からは今の会社には通うのは難しいということだったのですね。一人で子育てと仕事を両立して生活してきたからこそ、それはとても混乱してしまったと私は感じたのですが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:20:07",
       "utterance": "うんうん、そうですよね。今まで５年の間、お子様を仕事と両立して一人で育ててきたからこそのお気持ちだと思います。お子様とは４月からの生活について、お話されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,13 +115,15 @@
       "role": "counselor",
       "time": "2024-01-13T10:25:49",
       "utterance": "そうだったのですね。お答えいただきありがとうございます。お子様は部活を一生懸命やりたいという意志で志望校を選択し、合格したとのことで、余計にお子様からも力になって欲しいという親子の信頼関係からこそのお話をされているのですね。とても素晴らしいことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T10:26:28",
       "utterance": "そのことでお仕事のことで悩まれていることだと思いますが、会社の方にはまだご相談されていないということなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:28:15",
       "utterance": "うんうん、そうだったのですね。課長にお話しされていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:31:10",
       "utterance": "お答えいただき、ありがとうございます。せっかく自分の今の状況について勇気をもって話をされたのに、上司にそのような態度をとられてしまい、とても途方に暮れてしまったと私は感じたのですが、あなたはどのように感じられましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -148,13 +161,15 @@
       "role": "counselor",
       "time": "2024-01-13T10:33:45",
       "utterance": "うんうん、そうですよね。今までお一人で大切なお子様を育ててきて、志望校にも合格し、希望通りに進ませてあげたいと思うのはとても自然なことだと思います。さらに、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T10:35:03",
       "utterance": "生活や学費のことも当然考えることと思います。上司にお話しされたから、少しだけ時間が経ちましたが、あなたが何か、今後のことで考えたことはありますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +181,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:36:33",
       "utterance": "うんうん、そうでしたか。何かその間で考えたことをお話しできることからでかまいませんのでお話しすることはできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +194,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:37:15",
       "utterance": "ありがとうございます。どのようなことを考えられましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,13 +207,15 @@
       "role": "counselor",
       "time": "2024-01-13T10:41:09",
       "utterance": "お答えいただき、ありがとうございます。お子様のことを真剣に考えいてるからこそ、様々な考えをされていて、とても真面目な親御さんであると感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T10:41:37",
       "utterance": "この中の３つに絞ろうというお考えなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,7 +227,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:44:07",
       "utterance": "うんうん、そうだったのですね。色々選択肢があると悩んでしまい、焦ってしまうかと思います。あなたの中でどの考えが一番今のところ良いのかなと考えておりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +240,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:46:40",
       "utterance": "なるほどですね。お答えいただき、ありがとうございます。お子様の生活もありますし、今の会社の転勤が一番良いということなのですね。そのことに対して、何か、会社に伝えることはできるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +253,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:50:41",
       "utterance": "うんうん、そうだったのですね。そのように言われてしまうと、戸惑ってしまいますね。決して自分勝手なことでないと私は感じております。状況は常に、変わるものであると思います。そのような中で、課長以外にお話ができる人はどなたか、いらっしゃらないのでしょうか？例えば、仲の良い同僚や、昔の上司などいればよいと思うのですが…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +266,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:53:58",
       "utterance": "うんうん、そうだったのですね。それは慌ててしまいますよね。支店長に以前、何かお話しされてからの、そのようなご経験があったということなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -256,7 +279,8 @@
       "role": "counselor",
       "time": "2024-01-13T10:55:48",
       "utterance": "そうでしたか、それはお辛い気持ちになったかと思います。ちなみに、お子様のご入学の手続きもあるかと思います。最終的な判断はどのくらいの期間があるのでしょうか？それとも転勤がらみだと、今すぐの決断が必要なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -268,13 +292,15 @@
       "role": "counselor",
       "time": "2024-01-13T10:57:47",
       "utterance": "そうだったのですね。３月ということは、まだ少し期間はあるが、もうすぐに決断にするという状況だと、焦ってしまうと思います。今の状況を変えるには、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T10:59:34",
       "utterance": "現実として、あなたが行動を起こす必要かと思います。例えば、課長と席に座って話を聴いてもらう場を改めて設けてもらう、または、少し勇気がいりますが、お子様の希望のために、支店長に話をしてみるのも一つかと思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -286,7 +312,8 @@
       "role": "counselor",
       "time": "2024-01-13T11:02:26",
       "utterance": "うんうん、そうですね。少し勇気がいると思いますが、今の状況をお子様の素晴らしい人生を送るために、ちょっとした行動をしてみるのも良いかと思い、お話いたしました。お話の途中なのですが、申し訳ございません。そろそろ相談終了の時間が近づいてまいりました。ここまでお話をしていただいていかがでしたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -298,7 +325,8 @@
       "role": "counselor",
       "time": "2024-01-13T11:05:07",
       "utterance": "ありがとうございます。今までお子様と生活をしてきて、とてもあなたがお子様の人生のことをしっかりと考えた上でのご相談であったと思います。まだ少しだけ時間があるかと思います。どうぞ、あなたのご体調にもきをつけながら、お子様のことを考えていただければと思います。本日は貴重なお話を聴くことができました。ありがとうございました。これで相談を終了したいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -310,7 +338,8 @@
       "role": "counselor",
       "time": "2024-01-13T11:05:44",
       "utterance": "（ありがとうございました。お疲れさまでした）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

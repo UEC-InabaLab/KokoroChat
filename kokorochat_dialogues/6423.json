@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-02-12T09:50:37",
       "utterance": "おはようございます。10時から始めさせていただきます。どうぞよろしくお願いいたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:00:45",
       "utterance": "こんにちは、相談員です。ご相談にいらしてくださりありがとうございます。はじめに年齢と性別、ご相談内容を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:01:52",
       "utterance": "ありがとうございます。部下の方のことで悩んでいらっしゃるのですね。具体的にはどのようなことで悩んでいらっしゃるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +49,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:02:45",
       "utterance": "はい、大丈夫です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -58,7 +62,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:04:19",
       "utterance": "どうぞ続けてください",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -88,7 +93,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:10:02",
       "utterance": "なるほど、そうなんですね。時短勤務している女性の部下の方が、不明点があってもそのままにしてしまったり、組織のルールとしてあなたが注意をすると謝罪の長文ラインが来たりするのですね。それは上司としては、どのように扱っていいのか困ってしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -100,7 +106,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:11:21",
       "utterance": "あなたとしては、その部下との関係の中でどこが一番の悩みですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,13 +119,15 @@
       "role": "counselor",
       "time": "2024-02-12T10:14:12",
       "utterance": "なるほど、報・連・相をきちんとして欲しいということなんですね。確かにそれは組織の中ではとても大切なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T10:15:14",
       "utterance": "そのことに関して、その方と直接お話しされたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +139,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:18:05",
       "utterance": "なるほど、きちんと伝えられているのですね。でも部下の方にはそれが通じないということなんですね。それでは、あなたは困ってしまいますね。ちなみにあなたが伝えたときには、部下の方はどのような反応をされるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +152,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:25:15",
       "utterance": "そうなんですね。そういう風におっしゃるのですね。あなたがおっしゃるように、それでは報告ができなかった理由にはなりませんね。部下の方は頑張り屋さんだということを最初に教えていただきましたが、勤務時間中はしっかりとお仕事をされているということですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,7 +171,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:27:24",
       "utterance": "そうなんですね。ではなぜ最近は確認をされないのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +190,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:31:37",
       "utterance": "なるほど、そうなんですね。プロジェクト自体があまりうまく進んでいないので、全体的な雰囲気があまりよくないということなのですね。それで、周りに迷惑をかけたくないと思われているのかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -196,7 +209,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:36:42",
       "utterance": "なるほど、そうなんですね。時短でなければもっとできるのに、と思われるのはどんなところからそのようにお感じになりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +228,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:41:02",
       "utterance": "そうなんですね、ご本人がそうおっしゃるのですね。ご本人がマイナスに捉えていらっしゃるように感じられるのですね。頑張り屋さんで責任感が強い方なのかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -226,7 +241,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:43:48",
       "utterance": "そう思っていらっしゃるんですね。あなたと部下の方はコミュニケーションはうまく取れているとお感じですか？先ほどは、報・連・相の話をしても、あまりその方には通じていないように教えていただきましたが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +260,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:45:48",
       "utterance": "そうなんですね。その部下の方は周りのプロジェクトメンバーの方たちともコミュニケーションは取れているように感じていらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,7 +279,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:49:27",
       "utterance": "先ほど時短でみんなに迷惑をかけているように感じている、ということも教えていただいたので、質問させていただきました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -298,7 +316,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:57:26",
       "utterance": "そうですね、確認や質問がないとスムーズには進みませんね。時短であってもプロジェクトチームの一員としての責任があることをお伝えしてみられたらどうでしょうか？もしかしたら時短だから、そこまで考えていないのかもしれないと感じたのですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -316,7 +335,8 @@
       "role": "counselor",
       "time": "2024-02-12T10:59:48",
       "utterance": "そうですね、先ほどもそういうお話しでしたね。申し訳ありません、お時間となってしまいました。ここまでお話しされてみていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -334,19 +354,22 @@
       "role": "counselor",
       "time": "2024-02-12T11:01:24",
       "utterance": "はい、プロジェクト頑張ってください。部下の方ともお話しできるといいですね。ありがとうございました。またいつでもいらしてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:01:52",
       "utterance": "（ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-12T11:02:52",
       "utterance": "（ロールプレイを終了させていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

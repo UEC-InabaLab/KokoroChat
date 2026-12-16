@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:25:41",
       "utterance": "（おはようございます。10:30~ロープレよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:27:19",
       "utterance": "（お時間になりましたら、またお声がけいたします。では、まもなくですが、よろしくお願いします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:31:28",
       "utterance": "（10:30です。始めますね。あらためて、よろしくお願いします。）こんにちわ。相談ありがとうございます。今日はどうされましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:33:24",
       "utterance": "そうなんですね。もっとお話し聞かせてくださいね。学年と性別、もしよかったら、どうお呼びしたらいいか、お名前も教えてもらっていいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:34:53",
       "utterance": "ありがとうございます、さくらさん。来月から高１、ということは、受験して学校も新しくなるのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:36:44",
       "utterance": "そうね、公立だと、同じ中学や近隣中学の知り合いとか、少しはいそうかな、と思うんだけど、もしかして、全く新しい学校に行くの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:39:33",
       "utterance": "そうなのね。でも、新しい学校、新しい先生、新しいクラスメイト、、、不安だよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:40:11",
       "utterance": "友達できるか不安、というのは、なにか気にしていることがあるの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,13 +114,15 @@
       "role": "counselor",
       "time": "2021-03-28T10:41:37",
       "utterance": "自信ないのね。。。さくらさんが、自信をもてなくなったこととか、なにかあったのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-03-28T10:42:40",
       "utterance": "思い出すの、苦しい？大丈夫？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:43:06",
       "utterance": "うんうん、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -136,7 +147,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:46:02",
       "utterance": "それはつらかったね。。。やめちゃうと部活の友達が離れていってしまったんだね。。。クラスの友達とはどうだったの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,7 +160,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:49:04",
       "utterance": "あー、、、ごめんね、つらかったことを聞いちゃって。。。一人でいることが多かったから、このまま高校に行っても同じかな、と思って自信がないのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,7 +173,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:50:02",
       "utterance": "そうなのね。ごめんね、つらいことを聞いちゃって。話してくれてありがとうね。だから、自信がなくなっちゃったのか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -172,7 +186,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:51:05",
       "utterance": "そうとも限らないよ、さくらさん、高校では、友達つきあいが、どうなったらいいな、って思ってる？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +199,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:53:34",
       "utterance": "うんうん、心を許せる親しい友達と、一緒に過ごす仲間と、そういう友達関係が、さくらさんには心地いいのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -196,7 +212,8 @@
       "role": "counselor",
       "time": "2021-03-28T10:56:09",
       "utterance": "中学では、できなかったの、、、悲しいね。でもね、こうして、ここに相談に来てくれたのは、高校では、友達つくりたいから、だよね？どうしたら、さくらさんに友達ができるか、一緒に考えさせてもらってもいい？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -208,25 +225,29 @@
       "role": "counselor",
       "time": "2021-03-28T11:00:16",
       "utterance": "ありがとうね、さくらさん。さくらさんのいい子だな、って思うところは、自分のこと、振り返っていて、人のせいにしていないところだと思うのね。中学でさみしかった原因について、部活をやめたこと、自分から仲間に入ろうとしなかったこと、って言ってたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-03-28T11:03:20",
       "utterance": "お話し、大丈夫？悲しくなっちゃったなら、さくらさんの話しやすいことから、また聞かせて。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-03-28T11:03:58",
       "utterance": "（すみません、ネットが重くて、やりとりのテンポが乱れました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2021-03-28T11:04:33",
       "utterance": "お話し続けて大丈夫？悲しくなっちゃった？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:06:08",
       "utterance": "えー、そんなことがあったのね。それは、さみしかったね。。。リアルでは一緒にいたのに、、、？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -256,7 +278,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:08:33",
       "utterance": "うん、そうなのね。。。さくらさん、今思い返してみると、どう？「出遅れた」と気づいた時に「ライングループに入れて」と言えばよかった、とか？「ついていけなくなって」たから「ま、いいか」と思ったか？それとも？どんな気持ちだったんだろう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +291,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:10:21",
       "utterance": "その時は、行動できなかったんだー。。。もし、似たようなことが高校で起こったら、さくらさん、どうすればいいと思う？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -280,7 +304,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:12:52",
       "utterance": "そうだね、ごめんね。やっぱり、学校で一緒にいるだけじゃなくて、ライングループでもつながっていたいのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -292,13 +317,15 @@
       "role": "counselor",
       "time": "2021-03-28T11:15:53",
       "utterance": "「いたかった」って、過去形？これからのお友達付き合いでは、どう？親友がいて、一緒にいる仲間がいて、ライングループでも繋がって、という友達づきあいがしたいかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-03-28T11:16:23",
       "utterance": "中学のそのことが、本当に、さくらさん、ショックだったんだね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -310,7 +337,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:19:08",
       "utterance": "うんうん、中学では、まだ、できなかったけど、今度は、高校、いろんなことが新しくなるから、試してみるチャンスかもよ。さくらさんが、新しい友達のことをあんまり知らないように、新しいクラスメイトや部活メンバーも、さくらさんのことを知らないから、あんまり気にしないでも大丈夫かな、と思うんだけど、どうかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -322,13 +350,15 @@
       "role": "counselor",
       "time": "2021-03-28T11:22:54",
       "utterance": "うん、実はね、私は、中学の時、運動が苦手でニキビがいっぱいで、イケてなかったのね。中学高校一貫校だったから、高校で変わることができなかったんだけど、外の大学に入って、ちょっと頑張って殻を破ってみたんだ。そしたら、彼氏もできたし、楽しくなったことがあるの。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2021-03-28T11:23:19",
       "utterance": "大学デビュー、ってやつ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -340,7 +370,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:27:37",
       "utterance": "そうか。。。今はラインがあるからね。。。怖いけど、ラインでつながる友達関係、続けるのと、ラインはないけど、学校でさくらさんらしくいるのと、どっちが幸せ？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -364,13 +395,15 @@
       "role": "counselor",
       "time": "2021-03-28T11:33:10",
       "utterance": "そうか。。。繋がってるのが、安心で、さくらさんらしいんだね。飛び込んでいくのが苦手だったら、先回りしてグループに入っちゃう、とか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-03-28T11:34:44",
       "utterance": "さくらさんみたいに、ラインが怖い、って思って、リアルなお付き合いを大切にする友達もいるかも知れないな、って、思ったけど、そういうお話し、してみる勇気あるかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -382,7 +415,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:37:16",
       "utterance": "そうね、ふたりきりになった時、この子とは同じ考えかも、って思える子に、ラインはあんまり得意じゃない、って打ち明けてみる、とか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -394,7 +428,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:37:59",
       "utterance": "（ごめんなさい、お時間オーバーしてしまいまして。。。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -406,7 +441,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:40:25",
       "utterance": "（では、お言葉に甘えて、もう少し。。。ありがとうございます。）うんうん、中学の時のことを思い出して「あの時、ああしておけばよかったかな？」と思うことで、さくらさんが、ちょっとの勇気でできることから、始めてみるのはどうかしら？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -418,7 +454,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:42:43",
       "utterance": "そう！ごめんね、もっと、どういう時に、どういう話を友達としたらいいか、一緒に考えたかったんだけど、お時間になっちゃったの。もし、よかったら、さくらさんが新しい友達づくりのために、やってみようと思えること、また、聞かせてもらってもいいかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -430,13 +467,15 @@
       "role": "counselor",
       "time": "2021-03-28T11:44:59",
       "utterance": "ありがとう、さくらさん！（延長ありがとうございました。クロージングに入りますね。昭和の女子高生の自己開示は、いまどきのJKには軽くいなされましたね（笑）勉強になりました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-03-28T11:48:44",
       "utterance": "（なにかございますか？もし、なければ、忌憚なき評価で書いていただき、終了メッセージをお送りして締めたいと思いますが、いかがですか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -448,7 +487,8 @@
       "role": "counselor",
       "time": "2021-03-28T11:49:48",
       "utterance": "（恐れ入ります(^^;では、メッセージ送って終了いたします。ありがとうございました！！）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

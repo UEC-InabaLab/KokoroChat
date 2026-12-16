@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2021-05-05T13:50:54",
       "utterance": "（こんにちは。本日はよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2021-05-05T13:53:02",
       "utterance": "（お時間になりましたら、またお声をかけさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:00:04",
       "utterance": "（では、始めさせていただきます。ご準備よろしいでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2021-05-05T14:00:49",
       "utterance": "こんにちは。相談員です。お越しくださりありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:01:05",
       "utterance": "本日は、どのようなご相談でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:01:58",
       "utterance": "ええ。なんでもお聞きしますので、良かったらお話をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:03:15",
       "utterance": "そうだったんですね…。それは、お辛いですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:05:00",
       "utterance": "そうなのですね。それはお悩みですよね。よければ、もう少し詳しくお話をお聞きしてもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:06:45",
       "utterance": "ええ。（聞いていますね。）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:09:09",
       "utterance": "お話してくださってありがとうございます。そんなに来ると、心が苦しくなってしまいますよね。しかも、匿名でなんて。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +146,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:11:30",
       "utterance": "そうですよね。誰だかわからない人に攻撃されるのは、不安になってしまうのも当然だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -148,13 +159,15 @@
       "role": "counselor",
       "time": "2021-05-05T14:15:16",
       "utterance": "うんうん。気持ちが重くなって、そう感じてしまうのも無理はありません。気持ちを打ち明けてくださってありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:15:51",
       "utterance": "良かったら、なんとお呼びすればいいか、教えていただけますか？ニックネームでも構いません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +179,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:16:44",
       "utterance": "ありがとうございます。チカさんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -178,7 +192,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:17:42",
       "utterance": "チカさんの気持ちが少しでも軽くなるように、お手伝いさせていただきたいと思っています。もう少し、質問してもいいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -190,7 +205,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:18:57",
       "utterance": "ありがとうございます。その、書き込みは何の媒体で送られてくるのでしょうか？Twitterなどでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +218,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:21:31",
       "utterance": "なるほど。色々な方法で送ってこられるんですね。困惑するし、怖いですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -214,7 +231,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:25:01",
       "utterance": "そうですよね。どうしてって思いますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -226,7 +244,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:26:20",
       "utterance": "学校に行きたくない気持ちは、書き込みが学校の人かもしれないという不安な気持ちのせい、というのが大きいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -238,13 +257,15 @@
       "role": "counselor",
       "time": "2021-05-05T14:29:27",
       "utterance": "ええ。知ってる友達かも、と思ったりすると学校に行きたくなくなってしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:33:08",
       "utterance": "チカさんとしては、どうなったら気持ちが少し楽になるなと感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,13 +277,15 @@
       "role": "counselor",
       "time": "2021-05-05T14:34:18",
       "utterance": "気持ちがぐるぐるしてしまって、どうしたらいいか分からないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:35:07",
       "utterance": "例えば1.書き込みの相手がだれか分かる2.書き込み自体がなくなる3.学校に行きたい気持ちになる4.身近に相談できる人を見つけるこの中だと、どれかに近いものがあったりしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -274,13 +297,15 @@
       "role": "counselor",
       "time": "2021-05-05T14:38:26",
       "utterance": "そうですよね。考えてくださってありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:41:26",
       "utterance": "書き込みを無くすのは、確かにこちらから何かして、とかは難しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -292,7 +317,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:44:44",
       "utterance": "そうですね…。チカさんとしては、今は誰にも会いたくないなという気持ちが大きいですか？それとも、誰か一緒に共感してもらえる人がいたら落ち着きそうな気持ちでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -304,13 +330,15 @@
       "role": "counselor",
       "time": "2021-05-05T14:49:06",
       "utterance": "そうなんですね。気持ちを話してくれてありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:49:24",
       "utterance": "一度、ここまでのお話をまとめてみてもいいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -322,19 +350,22 @@
       "role": "counselor",
       "time": "2021-05-05T14:52:10",
       "utterance": "チカさんは、高校に入ってからネットでの叩くような書き込みが増えて悩んでいる。書き込みの相手が匿名であり、誰かは分からない。一日に何十件も書き込まれ、いい加減にしてほしいしなぜ狙われるのか分からず困惑している。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:53:32",
       "utterance": "書き込みのせいで学校にも行きたくないなと感じている。書き込みを無くすのは難しいが、何とかなくならないかなと思っている。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:53:39",
       "utterance": "いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,7 +377,8 @@
       "role": "counselor",
       "time": "2021-05-05T14:55:09",
       "utterance": "ありがとうございます。いくつか、私が思ったことがあるのですがお伝えしてみてもいいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -358,19 +390,22 @@
       "role": "counselor",
       "time": "2021-05-05T14:56:57",
       "utterance": "例えば、SNSには「ミュート」や「ブロック」の機能がついていることがあると思います。その機能を利用して、チカさんの目に映らないようにするのも一つの手かもしれません。また、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:58:17",
       "utterance": "ネットで、チカさんと同じような悩みを抱えている人は少なくないと思います。なので、そういう人たちが集まるサイトなどを調べてみて、気持ちを話してみたり、対策を聞いたするのもいいかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T14:58:43",
       "utterance": "いかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -382,7 +417,8 @@
       "role": "counselor",
       "time": "2021-05-05T15:00:32",
       "utterance": "いいですね！チカさんのお気持ちが、少しでも楽になるといいなと思います。そろそろお時間なのですが、話せなかった事や、まだモヤモヤしている事などありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -394,7 +430,8 @@
       "role": "counselor",
       "time": "2021-05-05T15:02:13",
       "utterance": "ありがとうございます。今日はお話してくださってありがとうございました。また、何かあればいつでも相談に来てくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -406,7 +443,8 @@
       "role": "counselor",
       "time": "2021-05-05T15:02:51",
       "utterance": "ありがとうございました。それでは、終了させていただきます。失礼いたします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -418,13 +456,15 @@
       "role": "counselor",
       "time": "2021-05-05T15:03:45",
       "utterance": "（お疲れさまでした。まだ日が浅く、至らないところなどあったかと思います。お付き合いいただきましてありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T15:04:24",
       "utterance": "（大変勉強になりました。また、機会があればよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -436,7 +476,8 @@
       "role": "counselor",
       "time": "2021-05-05T15:05:05",
       "utterance": "（では、終了ボタンを押させていただきますね。失礼いたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

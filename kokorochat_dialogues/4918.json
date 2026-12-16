@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-04-21T09:53:07",
       "utterance": "（こんにちは。今日はよろしくお願いします。時間になりましたら始めますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-04-21T09:58:22",
       "utterance": "（私のほうだけかもしれませんが、送受信に時間がかかっている感じがあります・・・送信してもすぐに自分のメッセージが表示されない事象が起こっていまして、すこしペースが遅くなるかもしれません・・・申し訳ありません。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -40,7 +42,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:00:03",
       "utterance": "こんにちは。相談員です。今日は相談に来ていただきありがとうございます。まず、年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +55,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:01:23",
       "utterance": "ありがとうございます。息子さんは何歳ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +68,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:02:49",
       "utterance": "高校三年生なんですね。詳しくお聞かせいただいてもよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +81,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:05:30",
       "utterance": "そうですよね、今年は受験ですし、まったく勉強をしないと親御さんとしてはご心配になりますよね。　息子さんは日ごろは家でどのような過ごし方をされているんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:09:20",
       "utterance": "ゲームをよくやられているんですね。１日１０時間ともなると、心配になられて当然ですよね。そういった状態はいつぐらいから続いているんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:14:12",
       "utterance": "高校生になってから長時間ゲームをするようになった、ということですが、何か思い当たるようなきっかけはありそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +120,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:15:45",
       "utterance": "なるほど、そうだったんですね。私立高校へ移られたのはいつぐらいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:17:13",
       "utterance": "そうでしたか。私立へ移ったのは何かあったのですか？差し支えがなければ教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +146,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:21:08",
       "utterance": "そういった経過があったのですね。いろいろと大変でしたね。ゲーム時間が長くなったのは、私立に移ってからということでよろしいでしょうか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,13 +159,15 @@
       "role": "counselor",
       "time": "2023-04-21T10:25:22",
       "utterance": "公立から私立へ移るのには大きな決断もあったのではないかと思います。お子さんを思ってのこと。親御さんのお子さんへの思いと同時に、冷静に物事を見極められているお姿を感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-04-21T10:26:05",
       "utterance": "今の学校は帰宅後に時間に余裕があり、その分、ゲームに時間を費やしてしまっているということですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,19 +185,22 @@
       "role": "counselor",
       "time": "2023-04-21T10:29:48",
       "utterance": "息子さんの将来を案ずるが故に思い悩むことって、親だからこその極みでもありますよね。今日は、今年受験生を迎えられる息子さんに対して、どういったことに対して焦点を当てていきたいですか？もし、明確なものがおありでしたら教えてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-04-21T10:30:40",
       "utterance": "例えば、勉強時間を習慣づけていくためにはどうしたらいいとか、ゲームとのうまい付き合い方はないか、とか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-04-21T10:31:06",
       "utterance": "不安に思われていることなど、なんでもお話しくださいね。一緒に考えていきましょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -196,7 +212,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:37:33",
       "utterance": "もちろんです。いろいろと思うようにいかないことがあると、子供に対する愛情とは裏腹に、やるせなさいお気持ちが芽生えたりして、期待したくなくなるお気持ちになるのは自然なことですよ。お子さんへの愛情がなかったら、こういったお気持ちにならないと、私は思いますよ。暗いお気持ち、どんどん吐いちゃってくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -208,7 +225,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:45:10",
       "utterance": "はい、とても自然なことですよ。ここまでお母さまがどれほど子育てに真摯に向き合い頑張られてきたのか、とても伝わってきます。私立へ移る際には、息子さんのそういった決意があってのことだったんですね。なのに今は・・・となると、少し期待を裏切られたお気持ちになり、がっかりされると思いますし、期待するのもやめよう・・と思われますよね。　ゲームを長時間することに対して、息子さんと何かお話しされたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +238,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:51:01",
       "utterance": "ええ。（聞いてますよ。）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -238,13 +257,15 @@
       "role": "counselor",
       "time": "2023-04-21T10:55:41",
       "utterance": "なるほど、そのように考えられていたのですね。診断については、病院で診ていただくということも一つですが、誤解を恐れずにお伝えしますと、集中力がある！いう特性は将来に向けて一つの武器になるかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-04-21T10:57:20",
       "utterance": "ここまでのお母さまの頑張りは、だれもができることではありません。ここまでしっかり息子さんを見てこられたことに尊敬の念でいっぱいです。お母さまはゆっくり心を開放できる時間はありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,7 +277,8 @@
       "role": "counselor",
       "time": "2023-04-21T10:58:37",
       "utterance": "たまにはハーブティーで心を休めたり、ゆったりした音楽で疲れた気持ちをいやしたり、自分を甘やかせる時間、持ってくれたうれしいな、と感じてます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -268,7 +290,8 @@
       "role": "counselor",
       "time": "2023-04-21T11:02:32",
       "utterance": "リラックスできる時間があって、安心しました。今日はお時間になってしまいましたが、ぜひまたいろいろお話を聞かせていただけると嬉しいです。　未知数を持っている次世代を一緒に応援したいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -280,7 +303,8 @@
       "role": "counselor",
       "time": "2023-04-21T11:06:47",
       "utterance": "リラックスの時間はとても貴重ですよね。ご自身のことも大切にしてあげてくださいね。ぜひ、またお話ししましょうね。「未知数」本当にそう思います。少し気が楽になっていただけて良かったです。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -292,7 +316,8 @@
       "role": "counselor",
       "time": "2023-04-21T11:07:44",
       "utterance": "（ロールプレイを終了させていただきますね。よろしいですか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -310,7 +335,8 @@
       "role": "counselor",
       "time": "2023-04-21T11:08:27",
       "utterance": "（はい、どうしましたか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -322,13 +348,15 @@
       "role": "counselor",
       "time": "2023-04-21T11:09:11",
       "utterance": "（ほんと、今日はご迷惑をおかけしてしまい申し訳ありませんでした。やっぱり遅かったですよね。このあとアイディアに連絡をしてみようと思います。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-04-21T11:09:32",
       "utterance": "（非常にやりづらいです💦）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -352,7 +380,8 @@
       "role": "counselor",
       "time": "2023-04-21T11:13:09",
       "utterance": "（申し訳ありません。ロールプレイ終了しますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

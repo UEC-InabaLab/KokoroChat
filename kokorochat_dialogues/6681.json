@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:22:22",
       "utterance": "(こんにちは。よろしくお願いいたします。時間になったら、始めさせていただきますね。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:30:03",
       "utterance": "こんにちは。相談員です。はじめに、年齢と性別を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:30:38",
       "utterance": "ご相談にきてくださって、ありがとうございます。どんなご相談ですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:31:34",
       "utterance": "それは、ご心配ですね。お母様は、どんなご様子ですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:33:15",
       "utterance": "そうでしたか。お母様もおつらいですね。それを見ているあなたも、おつらいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:34:43",
       "utterance": "お気持ちお察しします。お母様とは、一緒にお暮らしですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:36:00",
       "utterance": "そうなのですね。ならば、なおさら…でもありますね。今日は、お母様の病気のことで、どんなことをご相談になりたいですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:37:19",
       "utterance": "そうなのですね。あなたとしては、戸惑ってしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:37:47",
       "utterance": "お母様は、どんなことから嫌がっているご様子でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:39:20",
       "utterance": "なるほどです。無理もないお気持ちではありますよね。あなたとしては、お母様にどうしてほしいな…と、お考えでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:41:18",
       "utterance": "娘としての大切なお気持ちですよね。症状がなくなるためには、手術が必要になる、だから、手術を受けてほしい…という理解で、あっていますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -136,13 +147,15 @@
       "role": "counselor",
       "time": "2024-04-03T15:42:50",
       "utterance": "ああ、そうなのですね。他にも選択肢はあるのかな…と、お考えなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-04-03T15:44:15",
       "utterance": "その他の選択肢について、主治医さんからお話などあったのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,13 +167,15 @@
       "role": "counselor",
       "time": "2024-04-03T15:44:37",
       "utterance": "行き違いました。失礼しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-03T15:44:51",
       "utterance": "そうでしたか。そんなふうにお考えなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -172,13 +187,15 @@
       "role": "counselor",
       "time": "2024-04-03T15:45:45",
       "utterance": "ええ。そうなのですね。ここまで、いったん整理させてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-03T15:48:04",
       "utterance": "同居のお母様に、顔面神経痛が出て、日常にも不便さがある。主治医には手術を勧めていて、成功率は９０％。が、お母様は手術を怖がっておられる。あなたとしては、手術にこだわるわけではないが、お母様には元気になってほしい…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:49:13",
       "utterance": "ありがとうございます。そして、手術以外の選択肢があるなら、主治医とお母様の判断にまかせたいとも、考えておられる…ということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -202,7 +220,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:50:11",
       "utterance": "そのようなご様子の中、今日はここでどんなことをご相談になりたいですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:52:13",
       "utterance": "そうでしたか。あなたの気持ちの持って行き場がないですよね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:52:51",
       "utterance": "ちなみに、他のご家族は、どう言っておられますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:54:32",
       "utterance": "そのような状況なのですね。おひとりで背負わざるを得ないような感じなのですね。苦しいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:55:44",
       "utterance": "はじめに、日常にも不便さが…とのお話もあったかと思います。たとえば、どんなことでしょう。もしよかったら、教えてもらえますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,7 +285,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:57:27",
       "utterance": "なるほどです。では、あなたの介助が必要…ということになるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -274,7 +298,8 @@
       "role": "counselor",
       "time": "2024-04-03T15:59:25",
       "utterance": "そうなのですね。そのことについて、あなたとしては、どのようにお考えですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +311,8 @@
       "role": "counselor",
       "time": "2024-04-03T16:01:18",
       "utterance": "そうなのですね。外食は、お母様にとって、大切な楽しみだったのですね。そして、そのことは、そばにいるあなたにとっても、大切なことだったのですよね。悲しくなりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -298,7 +324,8 @@
       "role": "counselor",
       "time": "2024-04-03T16:03:25",
       "utterance": "何とかしてあげられるなら…とも、思いますね。そのようにお母様を見守る中、日々あなたご自身にも、心身ともに負担はかかることでしょう。そのあたりは、いかですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -310,7 +337,8 @@
       "role": "counselor",
       "time": "2024-04-03T16:06:36",
       "utterance": "まずは、お母様に喜んでもらいたい…とのお気持ちで、いっぱいなのですね。お母様は幸せですね。おいしいもののテイクアウトは、あなた自身の気分転換にもなるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -328,13 +356,15 @@
       "role": "counselor",
       "time": "2024-04-03T16:08:27",
       "utterance": "あら、そうなのですね。喜んでもらえると、うれしいですよね。ひとつ、おたずねなのですが…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-03T16:10:15",
       "utterance": "では、今のところあなたとしては、生活にご不便もでてきたお母様を見守りつつ、無理には手術を勧めるつもりはない。お母様の意志を尊重しながら、当面今の生活を続けよう…と、お考えなのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -346,7 +376,8 @@
       "role": "counselor",
       "time": "2024-04-03T16:13:58",
       "utterance": "そうなのですね。では、今の生活を見守りつつも、治療についての働きかけはしていきたいとのお考えなのですね。母からはそう見えない…とのところを、もう少し詳しく教えてもらえるでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -358,7 +389,8 @@
       "role": "counselor",
       "time": "2024-04-03T16:17:32",
       "utterance": "もどかしいですね。よく見守っておられますね。治療について、あなたはほんとうは、どうするべきだと考えているのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -370,7 +402,8 @@
       "role": "counselor",
       "time": "2024-04-03T16:21:02",
       "utterance": "教えてくれて、ありがとうございます。あなたの願いは、まずはお母様が、主治医とちゃんと相談してほしい…ということ、という理解で合っていますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -382,7 +415,8 @@
       "role": "counselor",
       "time": "2024-04-03T16:24:51",
       "utterance": "見守っている側のつらさ…いかばかりかと思います。胸が締め付けられますね。お母様が病気とちゃんと向き合うために…そのためにあなたができることを考えていきたい…そのような願いもあるのかと感じました。いかがでしょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -394,19 +428,22 @@
       "role": "counselor",
       "time": "2024-04-03T16:27:39",
       "utterance": "あなたの大切なお気持ち、願いですよね。お時間がせまってきました。何らかの具体的な方法までいきつかなくて、申し訳ありませんでした。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-03T16:28:12",
       "utterance": "もし今日、あなたの大切な願いを共有させていただけたのであれば、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-03T16:29:16",
       "utterance": "また次回、その先を一緒に考えさせて頂けたらとも思います。よろしければ、またお話にいらしてくださいね。今日はあなたの大切なお話をきかせていただいて、ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -418,13 +455,15 @@
       "role": "counselor",
       "time": "2024-04-03T16:29:47",
       "utterance": "それでは、終了させていただきますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-03T16:30:44",
       "utterance": "(ありがとうございました。なかなかお気持ち共有できず、申し訳ありませんでした。お疲れ様でした！また、よろしくお願いいたします。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

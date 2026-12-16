@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-09-18T19:51:05",
       "utterance": "(こんばんわ。今日はよろしくお願いいたします。時間になりましたら始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:00:17",
       "utterance": "こんばんわ。相談員です。はじめに年齢と性別、相談したいことを教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2023-09-18T20:02:47",
       "utterance": "コメントをありがとうございます。部下に対しての言葉について悩まれているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-09-18T20:03:15",
       "utterance": "もう少し詳しくお聞かせいただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,13 +56,15 @@
       "role": "counselor",
       "time": "2023-09-18T20:05:03",
       "utterance": "はい、大丈夫です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-09-18T20:06:27",
       "utterance": "そのような状況なのですね。とても後悔されているのではないかと思われます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:09:35",
       "utterance": "無意識で言ってしまった事だったのですね・・・。部下の方への言葉がパワハラ発言と告げられてしまったたとのことですが、その言葉をどのような事があって言ってしまったのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:15:15",
       "utterance": "教えていただきありがとございます。盛り上げたい気持ちでお話したことが、部下の方にとっては傷つく言葉になってしまったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:15:58",
       "utterance": "そのつもりがなかったとのこと、戸惑われたかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -118,7 +127,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:17:44",
       "utterance": "そうなのですね。その後、部下の方とはお話をされているのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,7 +146,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:22:35",
       "utterance": "謝り、すっかり解決して普通に話もしているのに、そういう話が行っていたのですね。どうして・・・と思うのも無理はないと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -148,7 +159,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:24:18",
       "utterance": "相談者様としては、そういう状況なの中、どう感じましたか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +172,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:25:45",
       "utterance": "普段から気にかけてもいたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -172,7 +185,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:26:25",
       "utterance": "そういう事もあったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -184,7 +198,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:26:42",
       "utterance": "はい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -202,13 +217,15 @@
       "role": "counselor",
       "time": "2023-09-18T20:31:11",
       "utterance": "相談者様としては上司として部下の成長をストレスや負担も感じながらも応援してきたのですね。その一回の発言のために今までのご苦労がなくなってしまうように感じておられる・・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-09-18T20:32:03",
       "utterance": "やるせない気持ちにもなると相談員は思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -220,7 +237,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:34:48",
       "utterance": "これまでのお話の中で、相談者様の状況やお気持ちをお話していただけたかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -238,13 +256,15 @@
       "role": "counselor",
       "time": "2023-09-18T20:36:16",
       "utterance": "本当に上司という立場は、大変ご苦労なお仕事だと今回のお話をお聞きしても痛感できました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-09-18T20:36:46",
       "utterance": "こちらこそお話をして頂きありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -256,13 +276,15 @@
       "role": "counselor",
       "time": "2023-09-18T20:37:02",
       "utterance": "そうなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-09-18T20:38:50",
       "utterance": "少しでも力になれるよう、もう少しお話をお聞きしていきたいのですが。いかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +296,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:40:06",
       "utterance": "ありがとうございます。相談者様は、これからを考えた時、どうなってほしいと思いますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +315,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:43:50",
       "utterance": "そのようにお考えなのですね。しっかりとしたビジョンをもってお考えなのだと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -304,7 +328,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:46:04",
       "utterance": "そうも思われたのですね。相談者様は今の会社で評価されて今の地位となられたと思われました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -316,13 +341,15 @@
       "role": "counselor",
       "time": "2023-09-18T20:48:29",
       "utterance": "部下の方との思いの行き違いがあったようで、今回のことが起きてしまったようですが、相談者様ご自身の努力は、ほかの方々がしっかりと見ていてくれているのではとも思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-09-18T20:50:10",
       "utterance": "資格を取得され、上司としてのスキルをお持ちの相談者様なので、どの様な判断をされても大丈夫なのではないかとも感じましたが、いかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -340,7 +367,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:53:45",
       "utterance": "そうですね。相談者様が、ご自分で納得される方向が一番良いのではないかと思われました。そして会社の状態ですが、そういう状況も今回の事に繋がるのかもしれない要因かもしれないと感じましたが・・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -358,7 +386,8 @@
       "role": "counselor",
       "time": "2023-09-18T20:56:10",
       "utterance": "そういう状況なのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -376,13 +405,15 @@
       "role": "counselor",
       "time": "2023-09-18T20:59:43",
       "utterance": "相談者様ご自身で、気づくところがおありなのですね。相談者様ご自身もストレスや負担を感じられる中での今回の事。お疲れもあってのことと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-09-18T21:00:53",
       "utterance": "相談者様ご自身が、反省をされているとの言葉もお聞きしています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -394,13 +425,15 @@
       "role": "counselor",
       "time": "2023-09-18T21:02:16",
       "utterance": "今回、問題に対してしっかりと勇気をもって向き合う姿が相談員はとても頼もしく感じられました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-09-18T21:04:39",
       "utterance": "会社の在り方に問題もあるようですが、相談者様にとって、会社がどういう存在であるか、あってほしいか考えられてみるのも今後どうするか考えるヒントになるかと思われます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -412,7 +445,8 @@
       "role": "counselor",
       "time": "2023-09-18T21:06:31",
       "utterance": "ありがとうございます。大変申し訳ございません。相談の終了時間となりました。今回はこれで締めさせていただきますが、また何かありましたらいつでも相談においでください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -424,7 +458,8 @@
       "role": "counselor",
       "time": "2023-09-18T21:07:01",
       "utterance": "相談者様をいつでも応援しております。ではこれで締めさせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -436,7 +471,8 @@
       "role": "counselor",
       "time": "2023-09-18T21:07:54",
       "utterance": "（ありがとうございました。時間が伸びてしまい、申し訳ございませんでした。大変勉強になりました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -448,7 +484,8 @@
       "role": "counselor",
       "time": "2023-09-18T21:08:22",
       "utterance": "（これで締めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

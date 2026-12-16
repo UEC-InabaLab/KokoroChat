@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2020-11-20T18:55:09",
       "utterance": "ファロンさん、こんばんは。本日はどうぞよろしくお願いいたします。ファロンさんのご準備ができましたら、お知らせください。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2020-11-20T18:57:06",
       "utterance": "ありがとうございます。今からスタートしますか？それとも、19時にスタートしますか？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2020-11-20T18:57:33",
       "utterance": "ありがとうございます。では、始めさせていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2020-11-20T18:58:02",
       "utterance": "こんばんは。相談員です。本日はどのようなご相談ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:00:25",
       "utterance": "そうなんですね。もし、お差し支えなければ、あなたの年齢と性別、そして、あなたを何とお呼びしたら良いか教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,13 +69,15 @@
       "role": "counselor",
       "time": "2020-11-20T19:02:29",
       "utterance": "ありがとうございます。ミサさんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2020-11-20T19:03:18",
       "utterance": "会社の上司と、どのようなことでお悩みですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +89,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:06:10",
       "utterance": "そうなんですね。仕事なんだから何でもありでは、困ってしまいますよね。ワンマンで困ってしまうことは、どのようなことですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,13 +114,15 @@
       "role": "counselor",
       "time": "2020-11-20T19:11:08",
       "utterance": "客先からもとは、それは大変ですね。ミサさんもきついですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-11-20T19:12:26",
       "utterance": "ミサさんは、どんな仕事をされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:14:09",
       "utterance": "なるほどですね。それは、さらにしんどくなりそうですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +147,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:16:14",
       "utterance": "本当に困ってしまいますよね。その上司との関係は、いつごろからなんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +160,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:20:41",
       "utterance": "そうですか。随分長い間の関係ですね。ミサさんは信頼されているとのことですが、上司の方に相談されたことはあるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,7 +173,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:25:25",
       "utterance": "そうなんですね。その上司は、自分と同じことを周りに要求しているということでしょうか？いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -172,13 +186,15 @@
       "role": "counselor",
       "time": "2020-11-20T19:28:42",
       "utterance": "なるほどですね。それは、当然ですよね。上司のレベルと、周りのレベルは違って当然ですものね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-11-20T19:29:27",
       "utterance": "会社の他の上司に、そのことについて相談されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +212,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:31:48",
       "utterance": "それは困ってしまいますね。他の上司も愚痴るのでは、相談できないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -214,7 +231,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:33:56",
       "utterance": "そうですよね。ミサさんは、そんなしんどい職場ですけど、どうなったらいいとお考えですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +244,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:35:22",
       "utterance": "悩ましいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -238,7 +257,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:36:52",
       "utterance": "会社で他の部署に異動することは、お考えではないですか？いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -256,7 +276,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:38:55",
       "utterance": "そうなんですね。何なんですかね。怒りが湧いてきますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,13 +289,15 @@
       "role": "counselor",
       "time": "2020-11-20T19:40:28",
       "utterance": "今はどうやってしのいでいらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2020-11-20T19:41:06",
       "utterance": "気分転換とか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +309,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:44:23",
       "utterance": "そうなんですね。ミサさんは、部下もおられて信頼もされておられるのですが、転職は考えておられるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -298,7 +322,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:47:53",
       "utterance": "なるほどですね。もしも、ミサさんが今の仕事を続けたとして、あなたは何を得られると思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -310,7 +335,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:51:31",
       "utterance": "なるほどですね。もしも、ミサさんが今の仕事を続けたとして、逆にあなたは何を失うと思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -322,7 +348,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:55:00",
       "utterance": "そうなんですね。ミサさんのお言葉からすると、今の仕事を続けていると、生活は安定するけど、何も得られず、自分に自信が持てなくなりそうですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -334,7 +361,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:57:35",
       "utterance": "私はミサさんの心と身体が壊れてしまわないか心配になりました。奥様と一度、時間と場所をつくって、お話されることをお勧めしますけど、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -346,7 +374,8 @@
       "role": "counselor",
       "time": "2020-11-20T19:59:57",
       "utterance": "そうですね。30代でまだお若くていらっしゃるので、選択肢はあると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -358,7 +387,8 @@
       "role": "counselor",
       "time": "2020-11-20T20:01:30",
       "utterance": "奥様とお話されて、また迷ったら、いつでもこちらにご相談ください。きっと、ミサさんなら最善の方法を見つけられると信じています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -370,7 +400,8 @@
       "role": "counselor",
       "time": "2020-11-20T20:02:47",
       "utterance": "申し訳ございませんが、お時間が来てしまいました。これで終了させていただいてもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -382,7 +413,8 @@
       "role": "counselor",
       "time": "2020-11-20T20:05:37",
       "utterance": "ありがとうございます。ミサさんが、元気で楽しく働けるようになることを祈っています。本日はご相談、ありがとうございました。これで終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",

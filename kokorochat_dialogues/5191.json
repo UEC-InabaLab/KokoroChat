@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-06-01T11:52:18",
       "utterance": "（こんにちは。本日はよろしくお願いいたします。お時間になりましたら、始めさせていただきます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:00:12",
       "utterance": "ご相談にお越しいただき、ありがとうございます。まず初めに・ご年齢と性別・今回のご相談内容について教えていただけますでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:01:34",
       "utterance": "ありがとうございます。「親友の子どものこと」についてのご相談ですね。もう少し詳しく教えていただいてもよろしいですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:04:52",
       "utterance": "「噂を聞いた」とのことですが、それはどういうきっかけだったのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:10:51",
       "utterance": "なるほど。「従姉妹さんから聞いた」のですね。ただ、そもそもの話をしていた従姉妹の娘さんも「噂」で聞いたということなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:12:18",
       "utterance": "学校の噂というと従姉妹の娘様の通う学校でそういう噂が出ていたということですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,13 +82,15 @@
       "role": "counselor",
       "time": "2023-06-01T12:13:16",
       "utterance": "お話を聞いていると確かに「噂レベル」かもしれませんが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:13:20",
       "utterance": "なんというか、もやもやした感じを受けてしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:14:57",
       "utterance": "なるほど。前から知っている娘さんだったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:16:45",
       "utterance": "それは、なかなか心中が穏やかではなくなってきますね。ラインもしづらいというかどう接しようかみたいな感じにもなりそうですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:19:42",
       "utterance": "なんか色々と考えてしまいますよね。それまでなら「単なるスルーか」と思えるようなことでも「返せない何かあるのかな？」という感じがしてしまいます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -130,13 +141,15 @@
       "role": "counselor",
       "time": "2023-06-01T12:21:26",
       "utterance": "なんというか、関わり方が悩ましいですね。ちなみになのですが・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:21:34",
       "utterance": "従姉妹さんや従姉妹さんの娘さんなどとは「今後本人とどう接しようか」みたいなお話をされたりしたことはあったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,13 +167,15 @@
       "role": "counselor",
       "time": "2023-06-01T12:25:21",
       "utterance": "噂レベルでもそういう話を耳にしたら「何とかできないものか」みたいな想いにはなりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:25:43",
       "utterance": "関係性上、難しい所は従姉妹様もあるかと思いますが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -172,7 +187,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:29:03",
       "utterance": "考えすぎ・・・という印象は受けないですけどね。むしろ、本人とあなた様の過去の関係性からも、色々心がざわつくのが一般的かなという印象はあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -184,7 +200,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:31:13",
       "utterance": "そうですよね。あなた様の親友のこともありますよね。むしろ親友の方との関わりも難しいような気がしますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -196,7 +213,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:33:10",
       "utterance": "親友の方に対しては実際の所、「こう接したい」というのはあなた様の中であったりするのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,13 +226,15 @@
       "role": "counselor",
       "time": "2023-06-01T12:36:45",
       "utterance": "聞かされた方としては当事者になるわけですもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:36:49",
       "utterance": "お話を聞いた場合、「まさか自分の娘が・・」というショックはあるような感じがしますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:38:30",
       "utterance": "話したいけれども親友の方の気持ちも考えると・・・というところですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -238,13 +259,15 @@
       "role": "counselor",
       "time": "2023-06-01T12:39:44",
       "utterance": "そうですよね、そうですよね。そういう面でも色々と考えてしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:39:48",
       "utterance": "ちょっとここまでのことをまとめてもよいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -256,7 +279,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:40:11",
       "utterance": "ありがとうございます。数分お待ちいただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -268,31 +292,36 @@
       "role": "counselor",
       "time": "2023-06-01T12:43:44",
       "utterance": "①　従姉妹から　　「あなた様の親友の娘　　　（高２）がトー横で　　　パパ活をしている」　　とのうわさを聞いた。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:43:56",
       "utterance": "②　あなた様は親友の娘様とは　　親友の娘様が小さい頃から　　知っている間柄。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:44:14",
       "utterance": "③　その娘様とは　　現在は、誕生日にラインを　　送る程度の関係ではあるが　　噂話を聞いて　　色々、思い悩むことがある。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:44:44",
       "utterance": "④　親友にも直接話をしたい　　と思う一方で　　「万が一キレたりしたら」　　などと考えると　　なかなかどうしたらよいか　　分からない状態でもある。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:44:57",
       "utterance": "概ねこういう感じでよろしいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -304,7 +333,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:46:00",
       "utterance": "なるほど、直接本人にもっていうことですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -316,19 +346,22 @@
       "role": "counselor",
       "time": "2023-06-01T12:47:49",
       "utterance": "ただ、それをした場合の本人との関係性や",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:47:56",
       "utterance": "それによって結果的にあなた様の親友の耳に入ってしまった場合のことを考えるとどうだろうという気もしてしまいますが・・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:47:59",
       "utterance": "そのあたりはいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -340,7 +373,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:53:18",
       "utterance": "すると、とりあえず娘様の味方になるスタンスで接するという形でいこうとお考えでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -352,13 +386,15 @@
       "role": "counselor",
       "time": "2023-06-01T12:55:14",
       "utterance": "すると例えば話を切り出したとして「知らない」「やってない」って言われる場合と「困っている」って言われる場合があると思いますが",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T12:55:18",
       "utterance": "「困っている」って言われた場合は「どう対応しよう」とかもお考えの中にあるということでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -370,7 +406,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:57:33",
       "utterance": "いえ、「パパ活をしたことで　困ったことが起きた」とか言われた場合ですとか「心理的なダメージを　負ってしまった」とかいうことを言われた場合のことですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -382,7 +419,8 @@
       "role": "counselor",
       "time": "2023-06-01T12:59:46",
       "utterance": "一緒に考えて支えていくという方向でやっていきたいということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -394,13 +432,15 @@
       "role": "counselor",
       "time": "2023-06-01T13:01:20",
       "utterance": "そういうお話ですととても心強い存在になりそうですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-06-01T13:04:05",
       "utterance": "お時間が来てしまいましたがここまでお話をしてみていかがでしたでしょうか。少しでもお力になれたら良かったのですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,7 +452,8 @@
       "role": "counselor",
       "time": "2023-06-01T13:05:20",
       "utterance": "そうおっしゃっていただいてこちらもうれしいです。ありがとうございます。また、何かご相談されたいことがあればいつでも、ご相談ください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -430,7 +471,8 @@
       "role": "counselor",
       "time": "2023-06-01T13:06:02",
       "utterance": "娘様とのことがうまくいきますよう願っております。それでは終了のメッセージを流しますね。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -442,7 +484,8 @@
       "role": "counselor",
       "time": "2023-06-01T13:06:14",
       "utterance": "（ありがとうございました。とても勉強になりました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

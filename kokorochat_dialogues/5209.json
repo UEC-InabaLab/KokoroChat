@@ -10,7 +10,8 @@
       "role": "counselor",
       "time": "2023-06-05T09:59:50",
       "utterance": "よろしくお願いします。10時に始めますね。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -22,7 +23,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:00:09",
       "utterance": "こんにちは相談員です。はじめに、年齢・性別、相談したいことを教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +36,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:01:52",
       "utterance": "はいありがとうございます。家のこと、ご実家？家族関係についてでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -52,7 +55,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:03:02",
       "utterance": "はい、住んでいる家ですね。どんな内容か、お話しできる範囲でけっこうです。教えて下さいますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +68,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:05:04",
       "utterance": "騒音ですね。相談者さんのお宅からということですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,13 +87,15 @@
       "role": "counselor",
       "time": "2023-06-05T10:06:58",
       "utterance": "そうですか。何か普段、生活していて騒音と感じることがありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-05T10:08:02",
       "utterance": "我が家とおっしゃると、相談者さんは何人で住まわれているのでしょう。お子様もいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:08:56",
       "utterance": "そうなんですね。ではお子様はまだ小さい？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +120,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:10:05",
       "utterance": "もしかすると、お子様が元気に走り回ったりするので、それが下の方に騒音としてとらえられているかもと不安もおありでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +145,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:12:55",
       "utterance": "引っ越しも検討されているのですね。具体的な解決策の一つではあると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -154,13 +164,15 @@
       "role": "counselor",
       "time": "2023-06-05T10:14:51",
       "utterance": "騒音の観点から一階を選ばれる方はいますよね。ただ、引っ越すとしても時間が必要ですし、下の階の方と交流ができると互いのストレスも緩和されるかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-06-05T10:15:25",
       "utterance": "下の方がご夫婦のみで住まわれているのですね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,7 +190,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:17:18",
       "utterance": "そうですか。そうすると騒音はお互い様ですよね…。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -190,7 +203,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:17:49",
       "utterance": "怒鳴り声、相談者さんのお子様たちは何か言ってますか？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,7 +222,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:18:47",
       "utterance": "なるほど。前の方が良かっただけに、毎日のことですし気が滅入りますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -232,7 +247,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:20:41",
       "utterance": "まだ本当に小さいのですね。毎日子育て大変な時期ですね。そうするとお子さんの走る音ではないですね。大人の足音程度でしょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,13 +260,15 @@
       "role": "counselor",
       "time": "2023-06-05T10:22:07",
       "utterance": "相談者さんが楽になる方法を一緒に考えていきましょう。産後一か月は、まだまだ自分のホルモンバランスが整わず、いろいろ過敏になりやすい時期だと言われています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-06-05T10:22:36",
       "utterance": "騒音の悩み以外、何か不調等はありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -274,7 +292,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:24:45",
       "utterance": "産後は急激なホルモンバランスが崩れるのが自然なことなので、感情的になりやすかったりしやすいです。相談者さんにあてはまらない感じがあればごめんなさいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -286,7 +305,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:25:24",
       "utterance": "実家に戻られていたんですね。では今昼はおひとりで赤ちゃんと過ごされているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -304,7 +324,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:26:38",
       "utterance": "気にしすぎかどうかは本人が感じることなので否定しないでくださいね。騒音の手紙については、どなたかに話されましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -322,13 +343,15 @@
       "role": "counselor",
       "time": "2023-06-05T10:28:11",
       "utterance": "いいえ、一人だと滅入ってしまうこともあると思うので、どなたかお気持ちを話すことができていればと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-06-05T10:28:24",
       "utterance": "お母さまは何と？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -346,13 +369,15 @@
       "role": "counselor",
       "time": "2023-06-05T10:30:57",
       "utterance": "いいえそれは失礼いたしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-06-05T10:31:32",
       "utterance": "そうですね。管理会社の方とはお話できますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -364,7 +389,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:32:57",
       "utterance": "そうでしたか。具体的に原因がわかれば対策もとれるかもしれませんし、こちらに非がなさそうであれば、管理会社の方に状況が伝わっていれば良いかとも思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -376,7 +402,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:33:18",
       "utterance": "ご近所づきあい、難しいですね…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -394,13 +421,15 @@
       "role": "counselor",
       "time": "2023-06-05T10:34:04",
       "utterance": "管理会社の方に仲介に入ってもらうのが良いかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-06-05T10:34:31",
       "utterance": "相談者さん側の騒音があると言われているのかという意味です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -418,7 +447,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:37:10",
       "utterance": "騒音の手紙から、相談者さんは自分の騒音クレームと捉えられていると把握していたのですが、合っていますか？私は何が騒音かはわからないです。管理会社の方に仲介してもらい、教えてもらいましょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -430,7 +460,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:38:26",
       "utterance": "そうですよね。生活を想像してみても騒音と呼べるものがないように感じます。やはり管理会社に聞いてみるのが早いかなと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -466,13 +497,15 @@
       "role": "counselor",
       "time": "2023-06-05T10:43:01",
       "utterance": "そうだったんですね。よくご理解されていますね。では、すぐには解決にはいたらないと思うので、まずは管理会社に仲介してもらい、顔を合わせたら挨拶から始められるとベターかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-06-05T10:43:37",
       "utterance": "子供が育てにくい国…そう思うお気持ち伝わってきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -484,7 +517,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:44:44",
       "utterance": "子育て中はのんびりゆったりした気持ちで過ごしたいですよね。挨拶はできる関係なんですね。すばらしいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -502,7 +536,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:45:49",
       "utterance": "挨拶ですが、好意的な感じがするか、それとも少し冷たい感じがするか…何か感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -514,7 +549,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:47:46",
       "utterance": "目が合ったり、一言二言話ができる雰囲気があれば、関係性の進展もあるのかなと思うのですが、話しかけにくい雰囲気であれば勇気がかなり必要ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -538,7 +574,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:50:06",
       "utterance": "そうですね。よく考えていらっしゃる。同感です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -550,7 +587,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:50:47",
       "utterance": "ご近所づきあいは、全員みんなが仲良くは難しいかもしれませんね。自分の居心地の良い場所を大事にしていくのが良いかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -568,7 +606,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:52:13",
       "utterance": "失礼しました。個人的には、仲良くする気はない。でも子供のことを考えて、というのは母親としての気持ちを優先されていると感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -580,7 +619,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:54:21",
       "utterance": "そういう時期もありましたが、やめました。自分を優先、自分の心を守ることを一番にご近所づきあいはしています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -592,7 +632,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:55:21",
       "utterance": "そろそろお時間のようです。今日は解決にいたらず不完全燃焼かと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -604,7 +645,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:56:19",
       "utterance": "お気に入りの場所、空間、大事にされているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -628,7 +670,8 @@
       "role": "counselor",
       "time": "2023-06-05T10:57:53",
       "utterance": "それもいい考えですね。相談者さんは自分の考え、思いをしっかり持てていて問題解決力もある方だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -658,13 +701,15 @@
       "role": "counselor",
       "time": "2023-06-05T10:59:35",
       "utterance": "ご自分で一つ答えを出せていたら、その時々でまた、相談者さんなら判断ができるのではないかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-06-05T11:00:05",
       "utterance": "もしよろしければ、次回にお話し聞かせていただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -676,7 +721,8 @@
       "role": "counselor",
       "time": "2023-06-05T11:00:27",
       "utterance": "ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -694,7 +740,8 @@
       "role": "counselor",
       "time": "2023-06-05T11:01:11",
       "utterance": "はいありがとうございます。失礼いたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -706,7 +753,8 @@
       "role": "counselor",
       "time": "2023-06-05T11:01:35",
       "utterance": "ありがとうございました！",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

@@ -10,13 +10,15 @@
       "role": "counselor",
       "time": "2022-09-03T20:34:05",
       "utterance": "こんにちは。相談員です",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T20:34:26",
       "utterance": "遅くなりすみません。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2022-09-03T20:35:34",
       "utterance": "こちらこそよろしくお願いします",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T20:35:42",
       "utterance": "はじめに、年齢、性別、相談したいことを教えてください",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2022-09-03T20:36:57",
       "utterance": "恋愛相談ですね。彼氏さんとの関係でしょうか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -58,13 +63,15 @@
       "role": "counselor",
       "time": "2022-09-03T20:39:15",
       "utterance": "教えていただいてありがとうございます。不可解、という言葉はドキリとしますね。悩んでらつしゃるのが伝わってきます",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T20:39:50",
       "utterance": "どのように不可解な感じなのか、もう少し詳しく教えてもらってもいいですか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,13 +83,15 @@
       "role": "counselor",
       "time": "2022-09-03T20:43:15",
       "utterance": "会えないだけではなくて、電話にも出なくて連絡も取れない、という状況なんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T20:43:58",
       "utterance": "それも急な変化だから、「おかしい」と感じているんですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -94,13 +103,15 @@
       "role": "counselor",
       "time": "2022-09-03T20:46:24",
       "utterance": "1週間くらい既読スルーが続いているんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T20:47:09",
       "utterance": "今ままでの親密さを考えると、それは気になりますね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2022-09-03T20:50:31",
       "utterance": "彼氏さんのご家族にも会っているほどの関係なんですね。それで病気のことも心配して、支えになりたいと。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2022-09-03T20:51:56",
       "utterance": "そうでしたか。これから会う予定だったんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -148,13 +161,15 @@
       "role": "counselor",
       "time": "2022-09-03T20:53:24",
       "utterance": "結婚を考える相手なら、支え合いたいというお気持ちは自然で優しいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T20:53:55",
       "utterance": "支えになりたい、というお気持ちは彼氏さんに伝えましたか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,13 +187,15 @@
       "role": "counselor",
       "time": "2022-09-03T20:57:11",
       "utterance": "支えたいのも、家族を心配するのも自然な気持ちですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T20:58:17",
       "utterance": "「後ろめたい」というのは、家族が病気なのに彼女と会うなんて、という意味でしょうか? 他に気になっていることがあるのでしょうか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,13 +207,15 @@
       "role": "counselor",
       "time": "2022-09-03T21:00:44",
       "utterance": "病気の重さ・深刻さはわからないですが、そういった「後ろめたさ」からいつもと違う行動になっている可能性もありますね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T21:01:34",
       "utterance": "「他に好きな人」ができたのでは、という不安も、今の状況では抱えてしまいやすいですよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -220,13 +239,15 @@
       "role": "counselor",
       "time": "2022-09-03T21:05:21",
       "utterance": "付き合って2ヶ月なんですね。それで連絡が取れなければ、いろいろ考えたり疑ったりしてしまうのも自然だと思いますよ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T21:06:19",
       "utterance": "いろいろな不安がありますが、現状でできることで、まずはどうなったらいいと思いますか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +265,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:08:12",
       "utterance": "やっぱり会いたいですよね。でも、現状は返事もなくて。辛いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -262,7 +284,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:10:48",
       "utterance": "会いたいのに、会えない、というのが、やはり一番の辛さなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -274,7 +297,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:11:32",
       "utterance": "会えない・連絡をくれない中でできる事を一緒に考えてみませんか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -292,7 +316,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:14:43",
       "utterance": "すぐ解決できないのはしんどいかも知れませんが、自分はちゃんと彼氏さんと向き合おうとしている、という主体的な気持ちを持つのはどうでしょうか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -304,7 +329,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:20:27",
       "utterance": "そうですね、ちょっと専門用語だつたかも知れません。「主体的」というのは、「自分を意思を持って」という感じのイメージです。彼氏さんの事情はどうであれ、辛い状況に流されずに、自分はどうしたいか、という気持ちを大事にしてもらいたいと思いました",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -322,7 +348,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:25:33",
       "utterance": "「会いたい」という大事な気持ちを持って、自分は2人の関係のためにやるだけやった、と思えることは、なんでしょうね。待つことでしょうか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -340,7 +367,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:29:59",
       "utterance": "会いに行くことも考えているんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -352,7 +380,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:31:34",
       "utterance": "たしかに勇気もいるし、不安も緊張も高いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -364,7 +393,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:34:33",
       "utterance": "卑怯ですか。なるほど。相手の場所に踏み込むことになりますから、その気持ちもわかります。では、会社には行かないとして、他にできることはありますか?LINEは返事がなくても、今、という期間かも知れない、とも考えられませんか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -376,7 +406,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:36:41",
       "utterance": "「今」というのは、ご家族の病気の期間のことです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -388,7 +419,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:40:50",
       "utterance": "「病気」と言われているのですから、彼氏さんが落ち着くまで待つことも大事な時間かも知れません。それは、彼氏さんを信じていなければ辛いかも知れませんが",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -400,13 +432,15 @@
       "role": "counselor",
       "time": "2022-09-03T21:47:30",
       "utterance": "連絡のない人を信じるのは、辛いこともあると思います。やはり大事なのは、2人の関係をとうしたいか、という自分の気持ちかも知れません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-03T21:49:10",
       "utterance": "2人のことをひとりで抱えるのは、辛いと思います。揺れて自信をなくすこともあるかも知れませません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -424,7 +458,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:56:57",
       "utterance": "今は待つ、ということに決めたんですね。自分の勇気のある決断を大事にしてあげてください。自信満々で待てる人はいないと思います。辛くなったらまたこちらに相談にいらしていただいても大丈夫です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -436,7 +471,8 @@
       "role": "counselor",
       "time": "2022-09-03T21:57:50",
       "utterance": "今日は相談してみてどうでしたか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -448,7 +484,8 @@
       "role": "counselor",
       "time": "2022-09-03T22:00:47",
       "utterance": "こちらこそ、お話を聴かせていただいてありがとうございました。気持ちが揺れることもあるでしょうが、応援しています。自分を大事にしてあげてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -460,7 +497,8 @@
       "role": "counselor",
       "time": "2022-09-03T22:02:38",
       "utterance": "〈ロールプレイを終了します〉お疲れ様でした。今日はありがとうございました !",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -478,7 +516,8 @@
       "role": "counselor",
       "time": "2022-09-03T22:06:14",
       "utterance": "すみません、読み返していました。終了します。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-03-14T16:50:30",
       "utterance": "（こんにちは。本日はよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-03-14T16:53:30",
       "utterance": "（時間になりましたら、始めさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-03-14T17:00:19",
       "utterance": "こんにちは。相談員です。本日は、ご相談に来て下さり、ありがとうございます。はじめに、ご年齢、性別、ご相談内容を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-03-14T17:03:28",
       "utterance": "教えてくれてありがとう。学校に行きたくないのですね・・お話しできる範囲で結構ですので、もう少し教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,19 +56,22 @@
       "role": "counselor",
       "time": "2023-03-14T17:07:36",
       "utterance": "そうだったのですね。それは、お辛いですね・・サッカーが出来なくなってしまうくらいのケガだったのですね・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-03-14T17:08:19",
       "utterance": "学校にも行くモチベーションもなくなってしまったのですね・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-03-14T17:10:35",
       "utterance": "この状況が続いているのは、長いのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,13 +83,15 @@
       "role": "counselor",
       "time": "2023-03-14T17:14:55",
       "utterance": "えぇえぇ。そうだったのですね。本当に辛いですね。1ヶ月に前にケガして、学校に行けていないのですね。毎日、どんな風に過ごしているのでしょうか？家では、どんな風に過ごされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-03-14T17:15:31",
       "utterance": "すみません。質問が二つ行ってしまいました。どちらでもかまいません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -94,7 +103,8 @@
       "role": "counselor",
       "time": "2023-03-14T17:19:21",
       "utterance": "そうですか。韓ドラを観て過ごしているのですね。学校に行きたくない理由は、ケガの他にありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +116,8 @@
       "role": "counselor",
       "time": "2023-03-14T17:27:44",
       "utterance": "そうだったのですね。では、ケガしたのは本当にショックですね。辛いこと、今思っていること、ここでは、なんでもお話しくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -118,7 +129,8 @@
       "role": "counselor",
       "time": "2023-03-14T17:35:39",
       "utterance": "お話ししてくれてありがとうございます。スポーツ推薦を考えていたのですね。それでは、不安ありますよね・・今後、ケガは、治ってサッカーはできそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,13 +142,15 @@
       "role": "counselor",
       "time": "2023-03-14T17:38:35",
       "utterance": "そうですか・・すみません。なんて言葉をかけたらいいか、言葉が見つかりません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-03-14T17:39:53",
       "utterance": "大学に進学して、将来の希望をお話ししていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,7 +162,8 @@
       "role": "counselor",
       "time": "2023-03-14T17:46:09",
       "utterance": "そこまで、大学名もプロになるための方法もお考えなのですね・・今は、辛いしサッカーもできないけど、本当にどうにかならないのか、道があるといいと思います。どうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +181,8 @@
       "role": "counselor",
       "time": "2023-03-14T17:54:24",
       "utterance": "そうなのですね。トライアウト、先になるけど、挑戦できそうなのですね。そういった状況で、学校に行きたくないと思うのは、当然だと思います。周りから言われると、さらに行きたくなくなってしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -178,7 +194,8 @@
       "role": "counselor",
       "time": "2023-03-14T17:59:05",
       "utterance": "そうですね・・学校に行きたくないのですよね・・申し訳ないのですが、今日はそろそろお時間となってしまいました。お話し足りないところ、消化不良のところは、また、ここにいらして、続きをお話しください。学校に行くモチベーションが上がらないことについて、一緒に考えさせてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2023-03-14T18:00:02",
       "utterance": "また、いつでもお待ちしています。トライアウトに挑戦できること、応援しています。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -202,7 +220,8 @@
       "role": "counselor",
       "time": "2023-03-14T18:00:56",
       "utterance": "（本日は、ありがとうございました。大変勉強になりました。終了してもよろしいでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2023-03-14T18:01:50",
       "utterance": "（こちらこそ、本当にありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

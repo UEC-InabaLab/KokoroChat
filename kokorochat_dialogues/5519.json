@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-24T15:51:17",
       "utterance": "（本日はよろしくお願いいたします。お時間になりましたら始めさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-07-24T16:00:11",
       "utterance": "こにちは。本日はよろしくお願いします。こちらではどんなことも安心してお話してくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-07-24T16:00:30",
       "utterance": "それではまず性別、年齢、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -34,13 +37,15 @@
       "role": "counselor",
       "time": "2023-07-24T16:01:08",
       "utterance": "教えていただきありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-07-24T16:02:12",
       "utterance": "そのように感じておられるのですね。それはお辛いですよね。どんなところが嫌いとかんじるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +57,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:04:22",
       "utterance": "そうなのですね。「全部」と感じるほど強くご自分が嫌いなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:05:27",
       "utterance": "そのようなお気持ちですと、前が進めないような苦しいお気持ちにもなってしまうかとも思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:06:29",
       "utterance": "今、このようなお気持ちの状態でいることを、ご相談者さんはどのように感じていますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,19 +108,22 @@
       "role": "counselor",
       "time": "2023-07-24T16:07:58",
       "utterance": "そう感じているのですね。ご自分のことを嫌いになると、そのように感じてしまうことも自然なことかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-24T16:08:20",
       "utterance": "お気持ちをお聞かせくださってありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-07-24T16:08:48",
       "utterance": "いつごろからご自分を嫌いと感じるようになったのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:10:31",
       "utterance": "考えていただきありがとうございます。覚えていないくらい、自然に、気付いたら嫌いになっていたような感じしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:13:24",
       "utterance": "はっきりといつからなど原因も分からないと余計にお辛いですよね。では、嫌いと感じるようになる前はどのような自分だったのでしょうか。例えばこんな性格だったな、など。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:16:15",
       "utterance": "そうなのですね。以前はわがままだったかな、と感じているのですな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:17:27",
       "utterance": "今も以前もわがままだな、と思うのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -178,7 +193,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:18:22",
       "utterance": "教えていただきありがとうございます。わがままなところとはどんな時にそう感じるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,7 +206,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:20:53",
       "utterance": "そうなのですね。そのような方といるとわがままだな、というお気持ちになるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -202,7 +219,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:21:43",
       "utterance": "わがままだなと感じる時、相談者さんは自分のことをどんな風に思いますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +232,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:25:17",
       "utterance": "そうお感じになるのですね。それは苦しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -226,7 +245,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:26:23",
       "utterance": "相談者さんは今どんな生活をされているのですか。お仕事されているとか。育児とか。普段はどのような感じでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +258,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:27:18",
       "utterance": "そうなのですね。いくつものタスクを日々抱えてらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -250,7 +271,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:31:07",
       "utterance": "それは毎日が慌ただしく、自分を振り返る余裕さえないですよね。けれど、相談者さんは今日こうして来てくれました。忙しい中でも「自分と向き合おう」というお気持ちが相談者さんの強さと、周りも支えたい、という想いが伝わってきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -262,7 +284,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:34:46",
       "utterance": "自分と向き合うということは、日ごろできるようでとても大変なことでもあると思います。「自分が嫌いと感じている。」そのことをまずちゃんと相談者さんは「どうすれば良いのか」悩んでいる。そう悩むこと自体が自分をしっかり見つめている。と思いますがいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -280,7 +303,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:39:35",
       "utterance": "ご相談というのは「何となく」からで始めるものだと思います。まずは今日ここに来てみた。という何気ない行動がこれからの相談者さんの何かきっかけや勇気に繋がればと思います。ご家族にはこのようなお話は（わがままかな、とか。嫌いなんだよね。など）されたりするのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +316,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:44:34",
       "utterance": "そうなのですね。そういうお気持ちをこれまでおひとりで抱えているのは本当に苦しいですよね。自分を認めてあげられないのって虚しくもかんじてしまいますよね。ご自身を嫌いなことでどんなことが一番辛いでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,7 +329,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:47:10",
       "utterance": "価値がない、とまで感じておられるのですね。それはとても心が寒いかとも思います。ご家族やお子さんはご相談者さんにとってどんな存在ですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +342,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:48:28",
       "utterance": "そうですよね。ご家族を守るために相談者さんは毎日懸命に働いていらっしゃるのかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -328,7 +355,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:50:30",
       "utterance": "ご家族にもどこか「申し訳ない」というお気持ちでいる時などはありますか。価値がない。という自分は役に立ってないのでは、と不安に思うこともあるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -340,7 +368,8 @@
       "role": "counselor",
       "time": "2023-07-24T16:57:37",
       "utterance": "きっと大切な家族を守りたい一心で、ご自分を強く持とう、という思いがあるのかな、と思います。お子さんは相談者さんに笑顔や抱きついたりしてきますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -352,7 +381,8 @@
       "role": "counselor",
       "time": "2023-07-24T17:02:18",
       "utterance": "そのお子さんの反応が相談者さんが「日頃やっている結果」なのだと思います。ご自分のことはお嫌いでも、家族は相談者さんを愛している、大好きなのですよね。ご家族を大切にされている結果なのだと思います。仕事、育児はどれも満足にこなすことは難しいことだと思います。けれど、相談者さんは毎日必死に頑張っている。まずは「家族には愛されている」ということを感じ、そこからご自分のことも少し許していってあげる、そして、時には子どもにも辛いと愚痴る。そんなことも良いかなと思いますがいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -364,7 +394,8 @@
       "role": "counselor",
       "time": "2023-07-24T17:05:34",
       "utterance": "家族を大切に想うからこそ、ご自分にももっとノルマを求めてしまうこともあると思います。それは自然なことだと思います。せかっくお話いただいてる途中ですが、お時間が来てしまいました。お忙しい中本日はありがとうございました。相談者さんの胸の内をお話いただきありがとうございました。本日はいかがでしたか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -376,7 +407,8 @@
       "role": "counselor",
       "time": "2023-07-24T17:08:59",
       "utterance": "相談者さんは十分に頑張っておられますし、何より愛されています。そして、家族が「ご自分のどんなところを愛してくれているのかな。」と考えてみてください。ご自分を好きになるヒントになるかもしれません。もしよろしければまたいつでも来てくださいね。他にご質問などはよろしいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -388,13 +420,15 @@
       "role": "counselor",
       "time": "2023-07-24T17:09:39",
       "utterance": "それではお時間が過ぎてしまい申し訳ございませんでした。こちらにてご相談を終了とさせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-07-24T17:09:53",
       "utterance": "本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -406,7 +440,8 @@
       "role": "counselor",
       "time": "2023-07-24T17:11:18",
       "utterance": "（ありがとうございました！！）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

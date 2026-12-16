@@ -10,7 +10,8 @@
       "role": "counselor",
       "time": "2024-06-02T09:51:53",
       "utterance": "（こんにちは。お時間になりましたら始めさせていただきます。本日はどうぞよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -22,13 +23,15 @@
       "role": "counselor",
       "time": "2024-06-02T09:54:24",
       "utterance": "（もしよろしければ、少しでも本当に相談してみたいと思っていらっしゃることだとうれしいです。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T09:54:53",
       "utterance": "（ただ、基本的にはお任せいたします。ご提案ありがとうございます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2024-06-02T09:55:44",
       "utterance": "（ありがとうございます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T09:59:58",
       "utterance": "こんにちは、相談員です。はじめに、あなたの年齢と性別、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:02:13",
       "utterance": "教えていただきありがとうございます。弟さんの事でお悩みなんですね。特にどのようなことで、お悩みなんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:03:49",
       "utterance": "弟さんが、失踪されてしまった・・・四か月もの間、行方がお分かりにならないという事でしょうか?",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:04:55",
       "utterance": "それは‥本当にご心配ですね。あなたも、ご家族もお心を痛められていますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:05:41",
       "utterance": "携帯も置いて行かれたということは、ご連絡もつかないということですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:06:30",
       "utterance": "ご両親も、さぞ、ご心配なさっていらっしゃるでしょうね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -130,7 +140,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:08:46",
       "utterance": "そうですねよね‥弟さんのことがご心配なのはもちろん、疲れ果てているご両親をご覧になっていることも、お心が痛みますよね‥弟さんが、どこにいらっしゃるのか、ご家族もお心あたりがないのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -142,7 +153,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:09:34",
       "utterance": "失踪される前、何かきっかけのようなことがおありになったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +172,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:11:03",
       "utterance": "お母様と喧嘩なさったことが、きっかけだと思われるのですね。それ以前にも、お母様と弟様は、衝突なさる事がありましたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -172,7 +185,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:12:33",
       "utterance": "そうねんですね。あなたは、原因は、お母様との喧嘩だと思われていらっ社るんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +198,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:15:23",
       "utterance": "そうなのですね‥原因がわからず、弟さんが携帯を置いて居なくなってしまったなんて、本当にショックですよね。4か月前という事は、警察に失踪届は出されたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +211,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:18:23",
       "utterance": "え？そうなんですか！警察に捜索してもらえない・・・それは、誰にも頼れない気持ちになりますね。どうしたらよいか、困惑してしまうのではないでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -220,7 +236,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:20:56",
       "utterance": "そうだったんですね。探偵にもご依頼されたのに、見つからなかった‥それでもう、探偵でダメなら、自分たちでお探しするのは難しいのではないかとお考えなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -232,7 +249,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:24:24",
       "utterance": "これは、聞いた話ですが・・・探偵でも、色々な探偵がいまして、やはり能力の差があるようです。また、実はご家族のことは一番ご家族がご存じなので、思い当たることを、全てお話しすることが、手掛かりになるようなのですが、ご家族も、その時は思い出さなくても、後から色々、弟さんの交友関係、立ち寄り先を思い出すこともあったりして、最初の探偵に、十分な情報を提供できていない場合もあるそうです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -250,7 +268,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:26:59",
       "utterance": "そうだったんですね。良心的な探偵でしたら、弟さんが小さい頃からお好きだったこと、日々、どんなところに足を運ばれることが多かったのか、どのような知人がいらっしゃるかなど、とても細かくヒアリングするようですが、そのようなことをしていただきましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +293,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:30:43",
       "utterance": "そうですよね。4か月も行方が分からない状態だと、色々な想像が膨らみ、ご心配がつのるばかりですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -286,13 +306,15 @@
       "role": "counselor",
       "time": "2024-06-02T10:32:10",
       "utterance": "頼まれた探偵はヒアリングは、ある程度されたという事ですね…見つかっていないのに、100万円ですか！私の知る限り、良心的ではないと考えます。一般的に、良心的な探偵は、成功報酬型で、最初に調査活動費15万～20万円だけもらうと聞きました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T10:33:23",
       "utterance": "もし、見つかったら、成功報酬として、後から15万～30万ほど支払うかたちらしいんですが、ただ、ご両親は、もうこれ以上、探偵に頼むお気持ちにはなれないでしょうかね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -310,7 +332,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:37:06",
       "utterance": "そうですよね。大金を支払われたのに見つからないのは、信用できないお気持ちになられるのは当然だと思います。ご両親、ご自分たちの足で、日々お探しなんですね・・・あなたも、ご両親と同じお気持ちですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,7 +345,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:39:05",
       "utterance": "あなたの弟さんを想うお気持ちが伝わり、胸が締め付けられる思いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -334,13 +358,15 @@
       "role": "counselor",
       "time": "2024-06-02T10:40:41",
       "utterance": "今、ご両親が、ご自分たちの足で昼夜問わずお探しになっていて、それが困難だという事に直面されていて、よりお辛くなってしまわれるのではないでしょうか・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T10:42:15",
       "utterance": "ご両親も、体力的にも、精神的にも、疲弊されてしまわれますよね？それをご覧になられるのはおつらいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -352,7 +378,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:45:07",
       "utterance": "そうなんですね‥お母様、かなり衰弱されているご様子何ですね。お心が痛みますよね・・・あなたは、これから、弟さんに関することで、何かされてみたいとか、試してみたいことなどございますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -370,7 +397,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:49:22",
       "utterance": "そうなんですね。思いつくことは、色々お試しになられているんですね。できることは、全て試されたというお気持ちなんですね。今までも、これからも、弟さんのことで助けてもらえることがない…というお気持ちになられているんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -382,7 +410,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:51:06",
       "utterance": "あなたも、ご両親も、全く悪いなんてないと思います。弟さんも、そうです。あなた方ご家族が悪いなんてことはないと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -400,7 +429,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:53:20",
       "utterance": "今、色んな歯車が掛け違っている状態で、弟さんはご家族となられたいお気持ちになられたのかもしれません。今、一番大切だと思う事、あなたが望んでいる事を、あなたやご両親がすることが一番よいのだと思ってしまいます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -418,13 +448,15 @@
       "role": "counselor",
       "time": "2024-06-02T10:55:31",
       "utterance": "色々な努力をされ、助けを求められたのに、今の結果です。あなたとご両親は、精一杯なさった。あなたとご両親が疲弊し、倒れるのは避けたいです。あなたとご両親が幸せになっていいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T10:56:10",
       "utterance": "弟さんは、弟さん自身の選択で、自分の道を歩まれたのですから。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -436,13 +468,15 @@
       "role": "counselor",
       "time": "2024-06-02T10:56:48",
       "utterance": "あなたとご両親には、笑顔になる、幸せになる権利があり、そうなることを望むのは当然だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-02T10:57:39",
       "utterance": "どうか、ご両親とあなたが笑顔ですごせる選択をしていただきたいと、私は心から思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -460,7 +494,8 @@
       "role": "counselor",
       "time": "2024-06-02T10:59:39",
       "utterance": "ご両親にも、もう肩の荷を下ろしていいとお伝え出来たらいいですね。どうかご自分をまず大切になさってください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -472,7 +507,8 @@
       "role": "counselor",
       "time": "2024-06-02T11:00:29",
       "utterance": "今日は、お時間になってしまいました。またよろしければ、是非ご相談に乗らせていただきたいです。心から応援させて頂きます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -484,7 +520,8 @@
       "role": "counselor",
       "time": "2024-06-02T11:01:09",
       "utterance": "本日はご相談にいらしていただきありがとうございました。本日はこれで失礼いたします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -496,7 +533,8 @@
       "role": "counselor",
       "time": "2024-06-02T11:01:33",
       "utterance": "（お疲れさまでした。ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     }
   ],
   "topic": {

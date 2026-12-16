@@ -10,13 +10,15 @@
       "role": "counselor",
       "time": "2024-08-31T19:54:39",
       "utterance": "（こんばんは。本日はよろしくお願い致します。特に希望等はございませんので、設定はお任せ致します。ご配慮ありがとうございます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2024-08-31T20:00:30",
       "utterance": "こんにちは。相談員です。本日はお越しいただきありがとうございます。はじめに、年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:03:33",
       "utterance": "教えて頂きありがとうございます。夫さんのことでお悩みなのですね。お話しできることろからで構いませんので、もう少し詳しく教えて頂けますでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:06:09",
       "utterance": "そうお感じなのですね。どのような時にそう思われるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:09:30",
       "utterance": "そうなのですね。ご家族構成をお伺いしてもよろしいでしょうか。夫さん以外にご家族はいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:11:24",
       "utterance": "お子様でしょうか？どなたがいらっしゃるか教えて頂けますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:12:07",
       "utterance": "何歳のお子様ですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,13 +101,15 @@
       "role": "counselor",
       "time": "2024-08-31T20:14:43",
       "utterance": "教えてくださりありがとうございます。事務的な質問が続いてしまい申し訳ございません。ご家族構成をお聞きすることでこれからお話しを聞く上での参考にさせていただければと思って質問させて頂きました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-08-31T20:15:41",
       "utterance": "先ほど、考え方が合わないとおっしゃっていましたが、いつ頃からそのようにお感じになられていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:18:16",
       "utterance": "そうだったのですね。8歳のお子様がいらっしゃるとのことでしたので、長い間お悩みになられているのですね。夫さんとお話しをする際に考え方の違いを感じられるとのことでしたが、特定の話題で特に違いを感じることはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:21:03",
       "utterance": "質問がわかりづらくてすみません。特定の話題で夫さんとの考え方の違いを特に感じることはありますか？例えば、お子様のことや生活のこと、価値観など、特に気になることがあれば教えていただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +153,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:24:38",
       "utterance": "「夫さんとお話しされる時に考え方が合わない」とのお悩みだと理解していたのですが、そこには特に気になる点はないということで合っていますでしょうか？いえ、こちらがきちんと理解できていなかったら申し訳ございません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -166,7 +178,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:27:10",
       "utterance": "ありがとうございます。理解しました。こちらの理解不足で申し訳ございません。お話しされる話題全般的にそうお感じになるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -178,7 +191,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:28:26",
       "utterance": "お子様が生まれてから気になり始めたとのことでしたが、何かきっかけなどはありましたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,7 +204,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:30:32",
       "utterance": "そうなのですね。お話し全般的に合わないとお感じになられているのはおつらい状況なのではないかと思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -202,7 +217,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:32:08",
       "utterance": "きっとおつらいですよね。。夫さんとお話しされる機会は多いのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,7 +236,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:33:42",
       "utterance": "そうお思いなのですね。お子様が生まれる前と後では会話量などの変化はありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -238,7 +255,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:36:38",
       "utterance": "そうだったのですね。お子様が小さい頃はきっと大変だったでしょうね。。会話量以外には何か変わったことはありますか？もちろん、お子様がいらっしゃる生活はお二人の時とは全く違う生活になっているかと思いますが、特に気になることなどありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +274,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:41:01",
       "utterance": "そうなのですね。出産前はお二人のお考えは同じと思うことも多かったのですね。相談者様ご自身は、夫さんの方がお子様が生まれたのを機に変わったと思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -268,7 +287,8 @@
       "role": "counselor",
       "time": "2024-08-31T20:42:53",
       "utterance": "そう思われているのですね。どの辺りが変わったとお感じになるか教えてもらえますか？話す内容や口調や態度など些細なことでも構いません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -298,13 +318,15 @@
       "role": "counselor",
       "time": "2024-08-31T20:47:38",
       "utterance": "なるほど、そのような意見の違いがあったのですね。教えてくださりありがとうございます。相談者様は今働きながら子育てされているのですね。それを否定されているように感じてしまうかも知れませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-08-31T20:48:38",
       "utterance": "ご相談者様は今の状況がどうなればいいな、と思うことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,13 +338,15 @@
       "role": "counselor",
       "time": "2024-08-31T20:53:02",
       "utterance": "ご自分を責めてしまい、苦しさも感じるのですね。それはおつらいですよね。お気持ち教えてくださりありがとうございます。夫さんとのご関係を良くしたいとお思いなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-08-31T20:53:21",
       "utterance": "夫さんとはこのことについてお話しされたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -334,19 +358,22 @@
       "role": "counselor",
       "time": "2024-08-31T20:56:52",
       "utterance": "お話しの途中になってしまい申し訳ありません。終了のお時間が近づいてきてしまいました。ご相談者様は、夫さんとの考え方の違いについて、夫さんが変わってしまったと思われたり、ご自身が悪いのでは、と考えたり、本当に色々とお悩みなのだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-08-31T20:57:56",
       "utterance": "それはとてもおつらい状況なのだと感じました。本日は解決まで至らず大変心苦しいのですが、ここまでお話しを聞かせていただいて、一度夫さんとお話しされてみても良いのではないかと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-08-31T20:58:16",
       "utterance": "いかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",

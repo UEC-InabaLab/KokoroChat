@@ -10,7 +10,8 @@
       "role": "counselor",
       "time": "2022-12-07T12:27:01",
       "utterance": "こんにちは。宜しくお願い致します。12：30にスタートさせて頂きます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -22,13 +23,15 @@
       "role": "counselor",
       "time": "2022-12-07T12:27:43",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T12:30:06",
       "utterance": "こんにちは、相談員です。お越し下さってありがとうございます。始めに、年齢と性別をお伺いできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2022-12-07T12:31:50",
       "utterance": "はい、それではお話しやすいところからで構いませんので、今日のお話の内容を教えて頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,13 +56,15 @@
       "role": "counselor",
       "time": "2022-12-07T12:33:43",
       "utterance": "そうでしたか、それは困ってしまいますね。折角頑張っていらっしゃるのに。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T12:34:20",
       "utterance": "馬鹿にされている、というのはどうしてそう感じたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2022-12-07T12:34:59",
       "utterance": "そうですよね、悔しいしお困りでもあると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -82,7 +89,8 @@
       "role": "counselor",
       "time": "2022-12-07T12:35:53",
       "utterance": "なるほど、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -100,13 +108,15 @@
       "role": "counselor",
       "time": "2022-12-07T12:36:42",
       "utterance": "塾の先生はそんなことを言われてしまったら、さぞ嫌な気分だとお察しします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T12:37:35",
       "utterance": "ちなみに、先ほどお舅さんにも馬鹿にされるとおっしゃっていましたが、何か酷いことを言われてしまったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2022-12-07T12:39:05",
       "utterance": "ええ、ええ（聞いておりますね）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2022-12-07T12:40:40",
       "utterance": "ええ。お話を続けて下さいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2022-12-07T12:43:54",
       "utterance": "そんなことがあったのですね。おかあさんとしては、今まで子育てを頑張ってきたのにそれでは悔しいし、悲しくもなってしまうと思います。如何ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2022-12-07T12:45:55",
       "utterance": "付け加えると、小学生と17歳では環境も状況も違って当然だと思います。お子さんは高2でしょうか？高３でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,13 +180,15 @@
       "role": "counselor",
       "time": "2022-12-07T12:48:05",
       "utterance": "高校２年生というと、進路指導などが行われる時期ですよね。それと、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T12:49:12",
       "utterance": "きちんとお嬢さんに本を読んであげたりするお母さんということは、非常にお子さんを大事に思う方なのだな、と感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -190,13 +206,15 @@
       "role": "counselor",
       "time": "2022-12-07T12:54:23",
       "utterance": "それはもちろんです。受験はお母さんが頑張るのではなく、お子さんの問題はそう単純ではないですよね。小学生はまだ小さくて、学校の勉強もわかりやすいと思いますので、比べる方がおかしいとわたしは思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T12:55:24",
       "utterance": "お子さんを大事に思うお母さんだとお話を聴いても感じます。ちなみに、このお話をするにあたり、どんな解決方法をお望みですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,13 +232,15 @@
       "role": "counselor",
       "time": "2022-12-07T12:58:32",
       "utterance": "おお、そうでしたか。それではおかあさんは間違っておらず、「馬鹿にされること」のストレスを解消したい感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T12:59:46",
       "utterance": "お母さんの価値は、けして学歴などではなく、どれだけお子さんを大事に思うかが尺度だとわたしは思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -238,13 +258,15 @@
       "role": "counselor",
       "time": "2022-12-07T13:02:28",
       "utterance": "学歴は、必要ないというより、関係ないと思っています。おかあさんは人との関係性も大事になさっている。人間としても素晴らしいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T13:04:00",
       "utterance": "嫌な事を我慢しても、人との関係を大事にしようとすることだけでも尊いことと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,13 +278,15 @@
       "role": "counselor",
       "time": "2022-12-07T13:06:04",
       "utterance": "なるほど、そうでしたか。学歴は人の価値を計るものではないです。それを糧に頑張れる方ですから、けして子育てを間違ったりなさる方ではないと感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T13:06:53",
       "utterance": "少し質問して良いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -280,13 +304,15 @@
       "role": "counselor",
       "time": "2022-12-07T13:07:21",
       "utterance": "そうですね、仰る通りです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T13:09:16",
       "utterance": "塾の先生は「成績」を重視する立場の方ですから、そのような暴言とも思える発言をなさったのだと思いますが、お姑さんとは、元々上手くやってこられましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -298,7 +324,8 @@
       "role": "counselor",
       "time": "2022-12-07T13:10:49",
       "utterance": "はい（聞いておりますね）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -316,13 +343,15 @@
       "role": "counselor",
       "time": "2022-12-07T13:13:48",
       "utterance": "なるほど、、、そうすると、お姑さんはご自分の娘さんと比べているのかもしれませんが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T13:14:37",
       "utterance": "お姑さんの子育て時代と現在では、相当状況が変わっていると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -340,7 +369,8 @@
       "role": "counselor",
       "time": "2022-12-07T13:16:39",
       "utterance": "そうですね、もう当時の教育方針と今とでは、特にコロナ以降は大分変化していますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -352,7 +382,8 @@
       "role": "counselor",
       "time": "2022-12-07T13:19:09",
       "utterance": "おかあさんはとっても娘さんを大事にしていらっしゃるのですね。今はいろいろな制約も多いですし、その中でもきちんと娘さんを見守っているのは、とても思い遣りのある素敵なお母さんだとわたしは思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -364,7 +395,8 @@
       "role": "counselor",
       "time": "2022-12-07T13:20:59",
       "utterance": "今後ですが、、言われっぱなしでも「気にしない」「放っておく」か、反論したり説明したりしたいか、などどう思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -376,7 +408,8 @@
       "role": "counselor",
       "time": "2022-12-07T13:22:32",
       "utterance": "悪口を言う人は、それだけの人間と放置して欲しいところですが、如何ですか？ここまでお話をしてみて。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -388,13 +421,15 @@
       "role": "counselor",
       "time": "2022-12-07T13:25:07",
       "utterance": "親戚など義理の関係、と割り切って堂々となさって良いと思いますよ。わたしには、充分良いお母さんだと感じます。娘さんへの愛情に溢れていると感じますし。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T13:27:07",
       "utterance": "もし、どうしても気になるようでしたら、ここでお話しするのも良いですし、娘さんのやっている教科書を借りて一緒に勉強してみるという選択もあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -412,7 +447,8 @@
       "role": "counselor",
       "time": "2022-12-07T13:28:41",
       "utterance": "一緒に受験を控えた娘さんと勉強すると、娘さんにも良い茂樹になると思いますが、如何ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -424,7 +460,8 @@
       "role": "counselor",
       "time": "2022-12-07T13:29:56",
       "utterance": "嫌な人とは少し心の中で距離を置いて、大切な娘さんと一緒に頑張れたら素敵ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -436,7 +473,8 @@
       "role": "counselor",
       "time": "2022-12-07T13:30:50",
       "utterance": "大事なお話の途中ですが、そろそろ終了のお時間が来てしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -448,13 +486,15 @@
       "role": "counselor",
       "time": "2022-12-07T13:32:53",
       "utterance": "それでは、娘さんと一緒に受験を頑張ってみて様子をお聞かせ下さいね。娘さんもしんどい時期になりますので、心強いと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T13:33:37",
       "utterance": "大事なお話を聴かせて下さってありがとうございました。何か気になったらいつでもお待ちしております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -466,19 +506,22 @@
       "role": "counselor",
       "time": "2022-12-07T13:35:04",
       "utterance": "それでは終了のメッセージを送らせて頂きますね。お母さんが頑張る姿は、娘さんに将来良い影響があると思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T13:35:51",
       "utterance": "それでは終了のメッセージを送らせて頂きます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-12-07T13:36:15",
       "utterance": "ありがとうございました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

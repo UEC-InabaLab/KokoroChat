@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-26T09:50:39",
       "utterance": "(こんにちは。本日は、よろしくお願いいたします。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-07-26T09:57:27",
       "utterance": "(お返事いただき、ありがとうございます。では、時間になりましたら始めさせていただきますね。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-07-26T10:00:01",
       "utterance": "こんにちは。相談員です。ここでは、どんなことでも安心してお話ください。まず初めに、年齢、性別、相談内容をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:03:00",
       "utterance": "ありがとうございます。学校に行きたくないという気持ちなんですね・・。それは、しんどいですね・・。いつ頃から、行きたくないと感じましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:05:38",
       "utterance": "うんうん、そうだったんですね。それでは、かなり長い間行きたくないなぁと思っていたんですね・・。行きたくはないけれど、学校には今行けていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:08:56",
       "utterance": "そうなんですね。頑張って行ったけれど、やっぱり辛かった・・。行きたくないのに無理に行くのは、とても辛いですよね・・。ちなみに、小４のときに、どんなことがあったか覚えていますか？例えば、嫌なことがあったとか、悲しいことがあったとか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +100,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:11:59",
       "utterance": "そうだったんですね・・。それは、本当に辛かったし、悲しかったと思います・・。心配なのですが、頭が痛いというのは、いつ頃からですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +119,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:14:13",
       "utterance": "結構長いですね・・心配です。そのような体験をして辛いのに、頭も痛かったら、学校に行きたくない気持ちにもなりますよね。今、病院に通ったりはしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +132,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:17:52",
       "utterance": "うんうん、そう言われたんですね。それでは、耐えるしかなくて、余計にしんどいですよね・・。ちなみに、相談者さん、体調は大丈夫ですか？例えば、食欲とか、睡眠とか・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +151,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:20:13",
       "utterance": "寝られないほど酷い痛みなのですね・・。本当に辛いのが伝わってきます・・。頭が痛いのは、ずっと痛いのでしょうか？たまに痛くなる？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,13 +164,15 @@
       "role": "counselor",
       "time": "2023-07-26T10:23:23",
       "utterance": "ずっとなんですね・・それでは、気持ちもどんどんしんどくなってきてしまいますよね。なんとかしてあげたい気持ちでいっぱいです・・。最近、どんな気持ちになりますか？辛いとか、悲しい、とか・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-07-26T10:23:41",
       "utterance": "なんでも大丈夫ですよ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +208,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:29:08",
       "utterance": "うんうん、学校にこと、将来のことで、沢山考えたり不安なことがあるんですね・・。ずっと家にいるのも、不安がいっぱいですよね・・。今、学校に行きたくないこと、いじめにあっていたこと、頭痛で寝られないことを話していただいたのですが、今一番気になっていることとか、話したいことって、どんなことでしょう？これ以外でも、勿論大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,7 +221,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:34:37",
       "utterance": "学校に行けないことですね・・。行けないと、焦ったりしてしまいますよね・・。では、残りの時間、相談者さんの学校に言いたいという気持ちを整理できればと思うのですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -220,7 +234,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:37:00",
       "utterance": "失礼しました。間違いです。学校に行きたい気持ちを少しでも整理できればと思うのですが、いかがでしょう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -232,7 +247,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:40:05",
       "utterance": "はい、残りの時間、全力でサポートさせていただきますね。ちなみに、相談者さん、今の学校に行きづらい理由は思い当たりますか？例えば、頭痛がひどすぎるとか、またいじめられるかもしれない不安とか・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +260,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:43:48",
       "utterance": "そうですか・・。女王キャラの子も、また同じ中学校になったのですね・・。それは、誰でも行きたくないなぁと感じると思います・・。相談者さんは、これからどうしていきたいですか？学校に行きたいとか、先生にその子のことを相談してみるのも一つかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +291,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:45:41",
       "utterance": "うん(聞いてます、続けてくださいね)",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -286,7 +304,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:49:28",
       "utterance": "なるほど・・。勇気を出して相談したのに、すぐに戻っては、嫌になったり、悲しくなってしまいますよね・・。相談者さんがそれでも学校に行きたいと思う理由はなんでしょう？学校に行かないというのも、選択肢です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -298,7 +317,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:52:35",
       "utterance": "みんな怖いんですね・・。でも、それでみんなが自分から離れていくのは、本当に辛いですよね・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,7 +342,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:55:59",
       "utterance": "学校に行って友達と遊びたのに、身体がついてこないなんで、本当に辛い状況だと思います・・。相談者さんは、お友達といるのが好きなんですね。ちなみに、相談者さん、フリースクールは知っていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -340,7 +361,8 @@
       "role": "counselor",
       "time": "2023-07-26T10:57:10",
       "utterance": "そうなのですね。どんな風に思ってますか？行ってみたいとか、行きたくないとか。興味あるけどあまり知らないとか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -352,7 +374,8 @@
       "role": "counselor",
       "time": "2023-07-26T11:01:11",
       "utterance": "そうでしたか。フリースクールなら、毎日行くことを強制されませんし、学校によっては出席扱いになります。友達と遊ぶのが好きなのであれが、フリースクールで友達を作ることもできます。次回、そのことについてもう少し詳しく話せたらと思うのですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -364,7 +387,8 @@
       "role": "counselor",
       "time": "2023-07-26T11:03:19",
       "utterance": "はい。ぜひ相談してみてください。友達と遊びたい、友達といるのが好きという気持ちは、とても素敵なことです。学校に行っていても、この気持ちの無い子もいます。素敵な心をもっている相談者さんなら、友達になってくれる子はきっといますよ。ここにも、いつでも話にきてくださいね。今日は時間になりましたので、終了のメッセージを送らせていただきたいのですが、よろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -376,7 +400,8 @@
       "role": "counselor",
       "time": "2023-07-26T11:05:51",
       "utterance": "それは、よかったです。また、いつでも来てくださいね。そして、頭痛は心配なので、あまり頑張りすぎず、横になったりして自分を大切にしてあげてください。では、またお話できるのを楽しみにしています。終了のメッセージを送らせていただきますね。本日は、ありがとうございました。(ありがとうございました。大変、勉強になりました！)",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     }
   ],
   "topic": {

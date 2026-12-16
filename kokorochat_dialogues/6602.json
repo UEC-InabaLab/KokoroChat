@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-03-17T09:52:11",
       "utterance": "（おはようございます。お時間になりましたら、始めさせていただきたいと思いますので、本日はよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:00:01",
       "utterance": "こんにちは、相談員です。本日はご相談に来て下さり、ありがとうございます。はじめに、年齢、性別、本日の相談内容を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:01:38",
       "utterance": "お答えいただき、ありがとうございます。どのようなことでお悩みなのか、もう少し詳しく教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:04:27",
       "utterance": "そうなのですね。コミュニケーションがとりづらいと大変ですね。お母さまとは、ご一緒にお住まいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:07:11",
       "utterance": "そうなんですね。お1人暮らしをされて離れて生活されていると、余計に心配になりますよね。お母さまは、おいくつでいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:09:31",
       "utterance": "ありがとうございます。82歳で認知が落ちてきていると感じと、ご心配になられるのも当然のことだと思います。いつ頃から、そのような症状が気になり始めましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:13:17",
       "utterance": "そうだったのですね。時々訪問をされておられたのですね。お近くにお住いということですが、何かこれからのことをお考えでいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,13 +95,15 @@
       "role": "counselor",
       "time": "2024-03-17T10:18:35",
       "utterance": "82歳で1時間の距離を歩かれてれいるのは、健康的で素晴らしいお母さまですね。でもお母さまのお話から、住み慣れた場所から離れたくないと思われているお気持ちが伝わってきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T10:19:50",
       "utterance": "一つお伺いしたいのですが、あなたには、ご兄弟はいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:21:01",
       "utterance": "お兄さまはお近くにいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,13 +134,15 @@
       "role": "counselor",
       "time": "2024-03-17T10:25:55",
       "utterance": "お母さまは、あなたとお兄さまのご自宅のちょうど真ん中あたりにお住まいで、今もお子さま達に囲まれているような感じなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T10:27:47",
       "utterance": "お母さまもご高齢になられながらも、あなたに会うのを楽しみに、こうしてお時間をかけて公共機関を利用して会いに来られている姿が想像できます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:30:04",
       "utterance": "そうだったのですね。では、お母さまが頼れるのは、あなたとあなたのご家族ということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -160,7 +173,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:33:17",
       "utterance": "あなたにとっても、お母さまのことがご心配になられるのも当然のお気持ちだと思います。先ほど1時間くらいといお話して下さいましたが、それは、お車で1時間ですか？それとも、徒歩1時間でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,7 +186,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:35:13",
       "utterance": "そうなんですね。それは、毎日通うのは遠いですし、お母さまもその距離を通われるのも大変ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -184,13 +199,15 @@
       "role": "counselor",
       "time": "2024-03-17T10:37:07",
       "utterance": "それは、お母さまにとっても、あなたにとっても、お互いの様子を知ることができる良いお時間ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T10:38:21",
       "utterance": "今は、ご高齢のお1人暮らしの方のための見守りサービスや支援サービスなどが、地域の支援センターなどであることはご存じでいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +231,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:43:03",
       "utterance": "はい、私の知人も利用していたものですが、地域の支援センターに事情を説明しておくと、定期的にお1人暮らしの方の安否を地域の職員が訪問をして下さるシステムです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -226,13 +244,15 @@
       "role": "counselor",
       "time": "2024-03-17T10:46:23",
       "utterance": "地域によってサービスの内容が変わってくると思いますので、一度確認が必要になりますが、いろいろな情報をおもちだと思いますので、必要であれば、そのようなサービスを提供して下さるところへ案内して下さると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-03-17T10:46:58",
       "utterance": "見守りサービスは、無料のところもあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -244,7 +264,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:48:23",
       "utterance": "そうなんですね。いろいろとそのご要望もきいていただけると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -256,7 +277,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:50:58",
       "utterance": "そこまで、お母さまがご自分でされているのは素晴らしいですね。身近にご相談できる場所があり、本当に良かったです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -268,7 +290,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:52:37",
       "utterance": "普段から、あなたやお母さまの周りには、お母さまが安心して過ごせるよう、いろいろなサービスを利用されたり、関わりがあることがわかり、とても安心いたしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -280,7 +303,8 @@
       "role": "counselor",
       "time": "2024-03-17T10:54:42",
       "utterance": "そうですね。デイサービスの方も、何かしらの情報もお持ちだと思いますので、お声をかけられるとよいのではないかと思います。これからも、お母さまのお気持ちを大切にしながら、お母さまが少しでも住み慣れた場所で、長く生活できるとよいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -292,7 +316,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:01:34",
       "utterance": "今回いろいろとお話をお伺いさせていただいて、あなたのお母さまへのお気持ちがとても伝わってきました。普段離れて生活されているので、ご心配なこともあるかもしれませんが、お母さまもあなたのことを大変頼りにされていると思いますので、あなたもご健康にご自愛下さり、お互いが大切な存在として支えあえるようまた、何かお力になれることがありましたら、地域やまた、こちらにいつでもご相談下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -304,7 +329,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:02:50",
       "utterance": "こちらこそ、ありがとうございました。そろそろ終了のお時間が近づいて参りましたが、本日のご相談はいかがでしたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +342,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:04:29",
       "utterance": "少しでもお力になれ、私も嬉しく思います。これからも、あなたとお母さまのことを応援しております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -328,7 +355,8 @@
       "role": "counselor",
       "time": "2024-03-17T11:05:43",
       "utterance": "それでは、これで本日の相談を終了させていただきます。また、何かございましたら、いつでもお越し下さい。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",

@@ -4,13 +4,15 @@
       "role": "counselor",
       "time": "2021-01-24T11:51:42",
       "utterance": "（こんにちは）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2021-01-24T11:52:01",
       "utterance": "（準備がよろしければお声掛けください。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -22,13 +24,15 @@
       "role": "counselor",
       "time": "2021-01-24T11:53:02",
       "utterance": "（よろしくお願いいたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2021-01-24T12:00:32",
       "utterance": "こんにちは、相談員です。今日はどのようなご相談ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +44,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:02:05",
       "utterance": "そうですか。。。お困りですね。お話聞かせていただきますので、出来る範囲でお名前、ご年齢、性別を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +57,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:02:59",
       "utterance": "みゆきさん、ありがとうございます。職場でどんな事が起きてお困りでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:05:31",
       "utterance": "そうですか、みゆきさんは仕事の効率化など一生懸命お考えだけれど、同僚の方がベテランでききいれてくれないのですね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:06:52",
       "utterance": "その同僚の方以外は（ほかの仲間や上司）どんな風にみているみたいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:08:09",
       "utterance": "そうなんですね・・・みゆきさんのような嫌な気持ちを皆さん味わっていらっしゃるのですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:08:18",
       "utterance": "はい",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -130,7 +140,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:09:28",
       "utterance": "そうなんですか！嫌なところを見せないのですね！なおの事嫌気がしてしまいそうですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -142,7 +153,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:10:14",
       "utterance": "同僚というと、その方とみゆきさん以外は何人かいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:11:12",
       "utterance": "では、意地悪な態度は集中的にみゆきさんだけにしてくるのですね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,7 +179,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:13:45",
       "utterance": "なるほど、ではやはり、皆さん嫌な思いをなさっている。。。特に接触機会の多いみゆきさんはたくさん嫌な思いをされているんですね、よく耐えていらっしゃると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -178,7 +192,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:14:37",
       "utterance": "相当に大変な思いをされていますね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -190,7 +205,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:15:18",
       "utterance": "お仕事の効率化以外にも嫌な目に合われているんですよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +218,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:18:01",
       "utterance": "なるほど、いろいろな面でお小言を言うタイプのような感じでしょうか、職場でずっと気が休まりませんね。。。私まで追い込まれるような気持がします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -220,7 +237,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:18:59",
       "utterance": "でも、お仕事を教えてもらう一面もあるのでは、切り離すような事が難しいと感じていらっしゃるのですよね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -232,7 +250,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:19:55",
       "utterance": "みゆきさんが少しでも気持ちを楽にお仕事できるよう、一緒に考えさせていただきます！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -244,7 +263,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:21:05",
       "utterance": "ちょっと心配のし過ぎとは思うのですが、あくまでも意地悪な態度と言う事で、物を壊したり脅かされたりはしていないですよね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -256,13 +276,15 @@
       "role": "counselor",
       "time": "2021-01-24T12:21:37",
       "utterance": "良かったです(^^)",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-01-24T12:22:24",
       "utterance": "精神的にイライラを感じる上に、上司は気づいてくれないという状況ですが、他の同僚の方とは話が出来ていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -274,13 +296,15 @@
       "role": "counselor",
       "time": "2021-01-24T12:23:30",
       "utterance": "監視のような態度まで！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-01-24T12:23:57",
       "utterance": "それは本当に気持ちをキリキリさせられてしまいますね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -292,7 +316,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:25:51",
       "utterance": "半年と言う期間、仕事を教わる関係とはいえそのような態度に耐えてこられたみゆきさんは社会人として十分な責任を果たしている人だと感じています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -304,7 +329,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:26:43",
       "utterance": "本当に、良く頑張っておられます、私なら耐えられたかどうかわからない気持ちです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -316,7 +342,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:27:45",
       "utterance": "毎日の事ですから、大変だったと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -328,7 +355,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:28:40",
       "utterance": "その方はもちろん話し合いなどするのは難しい感じなんでしょうね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -340,7 +368,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:30:36",
       "utterance": "周囲の皆さんも嫌な思いをされていると言う事だと、仕事が円滑に進まない事があるのではないでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -358,7 +387,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:31:21",
       "utterance": "はい",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -370,7 +400,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:31:33",
       "utterance": "はい",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -382,7 +413,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:33:42",
       "utterance": "頭ごなしに検討してもくれないと言う感じなんですね。。。聞く耳を持たない態度に見えますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -394,7 +426,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:35:17",
       "utterance": "ここまでお話を伺って、先輩格の同僚が一人自分の知っている「以前からのやり方」を頑なに守っている、それを周囲に押し付けてみんなも嫌な思いをしている",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -406,7 +439,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:35:53",
       "utterance": "上司は気づいていない。。。と言う職場の状況が見えてきました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -418,7 +452,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:37:26",
       "utterance": "みゆきさんのお気持ちはもっと効率的にお仕事をしたい、先輩格の同僚の押し付けるような態度に気持ちが荒れてしまう、と言う事が課題になっておられるように思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -430,7 +465,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:39:49",
       "utterance": "そして、同僚間でもパワハラやモラハラというのは適用されます。お聞きしていると、その同僚の方のしていることは十分相談の対象であるように思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -442,7 +478,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:42:11",
       "utterance": "その後心配は当然のことだし、相談は勇気のいることだと思います。仕事のやり方についてはすぐかえられないかもしれませんが、「意地悪な物言い」についてだけでも上司の方や会社のハラスメント窓口があればそこに相談することはむずかしそうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -460,7 +497,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:44:56",
       "utterance": "そんなことは無いと思います。誰かの我慢の上に成り立つお仕事なんて、ましてみゆきさんだけが我慢することはあってはいけないと思います。本来は上司の方には守秘義務があるはずなのですが。。。そのようなモラルになっていない上司なのかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -472,7 +510,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:45:44",
       "utterance": "他の同僚の方たちは、相談に乗ってもらえそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -490,7 +529,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:46:59",
       "utterance": "なるほど、みなさん仕返しみたいなことを警戒されているんですね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -502,7 +542,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:48:27",
       "utterance": "それほど同僚の方は強いお立場なんですね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -514,7 +555,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:50:38",
       "utterance": "そうですよね。。。日々のお仕事に必ずかかわる方ですものね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -538,7 +580,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:51:51",
       "utterance": "そうですよね、コロナ禍でお仕事探しは本当に難しいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -550,7 +593,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:53:11",
       "utterance": "そのような状況だとまずは、職場環境を変えると言うよりは、みゆきさんが少しでも穏やかな気持ちで会社に行けることを優先に考える方が現実的だと思うのですがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -562,7 +606,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:54:19",
       "utterance": "最初に始めていただきたいのは、その同僚の方とのお仕事以外のやり取りを極力短くしてみていただきたいのです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -574,7 +619,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:55:40",
       "utterance": "はい！そのことはみゆきさんの心を守るうえで正しい対処だと思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -586,7 +632,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:57:07",
       "utterance": "そして、同僚の方と話をする必要があるときはなるべく誰かがいる環境で話すように気を付けていただけたらと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -598,7 +645,8 @@
       "role": "counselor",
       "time": "2021-01-24T12:58:18",
       "utterance": "必要以上に厳しい言い方や理不尽な言い方をしていることを、その場で見てもらえる機会を増やしたいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -610,7 +658,8 @@
       "role": "counselor",
       "time": "2021-01-24T13:01:28",
       "utterance": "そうなんですね。。。以前、他の相談者様で効果があった方法は「忘れてしまうと大変なので、録音します」と言ってみたら暴言が減ったということがありました。ソフトにそういうことを言ってみるのはいかがでしょう",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -628,7 +677,8 @@
       "role": "counselor",
       "time": "2021-01-24T13:02:47",
       "utterance": "本来はお仕事の事ですから、上司の方から周りの調和を乱す態度を改めるよう、指導していただくことだと思います。頑張ってください！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -640,13 +690,15 @@
       "role": "counselor",
       "time": "2021-01-24T13:03:22",
       "utterance": "はい、また困ったことがありましたらいらしてください、本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-01-24T13:03:45",
       "utterance": "（ロープレありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

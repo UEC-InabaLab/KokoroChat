@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:28:11",
       "utterance": "（遅くなりすみません。本日はよろしくお願い致します。時間になったら始めさせていただきます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:28:56",
       "utterance": "（特にないので、お任せ致します）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:30:08",
       "utterance": "本日はご相談に来てくださりありがとうございます。差し支えない範囲で構いませんので、年齢、性別、相談内容を教えて頂けますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +49,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:31:10",
       "utterance": "教えてくださりありがとうございます。会社に行きたくないとのことですが、具体的に教えて頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +62,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:32:13",
       "utterance": "行きたくないのには何か理由がおありでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:33:22",
       "utterance": "教えてくださりありがとうございます。気分が悪くなるのは会社にいる間中そうなのしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:34:19",
       "utterance": "他にも会社に行きたくない理由がありそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:34:47",
       "utterance": "どんなことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:35:52",
       "utterance": "はい。出勤する行為自体が嫌だということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -118,7 +127,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:36:24",
       "utterance": "他にも会社に行きたくない理由で思い当たあることがあれば教えて頂けると幸いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +140,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:37:12",
       "utterance": "そうですか。教えてくださりありがとうございます。会社に行きたくなくなったのはいつ頃からなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +153,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:38:02",
       "utterance": "最近、会社に行きたくなくなったのは、何かきっかけなどがあったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,13 +166,15 @@
       "role": "counselor",
       "time": "2022-11-01T12:39:17",
       "utterance": "最近、気分が悪くなるようなったのがきっかけで、会社に行きたくなくなったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T12:39:36",
       "utterance": "会社以外の普段の生活はどうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,7 +186,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:40:25",
       "utterance": "普段の生活は普通に過ごされているのですね。お休みの日などはどうでしょうか？気分が悪くなったりなどはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,13 +199,15 @@
       "role": "counselor",
       "time": "2022-11-01T12:41:07",
       "utterance": "会社に行くときだけ気分が悪くなるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T12:41:25",
       "utterance": "このことは誰か会社の同僚や家族などに相談されたりなどはしましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,25 +219,29 @@
       "role": "counselor",
       "time": "2022-11-01T12:42:23",
       "utterance": "そうですか。誰にも話されていないのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T12:42:36",
       "utterance": "一人で抱え込むのはお辛いですよね。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T12:44:30",
       "utterance": "会社に行くと気分が悪くなるとのことですが、身体の方にも影響が出たりしているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T12:44:41",
       "utterance": "体調が悪くなったりなどですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,13 +253,15 @@
       "role": "counselor",
       "time": "2022-11-01T12:45:12",
       "utterance": "はい。例えばどんな症状が出たりしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T12:45:22",
       "utterance": "差支えのない範囲で教えて頂けると幸いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +279,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:46:34",
       "utterance": "呼吸困難ですか。。。会社にいる間それが起きるとしんどいかと思いますが、その症状が出ることでどこか病院か何かにご相談されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -268,7 +292,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:47:40",
       "utterance": "呼吸困難という身体にも症状が出ているということなので、だいぶ負担がかかっているのかなとお見受けしました。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -280,7 +305,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:48:21",
       "utterance": "医者ではないです。が、ご負担がかかっているのではないかと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -292,7 +318,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:49:24",
       "utterance": "失礼しました。お辛いだろうと思いそのような発言になってしまいすみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -304,7 +331,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:51:30",
       "utterance": "身体にも負担がかかっているとのことなので、、会社にご相談されるのも一つの方法なのかと思うのですが、、人事部などご相談なさるのは難しいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -316,7 +344,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:52:45",
       "utterance": "無理なのは、何か理由がありそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -328,13 +357,15 @@
       "role": "counselor",
       "time": "2022-11-01T12:53:04",
       "utterance": "そうなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T12:53:37",
       "utterance": "ご家族はどうでしょうか？身体に負担がかかってしまうと、ご心配なさりそうな気もするのですが、、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -346,7 +377,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:54:33",
       "utterance": "一人暮らしなのですね。普段はご家族ともご連絡はあまりとらない感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -364,7 +396,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:55:49",
       "utterance": "そうですか。。誰にも話せない中、こちらに相談に来ていただきありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -376,7 +409,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:56:50",
       "utterance": "いえ、普通とは思いません。心配なさっているのかな？と思いお伺いいたしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -388,7 +422,8 @@
       "role": "counselor",
       "time": "2022-11-01T12:58:35",
       "utterance": "いえ、その可能性があるかどうかというお伺いです。私も初めてお会いしてまだ何も知らない状況ですので。。。少しずつお伺いできれば幸いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -400,13 +435,15 @@
       "role": "counselor",
       "time": "2022-11-01T13:00:52",
       "utterance": "そうですか。始めて来たばかりで急にお話するのも難しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T13:03:44",
       "utterance": "休みの日などは体調も悪くなったりしないとのことですが、どのように過ごされているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -418,7 +455,8 @@
       "role": "counselor",
       "time": "2022-11-01T13:05:03",
       "utterance": "特別なことはせず、という感じでしょうか。外出などはされたりしているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -430,13 +468,15 @@
       "role": "counselor",
       "time": "2022-11-01T13:06:02",
       "utterance": "お家の中で過ごされているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T13:06:46",
       "utterance": "お家では、何か好きなことなどをして過ごされているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -448,7 +488,8 @@
       "role": "counselor",
       "time": "2022-11-01T13:07:23",
       "utterance": "そうですか。スマホやテレビを見たりなどでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -460,7 +501,8 @@
       "role": "counselor",
       "time": "2022-11-01T13:08:20",
       "utterance": "ゆっくりと過ごされているという感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -478,13 +520,15 @@
       "role": "counselor",
       "time": "2022-11-01T13:09:42",
       "utterance": "そうですか。休みの日は体調が悪くなられてないとのことなので、それは安心しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T13:13:44",
       "utterance": "ここまでお話してみていかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -496,7 +540,8 @@
       "role": "counselor",
       "time": "2022-11-01T13:14:37",
       "utterance": "今日、会社に行きたくないなどについてお話して頂いたのですが、今どう感じているかなどありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -508,19 +553,22 @@
       "role": "counselor",
       "time": "2022-11-01T13:15:40",
       "utterance": "今日急にお話してですので、そうですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T13:17:55",
       "utterance": "今日すぐにいろいろと話すのは難しいと思いますが、こちらではいつでも相談を聞くことができるので、少しずつでもお伺いできると幸いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T13:20:03",
       "utterance": "そろそろ終了の時間となりますが、最後に何かお伝えなさりたいことはございますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -538,13 +586,15 @@
       "role": "counselor",
       "time": "2022-11-01T13:20:44",
       "utterance": "相談に来てくださりありがとうございました。相談の続きはこちらでいつでもお伺いできますのでご安心ください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2022-11-01T13:20:57",
       "utterance": "それでは終了と致します。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",

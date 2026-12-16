@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-09T09:50:48",
       "utterance": "（本日はよろしくお願いします。時間になりましたら始めさせていただきますね）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-07-09T10:00:23",
       "utterance": "おはようございます。相談員です。本日はよろしくお願いいたします。はじめに年齢、性別、ご相談内容を教えていただきますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-07-09T10:00:52",
       "utterance": "いただけますか？の間違いです。失礼しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:02:22",
       "utterance": "教えていただきありがとうございます。夫婦関係でお悩みなんですね。具体的にはどのようなお悩みですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:05:03",
       "utterance": "そうなんですね・・・それは悩みますね。夫さんが以前に比べて、どのような言葉や態度なんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:07:18",
       "utterance": "ええ。そうだったんですね。今は以前とは違うのですね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,13 +88,15 @@
       "role": "counselor",
       "time": "2023-07-09T10:09:41",
       "utterance": "それは辛いですね。今、ご妊娠もされていて、ご本人の体も大変な時に、精神的にも心配ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-09T10:09:53",
       "utterance": "今、何ヶ月目ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:11:08",
       "utterance": "教えてくださりありがとうございます。そんな夫さんの変化はいつ頃からですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:13:25",
       "utterance": "そうだったんですね。3年もの長い間、辛い治療を続けてこられて、頑張ってきたんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:15:27",
       "utterance": "それは、本当にご苦労の甲斐があって、よかったですね。不妊治療中の2人の間はどんな感じでしたか？差し支えなければ教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +147,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:19:38",
       "utterance": "なるほど・・・そうだったんですね。今は、夫さんの言葉や態度に傷つき、とても不安になっていて、妊娠できたことも、本当に良かったのかなと考えてしまうのですね。辛いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -148,7 +160,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:21:22",
       "utterance": "そうですね。心配になりますね。お子さんの成長の様子やご自身の体調はいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +173,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:24:27",
       "utterance": "そうなんですね。妊娠中は、何かと体調なども不安定になり、気持ちも不安になることもあるかと思いますが、夫さん以外にサポートしてくださる方はいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,7 +186,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:25:42",
       "utterance": "そうなんですね。それは心強いですね。ご両親は、夫さんのことはご存知ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,13 +199,15 @@
       "role": "counselor",
       "time": "2023-07-09T10:27:59",
       "utterance": "なるほど。ご両親には心配をかけたくないと思われますよね。1人で、今日まで夫さんのことを思い悩み、抱えてきたんですね。辛かったですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-09T10:29:23",
       "utterance": "今後、夫さんとのことをどのようにしてきたい、またはどのようになったらいいと思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -202,7 +219,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:31:09",
       "utterance": "そうなんですね。夫さんと、話し合うことは出来そうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +232,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:33:03",
       "utterance": "今の、あなたの素直な気持ちを夫さんに伝えてみることで、夫さんもきっと応えてくれるのでは？と私は思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -226,7 +245,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:36:26",
       "utterance": "なるほど、そうなんですね。相手の気持ちが落ち着いていて余裕がある時なら、聞いてくれそうな気がしますね。もしかしたら、夫さんの方にも、何か思いがあってうまく伝えられないもどかしさがあるのかもしれないと思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -244,7 +264,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:41:01",
       "utterance": "なるほど。なかなか自分の気持ちをうまく相手に伝えることは簡単そうで難しいですよね。相手の気持ちを推し測りながら生活するのはお互いにストレスがたまるし、もしかしたらお互いに素直になれないだけかもしれない…ということもよくあることだとは思います。一度、時間を作って話をしてみるのもいいかもしれませんね。いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -256,7 +277,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:48:04",
       "utterance": "そうでしたか。お引っ越しの準備も大変ですものね。もし、時間がとるのが難しいようであれば、あえて手紙にして気持ちを伝えてみるのはいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -268,13 +290,15 @@
       "role": "counselor",
       "time": "2023-07-09T10:53:48",
       "utterance": "そうですね。まずは、ご自身の中にある、ご主人への想いや以前のような優しい夫さんを取り戻してほしいなど、素直に書いてみるのはいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-07-09T10:55:26",
       "utterance": "そろそろ、時間が近づいてしまいました。本日は、3年以上もの間、悩んでこられた夫さんとのことをお話くださいましたが、お話したいことは話せましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -286,7 +310,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:57:20",
       "utterance": "迷いがあるのは自然なことだと思います。また、お話したくなったら、いつでもお越しくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -298,7 +323,8 @@
       "role": "counselor",
       "time": "2023-07-09T10:59:06",
       "utterance": "本日は、お越しくださりありがとうございました。きっといい方向に向かうことを心から願っています。ご自身と、お腹の赤ちゃんを大切に、くれぐれも無理をしないでくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -310,7 +336,8 @@
       "role": "counselor",
       "time": "2023-07-09T11:00:06",
       "utterance": "こちらこそ、ありがとうございました。それではこれで終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     }
   ],
   "topic": {

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-05-04T20:52:27",
       "utterance": "(こんばんは。本日はよろしくお願いいたします。お時間になりましたら、始めさせていただきます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:00:21",
       "utterance": "ご相談にお越しいただき、ありがとうございます。まず初めに、ご年齢・性別・今回のご相談内容を教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:03:01",
       "utterance": "ありがとうございます。「職場の人間関係で悩んでいる」ということですね。具体的にどのようなことでお悩みになっているのか教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:07:19",
       "utterance": "ああ、そうなのですね。それは困ってしまいますよね。ちなみに、あなた様はどのような関係のお店にお勤めされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:09:15",
       "utterance": "コンビニなのですね。ありがとうございます。あなた様・・・と聞いてしまうと不自然な感じで申し訳ないのでお名前でお呼びしたいのですがなんとお呼びしたら、よろしいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:10:30",
       "utterance": "マロンさんですね。ありがとうございます。マロンさんはそのコンビニに勤め始めてどのくらい経つのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:12:46",
       "utterance": "一年半なのですね。すると、先ほどおっしゃられた「店長と副店長の関係」というのはマロンさんが入った当初からそうだったって感じなのでしょうか。それとも、最近というか、何かきっかけとかがあって、起き始めたのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:17:47",
       "utterance": "「他にもいる」というのはマロンさん以外の人も一緒にいるような所で、店長の悪口を言っているという感じなのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +120,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:20:02",
       "utterance": "そうなのですね。ありがとうございます。すると、「店長」はあまりそもそも好かれてないみたいな感じなのでしょうか。たまたまそのお二人が好感を持って無いというか、そんな感じなのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:24:18",
       "utterance": "なるほど、そうなのですね。ただ、マロンさんとしては「それを下の私に言われても・・」というような感じで毎回イライラするわけですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +146,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:25:06",
       "utterance": "ちょっと、ここまでのことをまとめさせてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -148,7 +159,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:28:16",
       "utterance": "今から１年半くらい前にコンビニで働き始めた。３か月ほど前に副店長が転勤でやってきたものの、先月辺りから店長の悪口をマロンさんに言うようになった。マロンさんとしては「下の立場の私に言われても」「で、どうしたいんだ」とイライラするものの、副店長にその気持ちを吐き出すわけにもいかず、堪えている。・・・という内容でよろしいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -160,13 +172,15 @@
       "role": "counselor",
       "time": "2023-05-04T21:32:08",
       "utterance": "ありがとうございます。で、そうすると、マロンさんとしてはどうしようとお考えなのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-05-04T21:32:26",
       "utterance": "人によっては「職場を変える」ことを考える人もいますし、「副店長との関わり方を今後どうしていこうか」と考える人もいますし、「気持ちのコントロールをどうしようか」と考える人など色々だと思うのですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,13 +192,15 @@
       "role": "counselor",
       "time": "2023-05-04T21:34:26",
       "utterance": "なるほど。そのようにお考えなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-05-04T21:34:59",
       "utterance": "どうでしょうか。ここでは一緒に「今後の副店長との関わり方」について一緒に考えていきましょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -202,7 +218,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:36:18",
       "utterance": "かぶってしまいましたね。すみません。そのくらい、お辛いお気持ちなのですね。限界が近い感じという印象を受けました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -214,7 +231,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:38:16",
       "utterance": "どういうやり方が可能なのかですよね。「物理的に接触する機会　や頻度を減らす」なんてことが出来れば良さそうですが・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -226,7 +244,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:42:05",
       "utterance": "やはりそうなのですね。副店長も「店長がいないところで言いたい」でしょうから、マロンさんがそういう状況の時にやってくるという感じですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -244,7 +263,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:45:01",
       "utterance": "なるほどそうなのですね。それにしても、マロンさん的にはキツイ状況のように感じますね。すると、「副店長との接触の機会自体を　減らすことが難しい」とすれば「不快な会話の内容を聞く　機会や時間を減らす」という方法は考えられないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -256,7 +276,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:47:08",
       "utterance": "「聞きたくない」をストレートに言うことは難しいでしょうし別のトラブルが発生してしまう感じもします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,7 +289,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:49:38",
       "utterance": "なるほど、なるほど。「この人なら聞いてくれそうだ」みたいな印象を副店長はどうやら持っているみたいなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -280,13 +302,15 @@
       "role": "counselor",
       "time": "2023-05-04T21:50:47",
       "utterance": "なるほど。それは嫌なものですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-04T21:51:18",
       "utterance": "こういうのはどうでしょうか。副店長が悪口を言い始めたら「色々大変ですね」などと、一応相手の立場を思いやる態度を取りつつ、話を変えるというか別の話題、業務上の話・質問などをしてみるとか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -298,7 +322,8 @@
       "role": "counselor",
       "time": "2023-05-04T21:54:43",
       "utterance": "ありがとうございます。ここまでお話をしてきましたがどうでしたか。少しでも参考になったことはありましたでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -310,13 +335,15 @@
       "role": "counselor",
       "time": "2023-05-04T21:58:47",
       "utterance": "ありがとうございます。また、ご相談したいことがありましたらいつでも、いらしてください。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-05-04T22:00:18",
       "utterance": "（ありがとうございました。とても勉強になりました。かえって、色々と気を使っていただいたのかな、反省しております。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -328,13 +355,15 @@
       "role": "counselor",
       "time": "2023-05-04T22:02:27",
       "utterance": "（そう言われると、ほっとしました。ありがとうございました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-05-04T22:03:07",
       "utterance": "（最後に終了のメッセージを送りますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

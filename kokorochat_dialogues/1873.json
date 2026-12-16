@@ -4,13 +4,15 @@
       "role": "counselor",
       "time": "2021-05-18T10:32:00",
       "utterance": "おはようございます。相談員です。本日は、ご相談に来ていただき有難うございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T10:33:21",
       "utterance": "本日は、どのようなご相談できていただきましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:35:37",
       "utterance": "そうなんですね。どんなところが特に気になりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:37:06",
       "utterance": "そうなんですね。学生でいらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -58,7 +62,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:38:20",
       "utterance": "そうなんですねどんな勉強をされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,13 +75,15 @@
       "role": "counselor",
       "time": "2021-05-18T10:41:17",
       "utterance": "機械工学ですね。とても難しい分野だと思います。学歴コンプレックス・・・具体的には、どんなことにコンプレックスを感じていおられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T10:42:34",
       "utterance": "感じておられますか？「い」が余計でした。申し訳ございません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:42:49",
       "utterance": "はい",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:45:10",
       "utterance": "そのようなお気持ちでいらっしゃるですね。とりあえず受かった大学とのことですが、現在学んでいることは、学びたかったことですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,7 +145,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:47:27",
       "utterance": "そうなんですね。方向性は同じなんですね。全く違っているのではなくて、良かったです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -148,7 +158,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:48:17",
       "utterance": "では、細かいところが違うということに違和感を感じておられるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,7 +171,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:51:14",
       "utterance": "そうなんですね。受かったから行っていると、先ほどお聞きしましたが、具体的に大学のどんなところが気になりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,13 +190,15 @@
       "role": "counselor",
       "time": "2021-05-18T10:53:05",
       "utterance": "そうなんですね。それで、自信が持てないと感じていらっしゃったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T10:53:38",
       "utterance": "それに場所が田舎にあるということですが、通学も辛いのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +216,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:55:18",
       "utterance": "そうなんですね。就職活動中でいらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +229,8 @@
       "role": "counselor",
       "time": "2021-05-18T10:59:22",
       "utterance": "そうなんですね。では、今の大学での勉強。（機械工学ということですから、研究と申し上げた方が良いでしょうか）には、満足されていらっしゃるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,7 +248,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:04:01",
       "utterance": "そうなんですね。具体的には、どんなところが満足できないのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,13 +267,15 @@
       "role": "counselor",
       "time": "2021-05-18T11:08:12",
       "utterance": "そうなんですね。更に深く研究するために大学院へ進学されるのですね。素晴らしいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:09:10",
       "utterance": "ここで、少しお話をまとめさせていただいてもよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -268,7 +287,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:12:44",
       "utterance": "現在、大学４年生。機械工学を学んでいらっしゃる。専攻は、概ね希望の道を歩んでいるが、希望の大学でなかったため学歴コンプレックスを感じているた。そのことにより、勉強に身が入らず、自信が持てないことがある。しかし、更に専門性を高めるために大学院への進学すると決めている。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -280,19 +300,22 @@
       "role": "counselor",
       "time": "2021-05-18T11:13:48",
       "utterance": "どうでしょうか？お話に食い違いはありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:13:57",
       "utterance": "有難うございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:14:53",
       "utterance": "では、現在お悩みの学歴コンプレックスですが、どうすれば解消できると思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,13 +327,15 @@
       "role": "counselor",
       "time": "2021-05-18T11:16:51",
       "utterance": "そうですよね。すでに、しっかりお考えになっていらしゃいますものね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:17:51",
       "utterance": "院では、どんなふうに研究を深めていけるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -328,13 +353,15 @@
       "role": "counselor",
       "time": "2021-05-18T11:21:59",
       "utterance": "そうなんですね。そのため勉強を頑張っておられるということなんですね。素晴らしいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:24:37",
       "utterance": "今の大学から希望の大学院への進学は、どのように進んでいくのでしょうか？お恥ずかしいことですが、あまり詳しく知らないので教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -346,7 +373,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:28:01",
       "utterance": "ええ（聴いていますね）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -358,7 +386,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:29:55",
       "utterance": "そうなんですね。受験はいつ頃なのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -382,7 +411,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:32:58",
       "utterance": "そうなんですね。それは不安ですね。あまり前例がないところ、どうしてその大学院を選ばれたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -400,7 +430,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:35:36",
       "utterance": "（申し訳ございません。途中になってしまいました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,7 +443,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:36:44",
       "utterance": "（あと少し、お時間いただくのは難しいですよね？　我儘で申し訳ないです）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -424,7 +456,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:38:20",
       "utterance": "（ありがとうございます。時間ダメになったら、すぐに仰ってくださいね）（続けます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -436,7 +469,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:40:41",
       "utterance": "そうなんですね。その大学は、あなたにとって大切な学びの場所だと思われるのですね。何か、他にその大学院へ行きたい理由はありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -448,7 +482,8 @@
       "role": "counselor",
       "time": "2021-05-18T11:45:36",
       "utterance": "そうなんですね。尊敬できる指導者や研究内容、また就職の実績は、とても魅力ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -466,13 +501,15 @@
       "role": "counselor",
       "time": "2021-05-18T11:46:55",
       "utterance": "そこへ行くことのできるチャンスが、来月訪れるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:48:53",
       "utterance": "今の、大学から希望の大学院へ進むチャンスが目の前にある。このチャンスは絶対に掴むべきだと思われませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -496,19 +533,22 @@
       "role": "counselor",
       "time": "2021-05-18T11:52:13",
       "utterance": "そうですよね。不安は大きいと思います。でも、あなたは大学院へ進むと決められた。目標とする大学の大学院で、もっと深く学ぶために。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:52:42",
       "utterance": "そして、そのチャンスは来月ある。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:54:15",
       "utterance": "チャンスをつかむために、今、出来ることは何だと思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -520,25 +560,29 @@
       "role": "counselor",
       "time": "2021-05-18T11:57:15",
       "utterance": "そうですね。昔、予備校の先生に、不安でない受験生などいない。不安を打ち消すには努力しかない。一日７時間勉強すれば勝手に自信はつく。と言われたことがあります。７時間・・・とブルーになった記憶があります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:59:00",
       "utterance": "７時間とは言いませんが・・・目の前にあるチャンスの為に、頑張ってみませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T11:59:42",
       "utterance": "すでに、頑張っているとは思いますが・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-05-18T12:00:04",
       "utterance": "心、新たに、あと一か月やってみませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -550,7 +594,8 @@
       "role": "counselor",
       "time": "2021-05-18T12:02:53",
       "utterance": "よかったです。大学院で、より深く研究している、あなたを思い浮かべながら、応援しております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -562,7 +607,8 @@
       "role": "counselor",
       "time": "2021-05-18T12:03:52",
       "utterance": "いかがでしたか？ほかに、ご相談はありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -574,7 +620,8 @@
       "role": "counselor",
       "time": "2021-05-18T12:05:15",
       "utterance": "有難うございました。では、これで失礼いたします。ご相談いただきありがとうございました。心より応援しております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     }
   ],
   "topic": {

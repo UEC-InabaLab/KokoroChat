@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:22:35",
       "utterance": "こんにちは。今日はよろしくお願いいたします。もし可能でしたら若年層の相談者役をしていただけるとありがたいです。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-08-29T11:26:28",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T11:30:10",
       "utterance": "こんにちは、相談員です。年齢、性別、相談内容を教えてくれますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,13 +37,15 @@
       "role": "counselor",
       "time": "2023-08-29T11:31:26",
       "utterance": "教えてくれてありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T11:32:28",
       "utterance": "自分のことの相談という事ですがもう少し詳しく教えてもらえますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,19 +57,22 @@
       "role": "counselor",
       "time": "2023-08-29T11:35:17",
       "utterance": "そうなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T11:36:30",
       "utterance": "プロゲーマーを目指しているなんて、とても素敵ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T11:37:41",
       "utterance": "ご両親が毎日ゲームをすることに反対されているんですね。それは困りましたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -76,13 +84,15 @@
       "role": "counselor",
       "time": "2023-08-29T11:40:43",
       "utterance": "そうだったんですね。それは困りますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T11:41:43",
       "utterance": "プロゲーマーになりたいという事をご両親には伝えているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,7 +104,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:43:29",
       "utterance": "そうなんですね。ご両親はなんて言ってますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +117,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:46:08",
       "utterance": "そうだったんですね。現実的に考えなさいと言われたんですね。それは厳しいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -118,13 +130,15 @@
       "role": "counselor",
       "time": "2023-08-29T11:47:45",
       "utterance": "プロゲーマーを目指すにあたり高校は卒業しようと思っているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T11:48:18",
       "utterance": "行き違いになってごめんなさい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -136,13 +150,15 @@
       "role": "counselor",
       "time": "2023-08-29T11:50:42",
       "utterance": "そうなんですね。高校を卒業してプロゲーマーになりたいと思っているんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T11:51:53",
       "utterance": "プロゲーマーになるには何か資格とか試験はあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,13 +176,15 @@
       "role": "counselor",
       "time": "2023-08-29T11:54:02",
       "utterance": "そうだったんですね。親思いなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T11:55:15",
       "utterance": "プロを目指す学校に行きたいと思っているんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,7 +196,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:56:27",
       "utterance": "そうなんですね。高校は卒業しといた方がいいと思っているんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -196,13 +215,15 @@
       "role": "counselor",
       "time": "2023-08-29T11:59:36",
       "utterance": "そうですか。とても偉いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T12:00:24",
       "utterance": "プロになるのに年齢制限とかは、あるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +235,8 @@
       "role": "counselor",
       "time": "2023-08-29T12:03:05",
       "utterance": "そうなんですね。あとはゲームの実力次第という事でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -226,13 +248,15 @@
       "role": "counselor",
       "time": "2023-08-29T12:06:00",
       "utterance": "そうですよね。結構厳しい世界ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T12:06:57",
       "utterance": "高校を卒業したら、すぐプロゲーマーになれそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,13 +268,15 @@
       "role": "counselor",
       "time": "2023-08-29T12:08:59",
       "utterance": "そうなんですね。今のままだと厳しい感じなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T12:09:52",
       "utterance": "今は毎日どの位練習しているんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -262,7 +288,8 @@
       "role": "counselor",
       "time": "2023-08-29T12:12:48",
       "utterance": "そうだったんですね。毎日３時間も練習するのも大変ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -274,13 +301,15 @@
       "role": "counselor",
       "time": "2023-08-29T12:16:22",
       "utterance": "そうなんですね。学校の勉強との両立がお悩みなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T12:18:32",
       "utterance": "高校を卒業したらプロゲーマーを目指して、たくさん練習していこうと思っているんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +321,8 @@
       "role": "counselor",
       "time": "2023-08-29T12:21:37",
       "utterance": "そうなんですね。大会で良い成績が取れるようになると、プロになるのに近づいていくんですかね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,7 +334,8 @@
       "role": "counselor",
       "time": "2023-08-29T12:24:16",
       "utterance": "そうだったんですね。賞金がもらえるようになるとプロとして生活していけるんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -316,7 +347,8 @@
       "role": "counselor",
       "time": "2023-08-29T12:25:56",
       "utterance": "そうなんですね。大きい大会だと賞金はどれくらい貰えるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -328,7 +360,8 @@
       "role": "counselor",
       "time": "2023-08-29T12:30:08",
       "utterance": "そうなんですね。それはすごいビックチャンスですね。あなたがプロゲーマーになって活躍する事を願っていますね。何かあったらいつでも相談に来てくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -340,7 +373,8 @@
       "role": "counselor",
       "time": "2023-08-29T12:31:11",
       "utterance": "お話を聞かせていただきありがとうございました。今日はこれで終わりにさせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     }
   ],
   "topic": {

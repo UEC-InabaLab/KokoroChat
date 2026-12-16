@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:00:06",
       "utterance": "おはようございます。大変遅くなり申し訳ございません。本日もよろしくお願いします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:01:35",
       "utterance": "こんにちは。相談員です。本日はご相談に来て下さりありがとうございます。はじめに、年齢、性別、本日の相談内容を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:03:15",
       "utterance": "では、ご相談内容だけでもお伺いできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +49,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:04:27",
       "utterance": "初めての告白ということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -70,7 +74,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:05:34",
       "utterance": "なるほど、向こうからでは、これから、一緒に考えていきませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -82,13 +87,15 @@
       "role": "counselor",
       "time": "2024-03-03T10:06:47",
       "utterance": "相手の方のことを少しお伺いさせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:07:33",
       "utterance": "どのくらい前からご存知の方ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,13 +107,15 @@
       "role": "counselor",
       "time": "2024-03-03T10:08:54",
       "utterance": "そうなんですね。相手の方のことを、お話できることで結構ですので、もう少し教えていただきことはできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:09:52",
       "utterance": "失礼しました。教えていたくだことはできますか？でした。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:11:37",
       "utterance": "なるほど、そうなんですねでは、お互い面識があるということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -148,7 +158,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:15:06",
       "utterance": "本当は好きなのに、素直になれなかったと私は感じましたが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -160,7 +171,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:17:03",
       "utterance": "なるほど、そうなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -172,7 +184,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:18:56",
       "utterance": "相手の方があなたに好意をもって下さっているのであれば、あなたから相手に告白してもうまくいくように感じますが、向こうから告白してほしいと感じているのには、何か理由がありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,13 +197,15 @@
       "role": "counselor",
       "time": "2024-03-03T10:20:00",
       "utterance": "なるほど、恥じらいがあるごいうことですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:21:53",
       "utterance": "好きな相手だからこそ、告白するときは、やはり、恥じらいを感じられるのは、当然のことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -202,7 +217,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:23:53",
       "utterance": "では、相手の立場に立って考えてみるのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -214,13 +230,15 @@
       "role": "counselor",
       "time": "2024-03-03T10:25:03",
       "utterance": "例えば、もし、自分が好きな人から告白されるとしたら、どんな人に告白されたいと思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:28:31",
       "utterance": "どんな風に告白されると嬉しいでしょうか？うまくいくとか、いかないとか、今は考えなくてもよいので、何か思い浮かぶことなどありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,19 +250,22 @@
       "role": "counselor",
       "time": "2024-03-03T10:29:19",
       "utterance": "なるほど、そうなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:30:15",
       "utterance": "あなたらしく、正直で素敵な考えだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:32:41",
       "utterance": "今日、お話をお伺いしていて、あなはとても、素直で正直な方だと感じました。しかし、周りの目を気にして、なかなか本音を伝えらていないのではないかと感じましたが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -256,13 +277,15 @@
       "role": "counselor",
       "time": "2024-03-03T10:34:41",
       "utterance": "好きな人に素直に告白するのは、正直、恥ずかしいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:37:36",
       "utterance": "同じクラスということでしたが、普通に話をするのは、とても勇気のいることですし、周りの目も気になります。直接話ができなくても他に方法があると思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +297,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:40:37",
       "utterance": "直接話ができなくても、伝えられる方法で、あなたが、これなら、自分の気持ちを伝えられそうと思えるものっで、何か思い浮かぶものはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,13 +310,15 @@
       "role": "counselor",
       "time": "2024-03-03T10:41:29",
       "utterance": "なるほど、そうなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:44:12",
       "utterance": "あなたは、正直な気持ちを直接伝えるのは苦手だと感じましたが、手紙などであなたの正直な気持ちを文字や文章にして伝えてみることについては、どのように思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -304,19 +330,22 @@
       "role": "counselor",
       "time": "2024-03-03T10:46:28",
       "utterance": "なるほど、そう感じられるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:47:32",
       "utterance": "あなたがそう感じられるのには、何か理由がありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:48:25",
       "utterance": "やはり、相手の方から告白されたいと思っておられるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -328,7 +357,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:51:06",
       "utterance": "では、相手の方から告白される時に、ばれることに関しては、気になりませんか？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -340,7 +370,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:52:54",
       "utterance": "告白も交際も周りには秘密でありたいということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -352,7 +383,8 @@
       "role": "counselor",
       "time": "2024-03-03T10:54:45",
       "utterance": "なるほど、そういうことですね。しかし、接点がなければ、なかなか思いも伝えられませんが、何か、相手の方との接点は、同じクラス以外でありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -364,13 +396,15 @@
       "role": "counselor",
       "time": "2024-03-03T10:56:28",
       "utterance": "そうなんですね。だからこそ、今回ご相談に来て下さったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T10:58:49",
       "utterance": "人が誰かに好意をもつのは、相手の方のことを知りたいと意識することから始まると思います。そのためには、何か、あなたから行動を起こすことも必要だと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -382,13 +416,15 @@
       "role": "counselor",
       "time": "2024-03-03T11:04:21",
       "utterance": "好きな人だから、告白されたい、好きでいてほしい、嫌われたくないと感じておられると思いますが、関係をつくっていくのには、時間もかかると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-03-03T11:05:30",
       "utterance": "今は、まだ、思い浮かばないかも知れませんが、この相手の方を思う時間も大切な時間だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -400,7 +436,8 @@
       "role": "counselor",
       "time": "2024-03-03T11:07:53",
       "utterance": "本日は、お時間になってしまい、最後までご相談に応じることができませんでしたが、また、次回、また、お話をお伺いさせていただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -418,7 +455,8 @@
       "role": "counselor",
       "time": "2024-03-03T11:09:04",
       "utterance": "本日はお話が途中になってしまい、お時間も長くなってしまい、申し訳ありませんでした。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -430,7 +468,8 @@
       "role": "counselor",
       "time": "2024-03-03T11:10:59",
       "utterance": "次回、私はまた、ここにおりますので、またよろしければ、ご連絡いただければと思います。また、他のものが担当させていただくかもしれませんが、このお話の続きからお話をしていただいても大丈夫ですので、ご安心下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -442,7 +481,8 @@
       "role": "counselor",
       "time": "2024-03-03T11:11:55",
       "utterance": "それでは、これで本日の相談を終了させていただきます。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",

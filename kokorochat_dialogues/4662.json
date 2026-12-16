@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-02-22T17:53:23",
       "utterance": "こんにちは、時間になりましたら始めますね！よろしくお願いいたします",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:00:08",
       "utterance": "こんにちは、相談員です本日はご相談ありがとうございます。はじめに、年齢、性別、ご相談内容を教えてください",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:02:47",
       "utterance": "教えてくれてありがとうございます。転職の事ですね。もう少し詳しく教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:07:12",
       "utterance": "そうでしたか。そう思われて転職しようと思っているけど、なぜ迷われているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:12:27",
       "utterance": "やはり、リスクは付きものですよね。不安になるのは当然かと思います。相談者様はご家族はおられるのですか？よければ家族構成などお聞きしたいのですがよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:14:41",
       "utterance": "教えてくれてありがとうございます。お子様も金銭的に、お金がかかる年頃なので、余計に悩んでしまいますよね。奥様には相談されましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:17:39",
       "utterance": "そうお考えなのですね。ちなみに経営陣の考え方が相談者様に合わないと言われましたが、どのような事が合わないと思われているか簡単でいいので教えてもらいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:24:27",
       "utterance": "そうなのですね。正直、勝算の見込みがない戦略などきくと、どんな気持ちになりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +120,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:26:07",
       "utterance": "そうなるのも当然ですよね。周りの同僚の方など、そういったお話はされますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:28:28",
       "utterance": "そうでしたか。同僚の方で、転職を考えている方もいらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,7 +146,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:31:59",
       "utterance": "そうですよね。色々お話を聞かせていただいてありがとうございます。今から、今後の事を、一緒に考えていきたいと思いますがよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,19 +159,22 @@
       "role": "counselor",
       "time": "2023-02-22T18:33:57",
       "utterance": "ありがとうございます。では先に、今までのお話を整理していきたいと思います。相談者さまは敬意人の考え方が自分に合わなく転職をしようか迷っている、経営陣の考え方が、相談者様に、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-02-22T18:36:05",
       "utterance": "とって、的外れな事や、勝算のない戦略と思われている。その内容を聞くと脱力感に襲われる。でも、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-02-22T18:37:39",
       "utterance": "長く勤務してきたので会社には愛着があるし、やりがいのある仕事だし、この年で新しい所へ行くのはリスクがあるので悩まれていると、おおまかですが、合っていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -172,7 +186,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:39:01",
       "utterance": "ありがとうございます。今、整理されて何か思われたこと、感じたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +199,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:43:34",
       "utterance": "では、相談員から感じたことをお伝えしてもいいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,25 +212,29 @@
       "role": "counselor",
       "time": "2023-02-22T18:45:15",
       "utterance": "会社の経営のやり方が、今、理不尽に感じていらっしゃる。ただ、仕事にやりがいがあると、言われていたので、辞めるのはもったいないなと感じました。幹部クラスの方も、また、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-02-22T18:46:29",
       "utterance": "変わるかもしれないし、同僚の方も、理不尽に感じている戦略というのであれば、今後、体制が変わってくる可能性もあると思います。もう少し、様子を見てみた方が、いいのでは？と思いましたが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-02-22T18:48:44",
       "utterance": "転職するのであれば、年齢が少しでも若い方がいいという問題にもなってしまいます。奥様も共働きとの事で、リスクがあるかもしれませんが、リスクがあっても、生活の方が大丈夫なのであれば、転職でもいいと思いますが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-02-22T18:49:15",
       "utterance": "相談員の提案を聞いて何か感じたこと、思われたことあればお聞かせいただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:54:02",
       "utterance": "脱力感に襲われるとの事でしたね。あくまでも相談員の意見ですが、理不尽な事でも、これは、会社から言われた事だからと、割り切ることも必要かと思いますがいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2023-02-22T18:56:00",
       "utterance": "きっと、仕事に誠実な相談者様だからこそ悩まれていると思います。なかなか、割り切ることができないかもしれませんよね。なにか、相談者様も今の仕事を続ける上で、できそうなことはありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2023-02-22T19:01:31",
       "utterance": "とても素晴らしい事だと思います。ぜひ、やってみて下さい！！お時間がなくなってきてしましたが、いったん、様子を見られてみて、相談者様が出来ることを、やってみられて、それでも気持ちが持たなくなった時は、相談に来てください。また一緒に考えてていきましょうね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -262,7 +285,8 @@
       "role": "counselor",
       "time": "2023-02-22T19:02:44",
       "utterance": "きっと、仕事に対して誠実な相談者様なら、この困難を乗り越えられると思います。応援していますね。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -274,7 +298,8 @@
       "role": "counselor",
       "time": "2023-02-22T19:03:59",
       "utterance": "（とても勉強になりました。お時間がある時、評価いただけたら助かります。ありがとうございました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

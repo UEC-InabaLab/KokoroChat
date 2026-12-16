@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-10-22T19:51:50",
       "utterance": "（こんばんは。よろしくお願い致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-10-22T19:53:33",
       "utterance": "（お気遣いありがとうございます。今日は特にないのでお任せでお願いします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:00:17",
       "utterance": "こんばんは。相談員です。初めに年齢と性別と今日お話ししたいことを教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:01:47",
       "utterance": "お話してくださりありがとうございます。妊娠していて何がお困りなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:04:50",
       "utterance": "そのような状況なのですね。今は妊娠何か月目ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:05:46",
       "utterance": "そうなのですね。相談者さんの体調はいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:08:15",
       "utterance": "そうなのですね。無理はしないようにしてくださいね。今は病院に通院はされているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:10:47",
       "utterance": "そうなのですね。まずは相談者さんのお身体とお子さんのお身体を考えるととりあえず病院へいかれた方がいいかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -112,7 +120,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:15:21",
       "utterance": "そうなのですね。こちらでは妊娠や出産に特化している相談窓口ではないので何とも言えないです。ただ、妊娠SOSというところがあってそちらだといろいろ話を聞いてもらえると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -130,13 +139,15 @@
       "role": "counselor",
       "time": "2023-10-22T20:18:00",
       "utterance": "妊娠や出産に関してのアドバイスはできないですが、相談者さんに寄り添えればと思っています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-10-22T20:18:38",
       "utterance": "今の状況を誰かに相談などはできていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +159,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:21:29",
       "utterance": "そうでしたか。一人で抱え込むにはしんどい問題だと思います。相談者さんのお考えとして誰にもバレず、お金をかけないで出産したいということでしたが、生まれたお子さんはどうしたいとお考えなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +178,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:25:44",
       "utterance": "そうお考えなのですね。確かに夫さんにバレずに産んで特別要支援組にお子様を預ける方法もありますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -178,7 +191,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:29:47",
       "utterance": "そうなのですね。今相談者さんはお子さんのこれからのことも考えれているのですね。妊娠してしまった経緯というのはお話できますか？話せる範囲で大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,7 +204,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:32:24",
       "utterance": "そうだったのですね。その相手の方はこの状況は知らせているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,7 +223,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:34:21",
       "utterance": "そうでしたか。音信不通になってしまって誰にも話せないと心細く不安になることもあると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -226,13 +242,15 @@
       "role": "counselor",
       "time": "2023-10-22T20:36:52",
       "utterance": "そのように思われているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-10-22T20:37:33",
       "utterance": "今の状況を相談者さんはどのようにお感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +262,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:39:36",
       "utterance": "もうすぐ生まれてきてしまうという状況であればとりあえず出産をどうするかを考えられた方がいいかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -262,7 +281,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:42:54",
       "utterance": "病院へ行けないというのは金銭的な面と誰にもバレたくないからでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -280,7 +300,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:45:41",
       "utterance": "ここでは相談者さんのお住まいの地域の詳しいことが分からないので具体的なアドバイスはできませんが、お住まいの保健所に相談してなるべく費用をかけずに秘密厳守のところをきいてみるのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -298,7 +319,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:52:34",
       "utterance": "数日の入院も難しそうなのですね。夫さんにバレないのが最優先ということなのかなと聞いていて感じているのですが、ご両親など身近な人に相談して協力してもらうのはどうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -316,19 +338,22 @@
       "role": "counselor",
       "time": "2023-10-22T20:56:12",
       "utterance": "そうなのですね。両親に相談できなくても誰かに相談して協力をしてもらった方がいいかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-10-22T20:56:45",
       "utterance": "思いもよらない妊娠にそう感じておられるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-10-22T20:57:23",
       "utterance": "お話の途中ですが、そろそろお時間になってきました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -346,7 +371,8 @@
       "role": "counselor",
       "time": "2023-10-22T20:59:23",
       "utterance": "相談者さんの体も心配なので、今日お話しさせていただいたお近くの保健所か妊娠SOSに一度相談してしてみてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -358,13 +384,15 @@
       "role": "counselor",
       "time": "2023-10-22T21:00:39",
       "utterance": "こちらでもお話を聞きたいと思っているのでいつでも相談に来てくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-10-22T21:01:13",
       "utterance": "今日は相談に来ていただきありがとうございました。これで相談を終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -376,7 +404,8 @@
       "role": "counselor",
       "time": "2023-10-22T21:01:36",
       "utterance": "（お疲れさまでした。ありがとうございました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-08-14T11:24:57",
       "utterance": "時間になりましたら始めさせていただきます。よろしくお願いいたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-08-14T11:30:41",
       "utterance": "こんにちは。相談員です。まずはじめに、年齢、性別、ご相談内容をお知らせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-08-14T11:33:47",
       "utterance": "タバコはやめられないというお悩みなんですね。やめたいのに、やめられない。それは、歯痒いですし、お辛いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-08-14T11:36:21",
       "utterance": "そうなんですね。もう何度も禁煙されているんですね。でも、努力なさっているのに、やはり吸われてしまうんですね。それは本当に辛いと思います。もうどれくらいそのような状況は続いていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-08-14T11:38:51",
       "utterance": "もう８年にもなるんですか。それは、ストレスの多い８年だったことでしょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -64,13 +69,15 @@
       "role": "counselor",
       "time": "2023-08-14T11:39:36",
       "utterance": "どのような禁煙方法を試されていらっしゃるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T11:39:53",
       "utterance": "失礼しました。行き違いになってしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -82,7 +89,8 @@
       "role": "counselor",
       "time": "2023-08-14T11:41:39",
       "utterance": "そうなんですね。ずーっと同じ方法を試みられているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2023-08-14T11:43:57",
       "utterance": "では、どんどん本数を減らしていって、かなり減ってきたところで、吸ってしまう、という感じなんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2023-08-14T11:48:45",
       "utterance": "一時ゼロになるところまで頑張られているんですね。でも、何かのきっかけで始められてしまう。それは、悔しいですし、悲しい気持ちもおありかと思います。何かのきっかけ、とおっしゃいましたが、そのきっかけには共通するパターンのようなものはありそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -118,13 +128,15 @@
       "role": "counselor",
       "time": "2023-08-14T11:51:28",
       "utterance": "仕事のストレスかもしれないとお感じなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T11:52:36",
       "utterance": "ストレスのようなものを感じない時は、ゼロの状態も長く続くのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,13 +148,15 @@
       "role": "counselor",
       "time": "2023-08-14T11:54:42",
       "utterance": "そうなんですね。仕事のストレスだけではなく、吸わないことのストレス、両方が関係しているかもしれないんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T11:55:39",
       "utterance": "タバコを吸われると、ストレスが減って、気持ちもスッキリする感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,19 +168,22 @@
       "role": "counselor",
       "time": "2023-08-14T11:57:21",
       "utterance": "落ち着かれるんですね。そして、気持ちもスッキリするとお感じなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T11:58:21",
       "utterance": "私は専門家ではありませんが、タバコをやめるには、物理的なアプローチと精神的なアプローチ、両方がきっと必要なのではないか、と感じています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T11:59:23",
       "utterance": "相談者様は、もう既に禁煙外来などに行かれたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,13 +201,15 @@
       "role": "counselor",
       "time": "2023-08-14T12:02:21",
       "utterance": "物理的、というのは、「ニコチンが体に入ると気持ち悪くなる療法」などのことです。他にもいくつかあると思いますが、禁煙外来ではその方にあった療法をすすめてくれると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T12:03:00",
       "utterance": "精神的、というのは、ストレスを感じた時に、タバコ以外のことでそのストレスを軽減させるような方法です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -202,7 +221,8 @@
       "role": "counselor",
       "time": "2023-08-14T12:06:16",
       "utterance": "皆かどうかはわかりませんが、長い期間、禁煙を試みられているのにうまくいかない場合は、今までとは異なるアプローチをするのもよろしいと思いますが、いかがでしょう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -214,7 +234,8 @@
       "role": "counselor",
       "time": "2023-08-14T12:11:38",
       "utterance": "相談者様がタバコを辞めたい、という強いお気持ちをお持ちなのがよく伝わってきました。なんとか禁煙が成功することを私も願っています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -232,13 +253,15 @@
       "role": "counselor",
       "time": "2023-08-14T12:13:54",
       "utterance": "いえ、アドバイスというほどのものではありませんが、ニコチンが関係する禁煙方法はおそらく専門のお医者様に相談なさった方が的確なアドバイスをいただけることでしょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T12:14:49",
       "utterance": "仕事でストレスをお感じのようですが、何か仕事で大変だなと感じることなどおありですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,7 +273,8 @@
       "role": "counselor",
       "time": "2023-08-14T12:19:00",
       "utterance": "そうだったんですね。ストレスを感じる職場で働いていらっしゃるんですね。職場の環境は、相談者様の力でどうこうできるものではないので、それはストレスフルなことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -262,13 +286,15 @@
       "role": "counselor",
       "time": "2023-08-14T12:21:53",
       "utterance": "相談者様はそのような状況を改善しようと、もうすでにいろいろな努力をされてきているんですね。前向きに対処されていて、素晴らしいことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T12:23:18",
       "utterance": "でも、組織は変わらなさそうだとお感じなんですね。それはやるせないですし、今までの努力も報われず、腹立たしくも感じられていることでしょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -280,13 +306,15 @@
       "role": "counselor",
       "time": "2023-08-14T12:27:22",
       "utterance": "確かに、いろいろ働きかけても変化がみられないとなると、モチベーションは下がってしまって当然だと思います。同じ考えの方が職場に少ないというのも、志を分かちあえず、やりづらいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T12:29:29",
       "utterance": "今の職場で相談者様がストレスをより感じないで働けるための、何かいいお考えなどありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -298,7 +326,8 @@
       "role": "counselor",
       "time": "2023-08-14T12:30:46",
       "utterance": "そうなんですね。職場の同僚に恵まれていないのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -310,19 +339,22 @@
       "role": "counselor",
       "time": "2023-08-14T12:32:38",
       "utterance": "もし今のお仕事自体にはやりがいを感じていて、職場を変わることにメリットが感じられないのであれば、そのように割り切るのも手かもしれません。でも、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T12:33:44",
       "utterance": "でも、仕事自体、その職場以外でも手に入りそうであるならば、職場環境を変えるために、転職を考える、というのも手かもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T12:34:09",
       "utterance": "いかがでしょう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -334,19 +366,22 @@
       "role": "counselor",
       "time": "2023-08-14T12:37:22",
       "utterance": "そうなんですね。ご家族もいらっしゃって、責任がありますものね。悩ましいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T12:38:14",
       "utterance": "もっともっとお話をお伺いし、一緒に考えたいのですが、本日は時間がきてしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T12:38:51",
       "utterance": "もしよろしければ、次回またお話の続きを聞かせていただきたいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -364,13 +399,15 @@
       "role": "counselor",
       "time": "2023-08-14T12:40:26",
       "utterance": "おっしゃる通りです。ご家族を養っていらっしゃるので、熟考が必要だと私も考えます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-14T12:41:48",
       "utterance": "本日は時間が来てしまいましたが、次回は続きから話すことができますので、是非またお越しください。一緒に考えて行けたら、と願っています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -382,7 +419,8 @@
       "role": "counselor",
       "time": "2023-08-14T12:42:26",
       "utterance": "それでは、ここで終了させていただきます。どうも有難うございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",

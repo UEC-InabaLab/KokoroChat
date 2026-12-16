@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:00:07",
       "utterance": "こんにちは、相談員です。本日はご相談ありがとうございます。はじめに、年齢、性別、相談内容をお願いします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:02:10",
       "utterance": "お聞かせくれて、ありがとうございます。今後の事ですね？もう少し詳しく聞かせてもらえますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:05:34",
       "utterance": "そうなのですね。パートナーと仲が悪くなったきっかけとか、聞かせてもらえますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:07:28",
       "utterance": "それはお辛いですよね。DVはいつ頃から始まったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:10:28",
       "utterance": "そんなに昔から・・・。今までよく我慢してこれましたね。辛かったでしょう。DVされた原因などや、もしくはパートナーの言い分など何かあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +87,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:15:58",
       "utterance": "ええ、ええ、こちらとしても余裕はないですよね。それでキレられると理不尽を感じてしまいますよね。今も、年に1度はこのような事が続いているという状況なのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -94,7 +100,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:18:25",
       "utterance": "そうでしたか、少し安心しました。言い辛い事を、聞かせてくれてありがとうございます。では、相談者様が今後の事を悩まれているとの事でしたが、相談者様としては、どのような事をお考えですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,13 +113,15 @@
       "role": "counselor",
       "time": "2023-02-26T12:21:06",
       "utterance": "とにかく今は、離婚をしたいという事ですね？実際、話し合いはされたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-02-26T12:21:30",
       "utterance": "すみません、話し合いはされていないのですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:23:45",
       "utterance": "そうでしたか・・・。相談者様のご両親はどうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +158,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:26:59",
       "utterance": "義母はあくまでも息子さんの味方なのですね。それでは、身内にご相談されて話しあう事は無理ですね。ちなみに、お子様は、この状況をどう見られておられるか話されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +177,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:30:00",
       "utterance": "そうでしたか、お子様も被害者であり同じ考えなのですね。今後の事を一緒に考えていこうと思いますが、少し、相談員からも提案させてもらいながら、お話を進めていってもいいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -178,13 +190,15 @@
       "role": "counselor",
       "time": "2023-02-26T12:32:37",
       "utterance": "その前に、少しお話を整理させていただきますね。結婚して1年してから、パートナーのDVで悩まれているパートナーへ離婚を申し出たが、子供が大学卒業するまでは離婚しないと言われた、そして、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-02-26T12:34:38",
       "utterance": "今は、1年ほど会話をしていない。離婚を申し出ると、不機嫌になる。義母さまを交えて話し合いをするが、まともな話し合いができない。今後は離婚を、母子ともに望んでいる。大まかですが、この内容で合っていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -196,7 +210,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:36:02",
       "utterance": "ありがとうございます。整理された内容で、何か感じたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,7 +223,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:38:52",
       "utterance": "感じたことはないのですね。では、相談員からも提案なのですが、DVはやはり、第3者を交えて話し合いをしていった方がいいと思いますが、他に、親戚や、お友達などご相談できる方はいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -220,7 +236,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:43:01",
       "utterance": "そうでしたか。よほど、威圧感があるのでしょうね。相談者様は他に、こういう風にしてみたらなど、お考えになられたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +255,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:46:18",
       "utterance": "簡単に仲良くなれれば、悩みませんよね。お子様が独立したら、どう不安なのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +274,8 @@
       "role": "counselor",
       "time": "2023-02-26T12:49:21",
       "utterance": "そうなると不安になるのはごもっともだと思います。パートナーはお子様が大学卒業するまでは離婚したくないとのことだったので、もしかしたら、独立すれば、離婚できる可能性はあると思うし、例えば調停で話し合う事などできると思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -268,13 +287,15 @@
       "role": "counselor",
       "time": "2023-02-26T12:57:32",
       "utterance": "ただ、相談者様はお子様が味方になってくれていることも大きな強みであると思います。今は。パートナーと距離をとれいてるので、他に何かできる方法を、一緒に考えていけたらと思います。ご相談のお時間が、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-02-26T12:58:37",
       "utterance": "なくなってきましたが、また、一緒に考えていけたらと思います。本日は相談をうけてみていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -286,13 +307,15 @@
       "role": "counselor",
       "time": "2023-02-26T13:00:52",
       "utterance": "こちらこそ、ありがとうございました。相談者様が辛くなった時、いつでも相談に来てください。少しでもいい方向に進めることを応援しています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-02-26T13:01:43",
       "utterance": "お話の途中とはなってしまいましたが、いったんこれで失礼します。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",

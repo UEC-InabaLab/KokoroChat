@@ -10,13 +10,15 @@
       "role": "counselor",
       "time": "2024-07-28T21:06:12",
       "utterance": "(こんばんは。システムトラブルのご対応ありがとうございます。21:05～22:05でどうぞよろしくお願い致します。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:06:30",
       "utterance": "こんばんは、相談員です。本日はご相談に来て下さり、ありがとうございます。  はじめに、年齢、性別、相談内容を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,19 +36,22 @@
       "role": "counselor",
       "time": "2024-07-28T21:09:21",
       "utterance": "教えていただきありがとうございます。お子さんへのイライラを抑えられずイライラしてしまうんですね、それは毎日自責の念があったり、苦しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:09:49",
       "utterance": "（イライラしてしまうんですね→怒鳴ってしまうんですね、のつもりでした、すみません）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:10:00",
       "utterance": "お子さんはおいくつでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:11:51",
       "utterance": "そうなんですね。怒りたくないお気持ちがありながら、声を荒げてしまうのはしんどいですよね。小学２年生と中学１年生、どちらのお子さんに特にイライラされているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:12:53",
       "utterance": "そうなんですね。娘さんのどんな言動にイライラされるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,13 +95,15 @@
       "role": "counselor",
       "time": "2024-07-28T21:15:56",
       "utterance": "なるほど、１日スマホや動画を観ているのをみてイライラしてしまうんですね。そのような娘さんを観ているとイライラしてしまうのは当然だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:16:31",
       "utterance": "怒鳴ってしまうのはいつごろからでしょうか？この夏休みからでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,13 +121,15 @@
       "role": "counselor",
       "time": "2024-07-28T21:17:04",
       "utterance": "夏休み以前ということは中学生になってからでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:17:39",
       "utterance": "せっかくの思春期、有意義に時間を使ってほしいと思われるのは自然な親心だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:18:29",
       "utterance": "教えていただきありがとうございます。小学生のころから、動画をみているのをみると怒ってしまうんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -142,19 +154,22 @@
       "role": "counselor",
       "time": "2024-07-28T21:20:14",
       "utterance": "主体的に考えて行動する力というのは今の時代求められていることなので、それだけお子さんのことを考えているからこそだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:20:49",
       "utterance": "ただ、怒りたくないのに怒ってしまうのはとても苦しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:21:14",
       "utterance": "怒ったあとは、どんなお気持ちになっていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,13 +187,15 @@
       "role": "counselor",
       "time": "2024-07-28T21:22:31",
       "utterance": "そうなんですね。頼んだこと、お願い事はしてくれる、というのは素直な娘さんなんですね。「自分で必要なことを考えない」と感じられているのは以前からずっとなんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:22:51",
       "utterance": "「そんなに怒るつもりなかったのに」と自責の念がおありなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -190,13 +207,15 @@
       "role": "counselor",
       "time": "2024-07-28T21:26:25",
       "utterance": "そうなんですね、以前から主体的に考えて行動する感じではなかった、ということなんですね。ご自身が過保護な環境で育ったからこそ、娘さんには自分で考えて行動できる自立した人になってほしいと願っていらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:26:41",
       "utterance": "娘さんへの愛情があるからこそ、だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -208,7 +227,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:28:40",
       "utterance": "そうなんですね、外で頑張って気遣いしている分、家では何もしないことでバランスをとっているのかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:29:50",
       "utterance": "なるほど、今のうちに色んな視野を持ってほしい、という思いを娘さんにお伝えになっているんですね。でもそれを娘さんはまだ理解できず、ウザイと感じてしまうのですね。もどかしいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:31:58",
       "utterance": "そうなんですね。過干渉にはなりたくないけれど、何も言わないと娘さんが本当に何もしないとモヤモヤしてしまいますよね。かまってほしいと甘えてきたときはあなたはどのように対応されているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:33:20",
       "utterance": "そうなんですね、しっかり娘さんの思いに応えていらっしゃるんですね。娘さんはそうすると安心する様子でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -262,13 +285,15 @@
       "role": "counselor",
       "time": "2024-07-28T21:35:23",
       "utterance": "なるほど、あなたが甘えに応えてあげても、娘さんはスキンシップに飢えているような感じなんですね。どうしたらいいか悩みますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:37:29",
       "utterance": "お話をきいてきて、娘さんは何らかの不安感や、愛情に飢えていて心のエネルギーが湧いてこないような状況なのかな、と感じました。あなたはお話を聴くかぎり十分愛情を注いでいると思いますが娘さんがそう感じてしまっているのは何か思い当たることはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -280,7 +305,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:39:31",
       "utterance": "そうなんですね、息子さんの存在が娘さんにとっては嫉妬の対象であり、脅威なのかもしれないですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -292,7 +318,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:40:59",
       "utterance": "ええ、息子さんの存在以外に、お友達との関係などで娘さんが悩んでいそうなことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,13 +331,15 @@
       "role": "counselor",
       "time": "2024-07-28T21:43:52",
       "utterance": "そうなんですね、仲の良い友達と離れ、弟の存在はずっと疎ましく思ってきて、今娘さんの心のエネルギーが下がってきてしまっているのかもしれないですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:44:40",
       "utterance": "相談員自身、以前「勇気づけ実践セミナー」で育児の対応方法を学んでいたのですが",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -328,7 +357,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:45:29",
       "utterance": "はい、「安心・安全が一番の治療」とのことでした。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -340,13 +370,15 @@
       "role": "counselor",
       "time": "2024-07-28T21:47:51",
       "utterance": "ええ、あなたは十分愛情深く対応されていると思いますが、娘さんはきっと感受性が強く、息子さんが産まれたときから満たされない思いを少しずつ重ねてきたのかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T21:48:25",
       "utterance": "娘さんは頼んだことお願いしたことはしてくれる、とのことでしたので、それをしてくれたときに感謝の気持ち・賞賛を伝えて勇気づけてみるのもいいのかなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -364,7 +396,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:51:05",
       "utterance": "うんうん、娘さんとしては記憶には残っておらず、記憶に残る年齢になったときは息子さんが受けている愛情を目の当たりにしているからズルいと思ってしまうということですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -382,7 +415,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:52:46",
       "utterance": "難しいですよね。客観的にみたら娘さんに十分愛情を注いできたのに、娘さん自身はそう感じられていないということなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -394,7 +428,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:54:36",
       "utterance": "あなたは十分愛情注いできたのでしょうから、そのようにイライラするのも自然なことだと思います。これ以上望まないでよ、と思ってしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -406,7 +441,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:56:31",
       "utterance": "そのような思いがある中でたくさんの時間をとるのは大変だと思いますが、一方で褒めて認めてあげたいというお気持ちもおありなんですよね。息子さんが寝たあとに「あなたが一番大好きよ」といって３０秒間ギューっとハグしてあげたり、数分でもいいのでヒソヒソ声で内緒話のようにおしゃべりするのもいいかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -418,7 +454,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:57:58",
       "utterance": "ええ、娘さんとの関係改善のためにここへご相談に来るあなたですからできると思います。花まる学習会の高濱先生が、「ヒソヒソ声で褒めるのはかなり特別感があって効果が高い」と講演会で言っていました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -430,7 +467,8 @@
       "role": "counselor",
       "time": "2024-07-28T21:59:01",
       "utterance": "ええ、ヒソヒソ声は「二人だけの秘密」という感じで特別感がでるようです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -442,7 +480,8 @@
       "role": "counselor",
       "time": "2024-07-28T22:00:00",
       "utterance": "ええ、気楽に試してみてください。あと、怒鳴ってしまうことについてですが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -454,7 +493,8 @@
       "role": "counselor",
       "time": "2024-07-28T22:01:12",
       "utterance": "怒鳴る直前もし「今怒鳴りそう」と気づいたら、別の場所に移動する、水を飲む、深呼吸する、ワイヤレスイヤホンで音楽を聴く、などを私自身は試していました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -466,7 +506,8 @@
       "role": "counselor",
       "time": "2024-07-28T22:03:03",
       "utterance": "ええ、ぜひ。それでも怒鳴ってしまった時はあとで「さっきはママの状態が悪くて怒鳴ってしまってごめんね。」と泣きながら謝っていました。「子供はママのことが大好きだから心から謝れば許してくれる」と、勇気づけのセミナーで教わりました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -478,13 +519,15 @@
       "role": "counselor",
       "time": "2024-07-28T22:04:00",
       "utterance": "実際、相談員自身はこのやり方でだんだん娘との関係が改善していきました。（我が家も娘と息子で、娘はずっと息子に嫉妬していました）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-07-28T22:04:13",
       "utterance": "少しでもご参考になればと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -496,7 +539,8 @@
       "role": "counselor",
       "time": "2024-07-28T22:04:28",
       "utterance": "ここまで色々お話を聴いてきましたが、申し訳ございません。そろそろお時間が近づいてきました。ここまで、お話をしてみていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -514,7 +558,8 @@
       "role": "counselor",
       "time": "2024-07-28T22:05:09",
       "utterance": "はい、苦しいお気持ち、お察しいたします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -526,7 +571,8 @@
       "role": "counselor",
       "time": "2024-07-28T22:05:52",
       "utterance": "ありがとうございます。あなたならきっと今後の対応の仕方を工夫されて行かれると思います。心から応援しております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -538,7 +584,8 @@
       "role": "counselor",
       "time": "2024-07-28T22:06:16",
       "utterance": "また、何か困ったことがあったら、いつでもお越し下さい。  それではこれで、本日の相談を終了させていただきます。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -550,7 +597,8 @@
       "role": "counselor",
       "time": "2024-07-28T22:06:52",
       "utterance": "（本日は、システムトラブルがあった中、ご対応ありがとうございました。このあと終了の合図をいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

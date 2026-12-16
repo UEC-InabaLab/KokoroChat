@@ -4,25 +4,29 @@
       "role": "counselor",
       "time": "2021-01-07T19:51:37",
       "utterance": "こんばんは",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T19:52:16",
       "utterance": "準備が良いところでお声掛けください。よろしくお願いします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:01:25",
       "utterance": "こんばんは、相談員です",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:02:33",
       "utterance": "準備が良いところでご相談をお伺いいたします",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -40,13 +44,15 @@
       "role": "counselor",
       "time": "2021-01-07T20:07:43",
       "utterance": "はい、よろしくお願いいたします",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:08:11",
       "utterance": "こんばんは相談員です、今日はどのようなごそうだんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +64,8 @@
       "role": "counselor",
       "time": "2021-01-07T20:10:37",
       "utterance": "かしこまりました。それでは相談者さんのご年齢、性別、なんとお呼びしたらよいかを教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -70,7 +77,8 @@
       "role": "counselor",
       "time": "2021-01-07T20:14:06",
       "utterance": "ききぱんださんですね、可愛いお名前ですね、よろしくお願いします。12才と言う事は中学進学のお悩みでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,7 +90,8 @@
       "role": "counselor",
       "time": "2021-01-07T20:16:57",
       "utterance": "わかりました、受験や志望校についてどんな風にお困りですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,13 +103,15 @@
       "role": "counselor",
       "time": "2021-01-07T20:21:51",
       "utterance": "素晴らしいですね！とっても高い目標を持っているんですね！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:22:59",
       "utterance": "そうすると、高校の目標も高いところを目指しているんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +123,8 @@
       "role": "counselor",
       "time": "2021-01-07T20:25:08",
       "utterance": "なるほど、それは悩みどころですね。実際に学校を見てみましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +136,8 @@
       "role": "counselor",
       "time": "2021-01-07T20:27:47",
       "utterance": "そうなんですね、大体の学校は6月くらいから見学をさせてもらえるように思うのですが、お母様や先生と見学をけいかくしてみてはいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -136,13 +149,15 @@
       "role": "counselor",
       "time": "2021-01-07T20:30:02",
       "utterance": "今年でした！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:30:26",
       "utterance": "しつれいしました、もう受験がすぐということですね！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -154,7 +169,8 @@
       "role": "counselor",
       "time": "2021-01-07T20:33:08",
       "utterance": "もし、去年の見学が間に合わなかったとしても、個別見学ができるはずです！私立の学校はきっとていねいに見せてくれますよ！大丈夫！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -166,19 +182,22 @@
       "role": "counselor",
       "time": "2021-01-07T20:36:41",
       "utterance": "すごいです！ききぱんださんは自分の将来を一歩一歩進んで行こうとしていて素晴らしい人だと思います！候補にしている学校の駅からの距離とか、建物や生徒さんの感じを見ることがきっと",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:37:50",
       "utterance": "どこの学校を一番の目標にしたら良いかを、ききぱんださんらしく決める手助けになってくれると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:38:48",
       "utterance": "ご両親や先生に見学してみたいと相談できそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +215,8 @@
       "role": "counselor",
       "time": "2021-01-07T20:41:13",
       "utterance": "そうなんですね、お母様のご病気がきっかけになってききぱんださんはしっかりとした将来の計画ができるお子さんになられたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -208,13 +228,15 @@
       "role": "counselor",
       "time": "2021-01-07T20:42:44",
       "utterance": "ご相談できるのであれば良かったです！日にちがあまりないので、明日にでもすぐ受験予定の学校に連絡する方法を探してみたら良いのではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:43:45",
       "utterance": "インターネットはいつもご覧になってますよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -226,13 +248,15 @@
       "role": "counselor",
       "time": "2021-01-07T20:46:08",
       "utterance": "今、探してみたのですがhttps://www.inter-edu.com/edunavi/educational-information/201028-03/こちらのサイトなどは受験日程とクリックすると学校の詳しいこともみられるようです。良かったら参考にしてみてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:47:19",
       "utterance": "塾には行かれてますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -250,13 +274,15 @@
       "role": "counselor",
       "time": "2021-01-07T20:50:21",
       "utterance": "そうなんですね、でしたら学校の先生が身近な専門家ですから、聞いてみたら良いと思います！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:50:50",
       "utterance": "サイトはお母様と見てみてください！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -268,7 +294,8 @@
       "role": "counselor",
       "time": "2021-01-07T20:52:12",
       "utterance": "これから寒い日が続きますが、受験まで風邪やインフルエンザ、コロナウイルスに気を付けて身体を大切にお勉強なさってください！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -280,13 +307,15 @@
       "role": "counselor",
       "time": "2021-01-07T20:54:07",
       "utterance": "ききぱんださんが合格して、お母様と喜んでいる姿が目に浮かびます！私も応援していますので、また困ったことがあったら相談にいらしてください！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:55:23",
       "utterance": "そろそろ相談時間が終了となりますが、話し足りないことはありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -298,13 +327,15 @@
       "role": "counselor",
       "time": "2021-01-07T20:57:51",
       "utterance": "良かったです！目標に向かって頑張ってください！応援してくれるお母様や先生が居るききぱんださんならきっと大丈夫です！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:58:33",
       "utterance": "それではこれで相談を終わります。来てくれてありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -316,19 +347,22 @@
       "role": "counselor",
       "time": "2021-01-07T20:58:54",
       "utterance": "はい！ありがとうございました！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:59:07",
       "utterance": "（ロープレありがとうございました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2021-01-07T20:59:20",
       "utterance": "（終了いたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

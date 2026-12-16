@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:25:26",
       "utterance": "（おはようございます。お時間になりましたら、始めさせていただきたいと思いますので、本日はどうぞよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:30:03",
       "utterance": "こんにちは、相談員です。本日はご相談に来て下さり、ありがとうございます。はじめに、年齢、性別、本日の相談内容を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:33:40",
       "utterance": "お答えいただき、ありがとうございます。そうなのですね。それはお辛いですね。いつくらいからですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +55,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:36:19",
       "utterance": "なるほど、そうだったのですね。それは体もしんどい中で、これからのことも不安な状態でとてもお辛いお気持ちが伝わってきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -64,7 +68,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:37:52",
       "utterance": "そのような状態では、そのようなお気持ちになるのも無理はないと思います。今のお仕事はいつ退職されるご予定なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,7 +87,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:40:47",
       "utterance": "そうだったのですね。正直にお話されたのに、そのような雰囲気になってしまい、より気持ちが混乱してしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -94,7 +100,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:44:23",
       "utterance": "あなたは、そのように思っておられるのですね。そのような思いの中で今日は、こちらにご相談に来て下さったのですね。これから少しでもご一緒にあなたのことをゆっくりと考えていかせていただきたいと思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +113,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:47:45",
       "utterance": "こちらこそ、よろしくお願いします。ゆっくりと考えいきたいと思いますが、あなたはお仕事を辞められて、どのように過ごされていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -118,7 +126,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:51:58",
       "utterance": "そうなのですね。毎日お体お辛い中、これからの為に前向きに動いておられるのですね。素晴らしい行動力だと思いますが、結果が思わしくなく残念です。これから、どのようなお仕事を探しておられるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +139,8 @@
       "role": "counselor",
       "time": "2024-04-11T10:55:53",
       "utterance": "そうなんですね。自分の好きなことを知っていることはとても素敵なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -142,7 +152,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:00:30",
       "utterance": "それが一番気がかりなんですね。あなたのご病気は、かかりつけの先生にどのようなご説明をうけていらっしゃるかわかりませんが、お薬でコントロールしながら、ライフスタイルを変えていくと回復するのも難しくないのではないかと思いますが、どのような診断を受けておられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +177,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:06:02",
       "utterance": "随分前から改善がみられずに、ずっと苦しんでこられたのですね。そのようなお気持ちになるのも無理はありません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -178,13 +190,15 @@
       "role": "counselor",
       "time": "2024-04-11T11:08:03",
       "utterance": "私も仕事でアトピーを発症したことがありますが、なかなか改善されず、随分長い間苦しんだことがあり、少しお気持ちがわかります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T11:09:52",
       "utterance": "普段の日常生活の中で、一日の中で一番元気でいられるお時間などはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +210,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:14:55",
       "utterance": "とても楽しそうな時間ですね。日中はとてもお体がお辛いということでしたので、接客業ではないかもしれませんが、時間帯を気にせずにできるお仕事はいかがかなと思い、今、調べております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -208,7 +223,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:17:41",
       "utterance": "内職的なご自宅でできるお仕事などは、資格がなくても求人はございましたので、体調がよくなられるまでの間だけでも、続けていけるのではないかと思いますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -220,7 +236,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:21:02",
       "utterance": "ご自宅でワープロなどを使って、打ち込みをするお仕事や企業のカタログなどをお自宅で作成していくお仕事などが見つかりました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -232,7 +249,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:23:56",
       "utterance": "また直接対面ではなくても、お客様とこのようなオンラインでつながるお仕事もございました。特技、得意などもあるかと思いますが、最初はだれでもなれるまでは時間がかかるとは思いますが、まだまだ、あなたはお若いので、将来的にはとても有望だと感じますが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -250,7 +268,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:28:10",
       "utterance": "そのような思いを思えるようになっていただけ、私も嬉しく思います。あなたの将来にはまだまだ希望があると思います。今は毎日、お体の辛い状態で、いろいろなことが思うようにいかないことも多いかもしれませんが、多様性にとんだ現代、あきらめなければ、あなたにしかできない、あなだだからこそできることが必ずあると私は信じております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -262,7 +281,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:29:46",
       "utterance": "そろそろ終了のお時間が近づいて参りました。ここまでのお時間はいかがでしたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -274,7 +294,8 @@
       "role": "counselor",
       "time": "2024-04-11T11:32:50",
       "utterance": "そのようなお時間を過ごしていただけ良かったと思います。本日の相談はこれで終了させていただきたいと思いますが、私はこれからも、あなたのことを応援しております。また、何かございましたら、ご遠慮なくご相談にお越し下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -286,13 +307,15 @@
       "role": "counselor",
       "time": "2024-04-11T11:33:27",
       "utterance": "こちらこそ、ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-04-11T11:33:58",
       "utterance": "それでは、これで本日の相談を終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     }
   ],
   "topic": {

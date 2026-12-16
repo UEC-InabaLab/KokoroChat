@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2020-10-12T19:58:12",
       "utterance": "こんばんは、カウンセラー役です。本日はよろしくお願いします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:00:12",
       "utterance": "こんばんは、相談員です。本日はよろしくお願いします。本日はどのような相談内容になりますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:02:13",
       "utterance": "受験は不安になりますよね。今は高校生ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:03:13",
       "utterance": "ありがとうございます。高校三年生で大学受験ということでよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:04:20",
       "utterance": "大学受験はいろいろ不安になりますよね。どの辺が不安に感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:06:07",
       "utterance": "なるほど。それは焦ってしまいすよね。いつ頃までに決めるべき物なのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:08:34",
       "utterance": "そうですよね。勉強のこととかも考えると早いに越したことはないですよね。何か決まらない要因とか、教えてもらえますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:10:46",
       "utterance": "うんうん。逆にやりたいことがないから、やりたいことを見つけに大学に行くってのも大事ですよね。学部選びも重要ですよね。候補の学部とかはあるんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,13 +132,15 @@
       "role": "counselor",
       "time": "2020-10-12T20:14:35",
       "utterance": "苦手な学部に4年間通うのはあまりおすすめできないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-10-12T20:15:26",
       "utterance": "文学部と法学部は何か思うにあたった、印象とかきっかけはある感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +152,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:17:08",
       "utterance": "なるほど、そういう機会があったんですね！その話を聞いてどう思いました？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +177,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:20:07",
       "utterance": "うんうん、双方悩ましいことですよね。今の二人を聞いてると、好きなことを調べに進学したと、就職のために進学したっていう印象かな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -184,13 +196,15 @@
       "role": "counselor",
       "time": "2020-10-12T20:21:59",
       "utterance": "そう感じられたのですね。でも大事なのはサクラさんの考えなので、あまり人と比較しない方が気持ちは楽になるかもしれないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-10-12T20:22:32",
       "utterance": "サクラさんは過去どんなことをしているのが好きでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +228,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:24:39",
       "utterance": "ピアノが好きだったんですね！どういうところが好きでした？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +247,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:26:46",
       "utterance": "そうなんですね！ピアノの音はいいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -244,7 +260,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:28:46",
       "utterance": "学部で探すのも一つですけど、何かピアノとかの歴史を知る授業があったり、部活、サークルとかそういう観点で探すのもアリかもしれないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -256,7 +273,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:30:35",
       "utterance": "サクラさんはどうして大学に行こうと思われてるんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +286,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:31:15",
       "utterance": "うんうん。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -286,7 +305,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:32:24",
       "utterance": "なるほど、確かにその感覚はよく分かります。だからこそ迷ってしまいますもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -298,7 +318,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:34:08",
       "utterance": "給料も大事ですよね。。仕事についてはどのようにお考えですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +337,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:38:07",
       "utterance": "立派な目標だと思いますよ！どういう学部の人が、会社員になりやすいとかありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -334,7 +356,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:39:57",
       "utterance": "そうですよね。。でも調べてみると学部は意外と関係ないかもしれないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -352,19 +375,22 @@
       "role": "counselor",
       "time": "2020-10-12T20:42:11",
       "utterance": "なんでもってなると、範囲が拡がりすぎちゃうかもしれないから、難しいけど、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-10-12T20:42:54",
       "utterance": "少しでも興味があったり、何か自分が成長できるかなとか、あるといいよね。あと、やりたいことが見つかりそうとか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-10-12T20:43:13",
       "utterance": "先のことは誰にも分からないですもんね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -376,7 +402,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:44:20",
       "utterance": "いいですね！とても前向きな意見だと思います！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -388,7 +415,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:46:45",
       "utterance": "そうだよね、先々になってしまいますもんね。やりたいことが無いと、大学には行きづらいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -400,7 +428,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:49:14",
       "utterance": "なるほど、そう感じると少し怖いですよね。一回整理しましょうか！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,13 +441,15 @@
       "role": "counselor",
       "time": "2020-10-12T20:51:17",
       "utterance": "サクラさんは大学に明確に行きたい学部はなく不安に感じている。現状大学に行くのは当たり前だし通過点である。現状決まっているのは理系ではなく、文系。法学部と文学部の人の話を聞いた。ピアノを聴くのが好き。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2020-10-12T20:51:42",
       "utterance": "現状では会社員になるのも一つと考えている。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -430,7 +461,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:53:20",
       "utterance": "ありがとうございます。近場の大学がいいかなってありましたよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -442,13 +474,15 @@
       "role": "counselor",
       "time": "2020-10-12T20:54:39",
       "utterance": "やりたいことは今はなくても、一度近所の大学の文系学部をリスト化して、そこからご自身の行ける範囲の学部をピックアップして順位とかつけるのはどうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-10-12T20:55:03",
       "utterance": "そうすると絞れて、そこから何か理由が生まれるかもしれないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -466,7 +500,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:56:48",
       "utterance": "いろいろやることがあって、大変だとは思いますが、無理しない範囲で決まるといいですよね！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -478,7 +513,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:57:51",
       "utterance": "そろそろ相談終了の時間なのですが、本日は相談してみていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -496,7 +532,8 @@
       "role": "counselor",
       "time": "2020-10-12T20:59:20",
       "utterance": "それはよかったです！ではこちらで相談終了させて頂きます、本日ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -508,7 +545,8 @@
       "role": "counselor",
       "time": "2020-10-12T21:00:37",
       "utterance": "（至らない点多かったと思いますが、本日ありがとうございました。システム終了させていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

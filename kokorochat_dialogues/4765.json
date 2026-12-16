@@ -4,13 +4,15 @@
       "role": "counselor",
       "time": "2023-03-17T11:29:53",
       "utterance": "（こんにちわ。本日よろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T11:30:25",
       "utterance": "（時間になりましたら、始めさせていただきます。よろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -22,7 +24,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:31:05",
       "utterance": "こんにちわ。今日は相談ありがとうございます。はじめに、年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:32:43",
       "utterance": "そうだったんですね。仕事が辛いという状況で今日は相談にきてくださったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:33:15",
       "utterance": "仕事で何があったのでしょうか？具体的に教えていただけませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:35:55",
       "utterance": "そうだったんですね。話したいことが話せない状態、それは辛いです。そして愚痴となれば、話せずにいると心にたまってしんどくなってしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:37:32",
       "utterance": "同僚の方は退職されたとお聴きしましたが、退職されてからお会いされていないのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,13 +89,15 @@
       "role": "counselor",
       "time": "2023-03-17T11:39:15",
       "utterance": "そうでしたか。一度だけ、と言いますと、その後は会うことができなかったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T11:39:38",
       "utterance": "会うことができない理由があったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:40:51",
       "utterance": "なるほど。そうだったのですね。一度会われたときは、声がかかったということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:42:17",
       "utterance": "そうだったのですね。その時はどんな気持ちになりましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,13 +135,15 @@
       "role": "counselor",
       "time": "2023-03-17T11:43:51",
       "utterance": "仲の良い友達に会おう、と誘われると嬉しい気持ちになりますよね。その気持ちとてもよくわかります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T11:44:23",
       "utterance": "その時、友達と会われてどうでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +155,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:47:12",
       "utterance": "そういう時間があると楽しく、うれしくなりますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -154,7 +168,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:48:06",
       "utterance": "その後は会われていないということだったのですが、あなたから会いたいなぁと連絡はされなかったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,7 +181,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:49:00",
       "utterance": "なるほど。それは何か理由があるのですか？教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +194,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:52:17",
       "utterance": "そうだったのですね。普段は誰かに誘われて、、ということが多いということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:54:10",
       "utterance": "なるほど。仲の良い同僚とは愚痴も話すことができる時間があった、それは同僚の方から声をかけてくれていた、ということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +220,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:58:43",
       "utterance": "そうだったのですね。職場が同じだったということもあって話たいタイミングなどが合っていたのですね。本当にかけがえのない大切な時間を持たれていたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2023-03-17T11:59:43",
       "utterance": "ちなみに、その方以外の職場の方や友人などとはどうですか？相談などはされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2023-03-17T12:01:47",
       "utterance": "そうだったのですね。それは長くつらい時間をすごされていたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -238,13 +259,15 @@
       "role": "counselor",
       "time": "2023-03-17T12:03:46",
       "utterance": "自分からはあまり誰かを誘ったりしない、とお聴きしましたが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T12:04:36",
       "utterance": "同僚の方には心を許されている、その方にも誘ったりされていないとのことですが、その理由というのは他にもあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +279,8 @@
       "role": "counselor",
       "time": "2023-03-17T12:09:50",
       "utterance": "わかりにくい言葉になっていました。仲のよい同僚と会ったりするために連絡をとっていないというのは、自分からはあまり誘わない、という以外に何かわけがあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,55 +292,64 @@
       "role": "counselor",
       "time": "2023-03-17T12:12:43",
       "utterance": "なるほど。始めにお聴きしていたことが一番の理由だということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T12:14:31",
       "utterance": "ちなみに、、自分からはだれかに連絡したりあまりしない、というのは、何かあるですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T12:23:47",
       "utterance": "返事がないので心配しています。体調悪くなられましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T12:28:34",
       "utterance": "しばらくお返事しづらい状況でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T12:30:02",
       "utterance": "少しお待ちしましたが、ご都合が悪くなったのかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T12:30:40",
       "utterance": "今日は、時間がきてしまいましたので、また改めて相談いただいてもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T12:31:14",
       "utterance": "今日の記録は残しておきます。また相談にいらしてください。今日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T12:31:50",
       "utterance": "（気分を害してしまってすみませんでした。またコメントにてよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-03-17T12:32:00",
       "utterance": "（ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

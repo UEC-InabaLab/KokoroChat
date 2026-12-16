@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-06-07T09:50:28",
       "utterance": "(本日は、よろしくお願いします。定刻になったら始めさせて頂きます。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:00:06",
       "utterance": "おはようございます。相談員です。ここでは、安心して何でもお話ししてくださいね。まず初めに、年齢、性別、相談内容をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:01:59",
       "utterance": "聞かせてくれてありがとう。住んでいる場合に悩んでいる感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +55,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:04:02",
       "utterance": "そっかそっか、場所が嫌なのね。毎日住んでいる場所だから重要な問題ですよね。ちなみに、どんなところが嫌なの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +86,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:07:41",
       "utterance": "なるほど畑とかが周りに沢山あるのね。駅から1時間だと沢山歩くね〜",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -94,7 +99,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:09:02",
       "utterance": "そっかそっかお友達は、相談者さんのお家の近くには住んでいないの？みんな遠い感じかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +112,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:10:38",
       "utterance": "そっかそっか歩いて遠いところにすんでいるのね。お家を知っているっていう事は、遊びに行ったりしているのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +137,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:11:58",
       "utterance": "なるほど学校に近いからお家を知っているのね。学校に近いと便利に見えるよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -142,7 +150,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:12:57",
       "utterance": "なるほど〜素敵に見えるよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -160,7 +169,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:14:57",
       "utterance": "そっか便利ではないけど、街並みがきれいなのね。憧れちゃう気持ちになるよね〜今のお家には、いつから住んでいるの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,7 +188,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:18:21",
       "utterance": "そっかそっかご両親は、夢を叶えて一軒家を建てたのね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -190,7 +201,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:19:14",
       "utterance": "そっかそっか相談者さんは、前のお家の方が良かった？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +214,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:21:57",
       "utterance": "なるほどお家と言うより、場所が嫌っていっていたもんね。それで、苦しい気持ちになっていたのね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -220,7 +233,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:25:10",
       "utterance": "そっかそっか相談者さんは、とてもしっかりしているね。自分の考えをしっかり持っているんだもんね。だから、余計辛い気持ちになっちゃうのね…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -232,13 +246,15 @@
       "role": "counselor",
       "time": "2023-06-07T10:26:44",
       "utterance": "そっかそっか何故ここに？って思うのは、駅から遠いから？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-07T10:27:30",
       "utterance": "お仕事通うのが大変そう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -262,7 +278,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:29:50",
       "utterance": "そうなんですね。お母様が送り迎えされているのね。ご両親は、今のお家のこと何かいっている？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +291,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:30:15",
       "utterance": "お母様が、送り迎えしてくださるには、有り難いね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -292,7 +310,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:33:08",
       "utterance": "そっかご両親様は、一軒家が希望だったんですもんね。相談者さんが今住んでいる場所に対して、ちょっと苦しい気持ちになっているのをご両親様は知っているのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -304,7 +323,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:34:56",
       "utterance": "そっかご両親様に、自分の気持ちを吐き出せているのね。相談者さんの話を聞いてご両親様は、なんて言ってる？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,13 +336,15 @@
       "role": "counselor",
       "time": "2023-06-07T10:36:52",
       "utterance": "そっかそっかご両親様もそうやって聞いてお家を購入されたんだもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-06-07T10:38:50",
       "utterance": "相談者さんが、苦しく思うのは、お家の場所と他に何かある？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -340,13 +362,15 @@
       "role": "counselor",
       "time": "2023-06-07T10:39:52",
       "utterance": "そう思ってしまうと悲しくなるよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-07T10:40:14",
       "utterance": "ご両親様も本当は、憎みたくないもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -382,7 +406,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:43:30",
       "utterance": "そっか綺麗な街並み…憧れちゃうよね。お家の場所への苦しい気持ちからご両親に対しての気持ちに移っていっちゃうと自分がしんどくなるよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -394,7 +419,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:45:23",
       "utterance": "そっかそっか先のこと考えちゃうとシンドイよね。何かコレをやっている時に気持ちが上がる…って事はある？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -406,13 +432,15 @@
       "role": "counselor",
       "time": "2023-06-07T10:47:15",
       "utterance": "素敵！！！！心が休まる事があると聞いてとても安心したわ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-06-07T10:47:35",
       "utterance": "お家から星が見えるの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -424,7 +452,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:49:33",
       "utterance": "光が沢山ある便利だと思われる場所だと星が綺麗に見えないから、星が見られると聞いて思わず素敵！とおもってしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -442,13 +471,15 @@
       "role": "counselor",
       "time": "2023-06-07T10:53:37",
       "utterance": "そうなのね…でも、明るくないというのも相談者さんの心を一瞬でも休ませてくれる星が見えるって言う点では、良いところ１つ見つけた感じがするね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-07T10:54:16",
       "utterance": "今日ここまで話してみて、今どんな気持ち？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -466,13 +497,15 @@
       "role": "counselor",
       "time": "2023-06-07T10:55:30",
       "utterance": "そっかそっかそこのポイントが相談者さんを苦しくしている点だもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-07T10:56:18",
       "utterance": "そうだよね。嫌なだと思う気持ちなんて、すぐすぐ無くならないよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -490,7 +523,8 @@
       "role": "counselor",
       "time": "2023-06-07T10:57:23",
       "utterance": "そっかお家の今の場所がシンドイんだもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -502,19 +536,22 @@
       "role": "counselor",
       "time": "2023-06-07T10:59:11",
       "utterance": "そっか今から、このポイントには気をつけるぞ！って思いがあるのね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-07T10:59:29",
       "utterance": "色々話してくれてありがとう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-06-07T11:00:14",
       "utterance": "よかったらまたいつでも、ここにお話ししに来てくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -526,7 +563,8 @@
       "role": "counselor",
       "time": "2023-06-07T11:01:19",
       "utterance": "(クライエント役をして頂きありがとうございました。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -538,13 +576,15 @@
       "role": "counselor",
       "time": "2023-06-07T11:01:48",
       "utterance": "(とても勉強になりました。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-06-07T11:02:21",
       "utterance": "(終了ボタンを押させて頂きます。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

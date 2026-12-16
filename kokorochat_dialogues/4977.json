@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-05-02T11:22:18",
       "utterance": "（こんにちは。相談員役です。今日はよろしくお願いします。時間になりましたら始めますね）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-05-02T11:26:45",
       "utterance": "（ありがとうございます。仕事関係のお悩みでお願いできたら助かります。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-05-02T11:27:48",
       "utterance": "（はい、人間関係で大丈夫です。よろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-05-02T11:30:19",
       "utterance": "こんにちは。相談員です。今日は相談に来ていただきありがとうございます。まず始めに、年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-05-02T11:32:00",
       "utterance": "ありがとうございます。人間関係についてですね。少し詳しく聞かせていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,13 +69,15 @@
       "role": "counselor",
       "time": "2023-05-02T11:35:28",
       "utterance": "そうなんですね。仕事のやり方が違いすぎると、どうしたらいいかわからなくなりますよね。しかも、相談者様がやろうとすることを、裏でつぶしにかかられているような感じがするなんて、とても嫌な気持ちになりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-02T11:36:11",
       "utterance": "その同僚の方とは、やり方の違いについて実際にお話しされたことはあるんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,13 +89,15 @@
       "role": "counselor",
       "time": "2023-05-02T11:41:43",
       "utterance": "自分が思うように仕事ができないのはとてもストレスですよね。確かに表立って喧嘩してしまうと、状況が悪化する恐れもありますよね。感情をしっかりコントロールされようとされていて、言い方を工夫しながらお相手にお伝えしたり、仕事に対する真摯なお気持ちを感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-02T11:43:36",
       "utterance": "お相手の方は、そこまで大きく受け止めてはないようですね。ちなみに、上司の方や、ほかの同僚の方にご相談されたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,13 +127,15 @@
       "role": "counselor",
       "time": "2023-05-02T11:50:24",
       "utterance": "なるほど、相談しやすい環境とはいえないようですね。相談者様は、高い向上心をお持ちだと感じました。だからこそ、改善提案を促されているのかなと。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-02T11:50:52",
       "utterance": "一方で、同僚の方は、全体のルールにのっとって仕事をされるタイプのようですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -160,13 +171,15 @@
       "role": "counselor",
       "time": "2023-05-02T11:56:05",
       "utterance": "中学校の先生だったのですね。思春期のお子様を見ていくのはいろいろと気苦労がありそうですね。相談者様の先生としての姿勢、本当に尊敬します。相談者様に見てもらう子供たちは幸せですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-02T11:57:41",
       "utterance": "相談者様にとって、教師というお仕事に対する在り方は、誰にでもできることではないです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -190,7 +203,8 @@
       "role": "counselor",
       "time": "2023-05-02T12:01:12",
       "utterance": "生徒の為を思い、一生懸命ご自身でできる限りのことをされてきた相談者様のお姿が目に浮かびます。一方で、やはり疲労がたまりやすい、ということもあり、体のほうも心配になりました。ちなみに、もしかしたらやりすぎだと感じられることはどのようなときに思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +228,8 @@
       "role": "counselor",
       "time": "2023-05-02T12:04:37",
       "utterance": "行事後が特に体力的にきついと感じられるのですね。ご自身が心身共に元気な状態でこそ、相談者様が思う教師としての在り方も伴ってくるのかな？と感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -226,7 +241,8 @@
       "role": "counselor",
       "time": "2023-05-02T12:06:47",
       "utterance": "それはいいですね。ご自身のコンディションを安定させながら在りたい姿を実現できるといいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -244,7 +260,8 @@
       "role": "counselor",
       "time": "2023-05-02T12:11:21",
       "utterance": "それはよかったです。決して言いすぎてはなく教師の鏡です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,13 +273,15 @@
       "role": "counselor",
       "time": "2023-05-02T12:14:02",
       "utterance": "本当にそう思うのです。教師という職業は、ある意味「枠」がないのかもしれないですよね。その分、頑張る方は頑張るし、ルールにのっとってできていれば満足、という方もいると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-05-02T12:15:19",
       "utterance": "私は、相談者様の生徒一人ひとりを大切にする教師としての在り方を応援したいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -286,7 +305,8 @@
       "role": "counselor",
       "time": "2023-05-02T12:21:22",
       "utterance": "生徒だけでなく親御さんとの信頼関係まで考えていて、もしかしたら、同僚の方は熱心に取り組んでおられる相談者様のお姿を見て、焦りや不安を感じられたのかもしれませんね。自分らしく一生懸命に頑張れている相談者様のお姿をまぶしく感じられているのかな、と思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -322,7 +342,8 @@
       "role": "counselor",
       "time": "2023-05-02T12:29:49",
       "utterance": "はい、私も同僚の方を変えることはできないと思います。『過去と他人は変えられない』という言葉があります。相談者様ご自身の課題に集中していくことが大切なのかな、・・・と。同僚の方に悩ましいと感じながらいろいろな感情を抱えられて、ここまで頑張ってこられましたよね。そして、自分なりに一生懸命やることが、自分なりにスッキリする、というこも再認識されたと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -340,7 +361,8 @@
       "role": "counselor",
       "time": "2023-05-02T12:34:57",
       "utterance": "心理学のお話になりますが、「課題の分離」という考え方があります。シンプルに言うと、相談者様が教師として在りたい姿に向かって邁進することかな、と感じます。そのために、心身のバランスを整える等、やりすぎると感じる部分の負担を減らすなどの工夫をされていくことに集中することかな、と思いますがいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -364,7 +386,8 @@
       "role": "counselor",
       "time": "2023-05-02T12:40:34",
       "utterance": "おっしゃる通りです。他人や環境を変えることは難しいと思います。社会を経験されてきたからこそ感じられることでもありますよね。今日はお時間になってしまいました。変えられること・変えられないことについて考えながら前進できるよう、ぜひまた作戦会議に来てくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -382,19 +405,22 @@
       "role": "counselor",
       "time": "2023-05-02T12:46:00",
       "utterance": "これまでのお時間を通して、ご自身がやるべきことが明確になったことは大きな前進だと思います。教師としての相談者様の在り方に私も勇気をたくさんいただきました。ストレスを抱えがちな職業でもあると思いますので、適度に抜くことが大切ですよ。『休み上手は仕事上手』です。いつでもいらしてくださいね。心から応援しています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-02T12:46:17",
       "utterance": "今日は相談に来ていただきありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-05-02T12:46:49",
       "utterance": "（遅くなってしまい申し訳ありませんでした。これでロールプレイを終了させていただきますがよろしいですか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,7 +438,8 @@
       "role": "counselor",
       "time": "2023-05-02T12:47:24",
       "utterance": "（ありがとうございました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

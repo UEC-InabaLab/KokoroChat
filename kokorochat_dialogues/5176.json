@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-05-30T20:51:51",
       "utterance": "こんばんは。よろしくお願いいたします。何か、取り組みたいテーマとかありますか？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -16,19 +17,22 @@
       "role": "counselor",
       "time": "2023-05-30T20:55:05",
       "utterance": "了解いたしました。よろしくお願いいたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:00:23",
       "utterance": "（時間が来たので始めますね）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:01:21",
       "utterance": "こんばんは相談員です。相談に来てくださってありがとうございます。なんでもお話くださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -40,7 +44,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:02:56",
       "utterance": "こちらこそよろしくお願いします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -52,7 +57,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:04:42",
       "utterance": "そうなのですね。良かったら、詳しくお話をお聞きしたいので、あなたの年齢や性別を教えてもらってもいいですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:05:58",
       "utterance": "教えて下さってありがとうございます。ちなみに、再婚相手の方について、どのような事が気になられていますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:08:23",
       "utterance": "そのような状況で過ごされているのですね。それは、つらいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -88,7 +96,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:09:12",
       "utterance": "ちなみに、今、夫さんはお近くにいますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:10:47",
       "utterance": "そうなのですね。もし、相談中に夫さんが帰宅されたら、あなたの身を守るために、何も言わずにスマホを閉じてくださっていいですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -112,19 +122,22 @@
       "role": "counselor",
       "time": "2023-05-30T21:11:27",
       "utterance": "また、履歴を削除したり、スマホを見られないようにロックをしてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:12:10",
       "utterance": "では、相談に戻りますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:12:59",
       "utterance": "半年前から暴言を吐かれたり、暴力を振るわれるとお話されていますが、何かきっかけになることなど、思い当たることはありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +149,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:14:10",
       "utterance": "理由がわからないのに、夫さんから暴力や暴言を受けるのは、怖く感じますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -154,13 +168,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:15:33",
       "utterance": "そういうお気持ちもお持ちなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:20:13",
       "utterance": "ちなみに、暴言や暴力について、夫さんはどのような事をあなたに言ったり、行動を取ったりしますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,13 +200,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:22:40",
       "utterance": "夫さんからそのような言動をされるのですね。それは、傷つきますし、怖い思いもされますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:23:26",
       "utterance": "暴力は、どんな理由があるにせよ、絶対に行ってはいけないですし、あなたは何も悪くないですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -202,7 +220,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:24:22",
       "utterance": "それはどういった事から、そう思われてますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:25:06",
       "utterance": "あなたとしてはそう思われているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -226,13 +246,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:26:20",
       "utterance": "結婚生活においては、仮にあなたが家事がうまくできないとしても、夫さんがその分サポートしてもいいわけですし、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:26:24",
       "utterance": "平等の立場にいるはずだと思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -244,7 +266,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:27:56",
       "utterance": "家事ができないからと、暴言や暴力をふるってもいい事にはならないですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -256,7 +279,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:30:18",
       "utterance": "ちなみに、なぜ、そう思われますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -274,7 +298,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:33:16",
       "utterance": "そうなのですね。夫さんからの暴力や暴言を受ける理由として、そのことが原因と思われているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -286,13 +311,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:35:30",
       "utterance": "一般的に、相手に暴力をふるって傷つける事は身体的DVと言われています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:36:43",
       "utterance": "また、暴言や威圧的な態度で、相手を傷つける言動を取ることを精神的DVと言われています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -304,7 +331,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:37:44",
       "utterance": "お話をお聞きしていると、夫さんはあなたにこのように暴言や暴力をふるっていると感じたのですが、どう思われますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -322,19 +350,22 @@
       "role": "counselor",
       "time": "2023-05-30T21:39:22",
       "utterance": "なるほど…お友達から、そのように言われたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:40:05",
       "utterance": "暴言や暴力を受けていい人など、1人もいませんし、あなたは守られるべき存在なのですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:41:26",
       "utterance": "ちなみに、そのような状況で過ごされていると、なかなか気持も休まらないですよね。毎日緊張している感じがありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -346,7 +377,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:43:48",
       "utterance": "そうなのですね。それは、怖さもありますし、しんどさを感じる事もありますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -358,19 +390,22 @@
       "role": "counselor",
       "time": "2023-05-30T21:47:13",
       "utterance": "そういう風に感じられているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:48:21",
       "utterance": "今までのお話をお聞きしていると、典型的なDVだと思われますし、夫さんとあなたが対等でない関係になっている事がとても気になります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:51:06",
       "utterance": "仮に、夫さんが友達へ何かうまくできないことがあったとしても、そのことで友達を殴らないですよね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -382,13 +417,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:54:28",
       "utterance": "現状として、あなたは暴力を振るわれていたり、暴言を吐かれたりされていますし、そのことで傷ついたり、怖い思いをされていたりしていますから、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:56:23",
       "utterance": "あなた自身を守るためにも、エスカレートしたり、もっと怖い思いをされた時には、専門的な窓口へ相談をしたり、お友達やご家族の所へ避難をされる方法を取られてみてもいいと思ったのですが、いかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -400,7 +437,8 @@
       "role": "counselor",
       "time": "2023-05-30T21:58:38",
       "utterance": "あなたとしては、そうお考えなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -412,13 +450,15 @@
       "role": "counselor",
       "time": "2023-05-30T21:59:09",
       "utterance": "だからと言って、夫さんがあなたに暴力を振るっていい理由は全くないですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T21:59:43",
       "utterance": "あなたは、そのままで守られるべき存在なのですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -430,13 +470,15 @@
       "role": "counselor",
       "time": "2023-05-30T22:01:50",
       "utterance": "私達は、あなたがDVを受けていい存在とは思っておりませんし、そのような事から、あなたの身を守るためにも、今からお伝えする窓口に１度相談されてみてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T22:03:26",
       "utterance": "全国共通の電話番号でDVナビ（＃8008）という窓口があります。お住まいになられている地域の相談窓口を案内していますので、１度ご相談されてみてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -448,19 +490,22 @@
       "role": "counselor",
       "time": "2023-05-30T22:06:40",
       "utterance": "そういうお気持ちもおありなのですね。一般的にDV加害者の特徴として、自分自身は悪くないと考えている事が多いですから、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T22:07:24",
       "utterance": "相手が変わってくれるのを待ったり、優しいところもあるからと、あなたが我慢して過ごさなくてもいいと思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T22:10:00",
       "utterance": "このまま毎日緊張したり、時には怖い思いをされながら過ごしていく生活を、あなたは過ごされたいと思われますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -472,7 +517,8 @@
       "role": "counselor",
       "time": "2023-05-30T22:11:01",
       "utterance": "そのようなお気持ちもお持ちなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -490,13 +536,15 @@
       "role": "counselor",
       "time": "2023-05-30T22:13:21",
       "utterance": "承知いたしました。夫さんについてのお気持ちはここで引き続きお聞きしますし、今後暴力を振るわれた時には、迷わず＃9110（警察の生活安全課）へ連絡をしてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-30T22:13:47",
       "utterance": "今日は、大事なお話をお聞かせくださってありがとうございました。良かったら、またご相談にお越しくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -508,7 +556,8 @@
       "role": "counselor",
       "time": "2023-05-30T22:15:26",
       "utterance": "（ロールプレイ、お疲れさまでした。また、感想はレポートでお聞かせください。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -520,7 +569,8 @@
       "role": "counselor",
       "time": "2023-05-30T22:15:51",
       "utterance": "（ここでロールプレイを終わらせていただきたいのですが、いいでしょうか）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

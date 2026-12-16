@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-02-20T20:50:47",
       "utterance": "(こんばんは、本日はよろしくお願いいたします。時間になりましたら、始めさせていただきます。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:00:14",
       "utterance": "こんばんは、相談員です。宜しかったら先ず、性別・年齢・相談内容をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:02:20",
       "utterance": "そうなんですね。それはお悩みですね。宜しかったら、もう少し詳しくお聞かせいただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:04:29",
       "utterance": "なるほど、大学は現在何年生になりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:06:10",
       "utterance": "ありがとうございます。一回行かなくなったというのは、いつ頃のことですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:07:31",
       "utterance": "そうなんですね。半年前くらいに行かなくなったのは、何か理由がありましたか？差支えなければ、教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:10:01",
       "utterance": "そうだったんですね。勉強についていけないとお感じになったのですね。それは、お辛いですね。私生活のトラブルについては、お話していただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:14:53",
       "utterance": "なるほど、サークルで後輩が半数以上辞めてしまったことで、相談者さんはサークルに不安を感じられたという事でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:17:53",
       "utterance": "なうほど、そうだったんですね。責任のある立場なので、そのことでお辛い思いをされたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:19:21",
       "utterance": "それから、大学に行くことが出来なくなったと考えてよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,19 +134,22 @@
       "role": "counselor",
       "time": "2023-02-20T21:22:09",
       "utterance": "2年生だと、大学生活に慣れてきたころだと思いますが、相談者さんは勉強についていけないという悩みを持っていらした。そして、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-02-20T21:23:30",
       "utterance": "サークル内でのトラブルで、後輩が半分が辞めて、責任のある立場の相談者は更に悩みを深められた。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-02-20T21:24:46",
       "utterance": "それから、大学に行けなくなったことは、相談者さんにとってはどう感じられていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,7 +161,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:26:06",
       "utterance": "なるほど、行けない状況の中で焦っていらっしゃるんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -160,7 +174,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:29:41",
       "utterance": "サークルの責任ある立場として、後輩のトラブルに責任を感じておられる。学校に行けなくなったことでも、行かなくてはと思っていらしゃる。相談者さんは、責任感が強い方だと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -172,7 +187,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:31:15",
       "utterance": "相談者さんの今の気持ちを話せるお友達は、そばにいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,7 +200,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:35:22",
       "utterance": "そうなんですね。現在、相談者さんは日々、どう過ごされていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,13 +213,15 @@
       "role": "counselor",
       "time": "2023-02-20T21:38:38",
       "utterance": "バイトに行かれてるんですね。学校に行かないとダメだと思われているとお話いただきましたが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-02-20T21:39:57",
       "utterance": "その他に、相談者さんはどんなお気持ちで過ごされていますか？例えば、サークルのことなど気にされていませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:42:05",
       "utterance": "気になられてるんですね。責任ある立場ということですので、どんん事が気になってますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +246,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:47:32",
       "utterance": "そうなんですね、具体的に考えていらっしゃるんですね。相談者さんが考えて、学校に行くが出来ない、一番の理由は何だと感じられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +259,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:49:45",
       "utterance": "そうだったんですね。サークルでの状況にたいして、周りに気まずいとお感じなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:51:48",
       "utterance": "なるほど、勉強についていけないことで先生や同級生に対して気まずいとお感じなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,7 +291,8 @@
       "role": "counselor",
       "time": "2023-02-20T21:57:06",
       "utterance": "そうなんですね。相談者さんは大学に戻りたいという気持ちは持っておられると考えてよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -280,7 +304,8 @@
       "role": "counselor",
       "time": "2023-02-20T22:02:37",
       "utterance": "お話の途中ですが、そろそろお時間になりました。何も解決に向かう事が出来ず申し訳ありません。ぜひ、また続きをお聞かせいただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -292,7 +317,8 @@
       "role": "counselor",
       "time": "2023-02-20T22:03:20",
       "utterance": "本日はお越しいただきありがとうございます。また、お待ちしています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -304,7 +330,8 @@
       "role": "counselor",
       "time": "2023-02-20T22:04:20",
       "utterance": "（ありがとうございました。中途半端になってすみません。勉強になりました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -316,7 +343,8 @@
       "role": "counselor",
       "time": "2023-02-20T22:04:51",
       "utterance": "（それではシステムを終了させていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

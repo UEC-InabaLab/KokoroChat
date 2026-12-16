@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-01-13T20:50:44",
       "utterance": "（こんばんは。カウンセラー役です。本日はよろしくお願いいたします。時間になりましたら始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-01-13T20:51:28",
       "utterance": "（恐れ入りますが、中高生の相談者という設定でお願いできますでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2024-01-13T20:55:17",
       "utterance": "（急なお願いで申し訳ございません。よろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:00:18",
       "utterance": "こんばんは。相談員です。ご相談にお越しいただきありがとうございます。はじめに年齢と性別、今日の相談内容を教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2024-01-13T21:01:59",
       "utterance": "そうだったんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2024-01-13T21:02:56",
       "utterance": "つまらないというと、どんなことにそう感じるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,13 +76,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:04:50",
       "utterance": "そうでしたか。理由がわからないのはモヤモヤしますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:05:38",
       "utterance": "学校に行くことに対して、つまらない以外にはどう思ったりするのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,13 +96,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:07:15",
       "utterance": "ええ、部活は充実されているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:07:31",
       "utterance": "ちなみに何部ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,7 +116,8 @@
       "role": "counselor",
       "time": "2024-01-13T21:08:28",
       "utterance": "そうなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -118,7 +129,8 @@
       "role": "counselor",
       "time": "2024-01-13T21:10:25",
       "utterance": "部活はどんなことが楽しいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,13 +142,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:11:45",
       "utterance": "なるほど。お友達と一緒部活なのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:12:02",
       "utterance": "一緒の、でした。すみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -148,13 +162,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:14:27",
       "utterance": "ええ。楽しいと思えることがあってよかったです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:15:14",
       "utterance": "「学校になんとなく行きたくない」ということでしたが、そう思うのは週にどのくらいあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,7 +188,8 @@
       "role": "counselor",
       "time": "2024-01-13T21:18:46",
       "utterance": "そうでしたか。お弁当を持っていけない時というと、学校給食があるときに行きたくないと感じるということで合ってますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -184,13 +201,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:20:15",
       "utterance": "そうなんですね。教えてくれてありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:21:07",
       "utterance": "そうすると、お弁当を持っていけない時はどんなときですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -202,13 +221,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:22:39",
       "utterance": "そうだったんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:23:22",
       "utterance": "いつも自分で弁当を作って行っていたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,13 +241,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:25:42",
       "utterance": "ええ・・・いつも早く起きて弁当を作っているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:26:36",
       "utterance": "お母さんにそう言われて、あなたはどう感じたのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,13 +261,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:30:43",
       "utterance": "ええ・・・部活だったり勉強があるなかで、作れない日があっても当然だと思いますよ、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:32:55",
       "utterance": "自分で弁当を作って、本当によくやっていらっしゃると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,7 +281,8 @@
       "role": "counselor",
       "time": "2024-01-13T21:35:26",
       "utterance": "そう思われるのですね。あなたは十分頑張ってらっしゃるのに、怒られるのはしんどくなりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,13 +294,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:37:28",
       "utterance": "ええ、、お母さんのことが好きだからこそ怒られるのは悲しくなりますね、、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:38:13",
       "utterance": "みんなと上手くやれないというのは、作れなかったとき、自分だけ弁当がないことになるからということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -286,7 +314,8 @@
       "role": "counselor",
       "time": "2024-01-13T21:41:04",
       "utterance": "なるほど・・・お母さんに迷惑かけたくないと思うからこそ、弁当を作れないと学校に行くのはキツく感じてしまうのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -304,13 +333,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:44:57",
       "utterance": "ええ。学校を休んでしまうと友達とも話が合わない感じがして困りますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:45:36",
       "utterance": "お母さんに迷惑をかけたくないあなただからこそ言いづらいのは無理もないと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,19 +353,22 @@
       "role": "counselor",
       "time": "2024-01-13T21:46:50",
       "utterance": "いつも弁当を作ろうと思っているのに作れないのはもどかしいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:47:18",
       "utterance": "なるほど、午後からだと弁当の心配がいらないですからね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:47:58",
       "utterance": "ちなみに、お家はあなたとお母さん以外には誰が住んでいるのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,13 +380,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:48:36",
       "utterance": "そうなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:48:55",
       "utterance": "お母さんはいつも仕事で忙しいのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -364,13 +400,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:49:54",
       "utterance": "そうだったんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:51:01",
       "utterance": "もしかしたら、朝早く仕事に行ってしまうから、自分で作らないといけないと思ったりしているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -382,7 +420,8 @@
       "role": "counselor",
       "time": "2024-01-13T21:53:22",
       "utterance": "ええ、そう思うのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -394,13 +433,15 @@
       "role": "counselor",
       "time": "2024-01-13T21:54:11",
       "utterance": "ええ、そう感じるのは自然なことだと思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:54:32",
       "utterance": "お話聴かせてくれてありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -412,19 +453,22 @@
       "role": "counselor",
       "time": "2024-01-13T21:56:33",
       "utterance": "お話をまとめると、なんとなく行きたくないということでしたが、お母さんに中学生になったら、自分のお弁当は自分で作りなさいとお母さんに言われたため、自分で作っている。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:57:54",
       "utterance": "みんなと上手くやれなかったり、お母さんに怒られたり迷惑をかけたくないからこそ、午後から学校に行ったり、弁当を作れなかったときに学校に行きたくないと思うことがある",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T21:58:09",
       "utterance": "ということで合っていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -436,19 +480,22 @@
       "role": "counselor",
       "time": "2024-01-13T22:01:37",
       "utterance": "ええ。毎日行きたいと思ってても、弁当のことで友達やお母さんのことが心配になるのですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T22:01:44",
       "utterance": "迷惑をかけたくないと思うのは、あなたがお母さんを好きだからこそだと思います。だからこそこのまま頑張っていたら疲れてしまうのではないかと心配です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T22:02:41",
       "utterance": "中学生は一般的にまだまだ子どもだと言われていますし、親に頼って生きている人がほとんどです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -460,7 +507,8 @@
       "role": "counselor",
       "time": "2024-01-13T22:04:08",
       "utterance": "ええ。それだけお母さんを大事に思っているのですね。弁当を作っていることは先生にお話することが大事になると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -472,7 +520,8 @@
       "role": "counselor",
       "time": "2024-01-13T22:05:03",
       "utterance": "お時間が来てしまったので今日は終わりにさせていただきますが、大事なお話なので引き続きここでお話していけたらと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -484,13 +533,15 @@
       "role": "counselor",
       "time": "2024-01-13T22:06:03",
       "utterance": "弁当のことで、学校に毎日行きたくてもいけないのはもったいないので。あなたの友人関係や学業のことでも。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T22:06:17",
       "utterance": "また一緒に考えていきましょうね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -502,13 +553,15 @@
       "role": "counselor",
       "time": "2024-01-13T22:07:04",
       "utterance": "本日はありがとうございました。また都合の良い日に来てくださいね。それでは終了いたします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-01-13T22:07:19",
       "utterance": "（ロープレお疲れ様でした。お時間長引いてすみません。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -520,7 +573,8 @@
       "role": "counselor",
       "time": "2024-01-13T22:08:17",
       "utterance": "（お手隙に評価頂けたら幸いです。よろしくお願いいたします。それでは終了いたします。ありがとうございました。非常に勉強になりました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

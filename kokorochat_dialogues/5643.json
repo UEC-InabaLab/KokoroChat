@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-08-23T19:54:22",
       "utterance": "(こんばんは。本日はよろしくお願いいたします。時間になりましたら、始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:00:17",
       "utterance": "こんばんは。相談員です。ご相談にお越しいただき、ありがとうございます。はじめに、年齢と性別、今日の相談内容を教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:03:23",
       "utterance": "そうなのですね。子育ての分担とありますが、例えばどのようなことにイライラされるのでしょうか。もう少しくわしく教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:07:56",
       "utterance": "そうだったのですね。ご夫婦ともにお仕事をされ、一緒に子育てしているのに、ご主人にお願いする形になるのはなんだかおかしく感じてしまいますね。そう思われて当然だと思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -52,13 +56,15 @@
       "role": "counselor",
       "time": "2023-08-23T20:09:31",
       "utterance": "ええ。お互い同じようにお仕事されているのですからね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T20:09:47",
       "utterance": "育児や家事の状況はどうでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:12:56",
       "utterance": "そうなのですね。家での育児や家事はご主人もがんばってくれていると感じられているように感じますが、どうでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -82,13 +89,15 @@
       "role": "counselor",
       "time": "2023-08-23T20:17:07",
       "utterance": "ええ。それでは、相談者様の方がお仕事に影響が出ていることに負担を感じられているのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T20:17:41",
       "utterance": "お仕事にしっかり責任をもたれているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:22:22",
       "utterance": "ええ。そうですよね。育児は子どもさんへの直接的なお世話だけでなく、送迎やお子さんの病気のためにお休みを取る、そのために仕事を調整したり、同僚の方に気を遣うなど、あまり注目されないところが大変ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:23:12",
       "utterance": "ええ。それに気づいてほしい、わかってほしいと思われるのは当然ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:25:26",
       "utterance": "ええ。同じ思いで、わかってほしい方はたくさんいると私も思います。ご主人はお休みが難しい職場環境なんでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,13 +148,15 @@
       "role": "counselor",
       "time": "2023-08-23T20:28:47",
       "utterance": "そうなのですか。男性の職場で理解を得るのは難しい環境と思われているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T20:29:09",
       "utterance": "相談者様の職場は大丈夫でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,7 +168,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:31:48",
       "utterance": "そうなのですね。相談者様はとても職場の方々にも気う使われる方だと感じていましたので、職場の方に理解ある方がおおくて、安心しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -166,13 +181,15 @@
       "role": "counselor",
       "time": "2023-08-23T20:35:30",
       "utterance": "相談者様もきっと、これまで周囲の子育て中の同僚の方に理解を示されてこられたからではないかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T20:38:39",
       "utterance": "ここまでお話を伺って、ご主人が気づかれていない子育ての大変さをわかってほしいという思い。また、お仕事も育児もしっかり両立しようと思われているからこそ、職場への影響への申し訳なさを感じられているように受け取りました。どうでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:41:23",
       "utterance": "そのような環境の変化もあったのですね。今後のことを考えると、さらに責任も感じ、不安になってきまね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -202,7 +220,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:43:10",
       "utterance": "現在、仕事量が増え、仕事が残ってしまったり、同僚の方への影響が出たりなど変化はあるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:45:07",
       "utterance": "そうなのですか。仕事を持ち帰って、職場への影響はないようにされているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -226,19 +246,22 @@
       "role": "counselor",
       "time": "2023-08-23T20:48:09",
       "utterance": "ええ。そう思われるのは当然ですよ。相談者様はどうにか、自分で仕事と育児・家事を両立されようと頑張られていらしゃいます。しかし、これから、これ以上頑張られるのは心配です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T20:48:58",
       "utterance": "しかし、ご主人に家のことやお迎えをしてほしいと、具体的に希望をお持ちですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T20:49:37",
       "utterance": "どういう風にすれば、その状況に近づきそうでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -256,7 +279,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:53:24",
       "utterance": "しっかりお話されていたのですね。話の折り合いがつかないと、また話すのにも勇気が必要になりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,7 +292,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:54:50",
       "utterance": "ええ。それに頼れる人もいないのでは、よけいに不安にもなりますね。不満を話したり、相談することができる方はいらっしゃいますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -280,7 +305,8 @@
       "role": "counselor",
       "time": "2023-08-23T20:57:08",
       "utterance": "気持ちだけでもお話できる方がいらしゃってよかったです。それでは、やはりご主人にわかっていただくのが一番のように感じますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -292,13 +318,15 @@
       "role": "counselor",
       "time": "2023-08-23T20:59:32",
       "utterance": "ええ。相談者様は最初からご主人の頑張りも認めていらっしゃいました。とても優しい方だと感じていました。しかし、これからのお仕事の状況ではこれではうまくいかなくなる現実があると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T21:01:04",
       "utterance": "ご主人の頑張りを認めたうえで、相談者様の今後の仕事の状況と、相談者様がまず１つやってくれると助かることをお伝えされてみてはどうでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -310,13 +338,15 @@
       "role": "counselor",
       "time": "2023-08-23T21:02:20",
       "utterance": "お互いお仕事もされている状況で「お願い」するのは私もモヤモヤした気持ちになります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T21:03:35",
       "utterance": "しかし、相談者様の優しさとご主治医に伝わる一つの言い方と思いお話されてみても良いと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -328,13 +358,15 @@
       "role": "counselor",
       "time": "2023-08-23T21:05:20",
       "utterance": "責任をもってお仕事をされ、それが認めれての状況だとも思います。ぜひご主人にお伝えになられ、少しでも良い状況になられることを祈っております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T21:05:45",
       "utterance": "今日はお話を聴かせていただき、ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -346,13 +378,15 @@
       "role": "counselor",
       "time": "2023-08-23T21:06:21",
       "utterance": "それでは相談を終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-08-23T21:06:55",
       "utterance": "（長くなり申し訳ありません。大変勉強になりました。ありがとうございました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -364,7 +398,8 @@
       "role": "counselor",
       "time": "2023-08-23T21:07:34",
       "utterance": "（よろしくお願いいたします。それでは終了させていただきます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

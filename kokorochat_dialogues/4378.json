@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-12-25T19:52:32",
       "utterance": "（こんばんは。本日はよろしくお願いいたします。お時間になりましたら始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:00:04",
       "utterance": "こんばんは。本日はご相談に来てくださってありがとうございます。はじめに、年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:03:25",
       "utterance": "ご相談内容は、お仕事のご相談ですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:04:18",
       "utterance": "わかりました。相談者さんのお仕事の事、管理者の事について、もう少し詳しく教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,19 +68,22 @@
       "role": "counselor",
       "time": "2022-12-25T20:08:25",
       "utterance": "そうなのですね。お話を誤魔化されたり、否定されたり・・・8年間もそのような苦しい状況でお仕事を継続されてきたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:09:02",
       "utterance": "うんうん。会社を辞めたいと思われるのも当然の状況だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:10:04",
       "utterance": "お仕事の内容など、もう少し教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:12:19",
       "utterance": "そうでしたか。相談者さんは、お仕事の内容に対してはどのようにお考えなのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,13 +114,15 @@
       "role": "counselor",
       "time": "2022-12-25T20:16:00",
       "utterance": "そうなのですね。好きな仕事なのに、管理者の方の対応で退職も考えるほどお辛い状況なのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:17:06",
       "utterance": "不勉強で申し訳ないのですが、相談者様がサービス管理者になられた際、現在の管理者の方との関係性はどうなるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,13 +134,15 @@
       "role": "counselor",
       "time": "2022-12-25T20:18:53",
       "utterance": "なるほど。教えていただきありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:19:30",
       "utterance": "ということは、管理者の次に責任のある立場になられるということで間違いないですか？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -142,13 +154,15 @@
       "role": "counselor",
       "time": "2022-12-25T20:20:38",
       "utterance": "直属の管理者が、そのような方で、さらに責任が増す立場になられる予定ということですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:22:39",
       "utterance": "相談者様が先の事を考えて、しんどいと考えられるお気持ち、よくわかります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -166,25 +180,29 @@
       "role": "counselor",
       "time": "2022-12-25T20:25:18",
       "utterance": "そうでしたか。。そんな態度をとられて、管理者にも、わかってもらえず、体調崩されるほどお辛い思いを抱えてお仕事されているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:26:24",
       "utterance": "お身体にまで、症状がでてしまうとは・・・退職したいとお考えになるのも無理はないと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:27:24",
       "utterance": "会社の他の職員の方は、相談者様と管理者の関係性についてどう感じていらっしゃるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:28:41",
       "utterance": "また、２年前に入った職員の方からの指示を聞かないふてくされた態度はまだ続いているのでしょうか？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,19 +214,22 @@
       "role": "counselor",
       "time": "2022-12-25T20:33:33",
       "utterance": "そうだったのですね。しかし、相談者さんと１対１の時しか態度にださない、さらに酷くなっているとは・・・大変な環境でお仕事されていて、本当に頭が下がります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:34:53",
       "utterance": "お話を伺って、相談者様のお身体が心配です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:35:48",
       "utterance": "動悸の他に何か症状はありますか？また、病院受診などされていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,13 +241,15 @@
       "role": "counselor",
       "time": "2022-12-25T20:38:11",
       "utterance": "うんうん。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:40:34",
       "utterance": "そうですね。とてもつらい状況ですよね。資格もしっかりお持ちなのですね。一旦お話をまとめさせて頂いてよろしいでしょうか・・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -238,7 +261,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:41:55",
       "utterance": "お話をまとめますと、２年前に入職した職員が、相談者様の指示を全く聞かず、ふてくされた態度、険悪な態度をとってくる。管理者はその職員を気に入っており、相談者様の訴えを否定してくる。そのような状態が続いており、将来今よりも責任ある立場になる事に対して不安がある。管理者の家族ぐるみの会社で、他の人にわからないように嫌がらせをされている。その事で、相談者様は体調を崩してしまっているが受診はしていない。年齢的なこともあり、転職は困難なのではないか・・・と考えている。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -250,7 +274,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:43:15",
       "utterance": "ありがとうございます。２つ提案をさせていただければと思いますが、よろしいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -262,13 +287,15 @@
       "role": "counselor",
       "time": "2022-12-25T20:45:22",
       "utterance": "一つは身体に症状がでている事を踏まえ、１度病院受診をすること、もう一つは、実際に転職に向けての情報収集をすること、です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-12-25T20:46:13",
       "utterance": "資格をお持ちとのことで、もうすでに、行動に移されているかもしれませんが・・・いかがでしょうか・・・？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +313,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:49:12",
       "utterance": "そうでしたか・・・病院受診の件は受診予定とのことで安心しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -298,7 +326,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:50:18",
       "utterance": "求人もご覧になったのですね・・・有資格者の転職サイトなども相談されたのですか？？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -310,7 +339,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:52:08",
       "utterance": "うんうん。検索上難しいとお感じになられたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -334,7 +364,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:54:02",
       "utterance": "検索されるだけではなく、相談サービスなどで転職に詳しい方に相談されると、相談者様に転職先が見つかるかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -352,7 +383,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:55:41",
       "utterance": "ただ、お身体が不調の時に人生でかなり重要な転職という決断を早急にするよりも、まずはお身体を整えていただきたいなと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -364,7 +396,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:56:37",
       "utterance": "今回、すこしでも相談者様のお気持ちが楽になったのであれば、幸いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -376,7 +409,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:57:16",
       "utterance": "また、何かありましたら、相談にお越しくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -388,7 +422,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:57:56",
       "utterance": "本日はこれで相談は終了とさせていただいてよろしいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -400,7 +435,8 @@
       "role": "counselor",
       "time": "2022-12-25T20:59:51",
       "utterance": "お仕事の事大変だと思いますが、８年間も現状を耐えてこられた相談者さんなら、現状を変えていけるのではないか・・と感じています。お身体大切に、無理なさらず、何かありましたらまたお越しください。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -412,7 +448,8 @@
       "role": "counselor",
       "time": "2022-12-25T21:00:48",
       "utterance": "（相談者役、ありがとうございました。大変勉強になりました。また、機会がありましたらよろしくお願いいたします。ロールプレイ終了してよろしいでしょうか・・・）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

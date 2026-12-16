@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-08-06T14:21:16",
       "utterance": "（本日はよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-08-06T14:24:48",
       "utterance": "（内容は問いませんが、中年の男性か女性の相談でおねがいできればと思います）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2022-08-06T14:26:04",
       "utterance": "（よろしくお願いします。時間になりましたら始めさせていただきます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2022-08-06T14:30:05",
       "utterance": "こんにちは。相談員です。本日はご相談にお越しくださり、ありがとうございます。はじめにご年齢、性別、相談内容を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2022-08-06T14:31:47",
       "utterance": "ありがとうございます。お話できる範囲で構いませんのでもう少し詳しくお話いただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2022-08-06T14:33:04",
       "utterance": "そうだったのですね。それはお悩みですよね。いつ頃勧められたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,13 +82,15 @@
       "role": "counselor",
       "time": "2022-08-06T14:35:09",
       "utterance": "そうだったのですね。10年前から勧められて、現在まで続けられたのですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-08-06T14:36:10",
       "utterance": "今までどのようなお気持ちで働かれていたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2022-08-06T14:38:36",
       "utterance": "そうだったのですね。お話できることだけで構いませんよ。あなたは早期退職に関してどう感じておられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2022-08-06T14:39:58",
       "utterance": "そうなんですね。どのような点がショックだと感じられましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,13 +134,15 @@
       "role": "counselor",
       "time": "2022-08-06T14:42:11",
       "utterance": "ええ、自分が早期退職の候補にあがったことが驚きというか、ショックだったんですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-08-06T14:44:37",
       "utterance": "10年前から勧められているとのことですが、早期退職をすぐに決めなかった理由などは何かおありなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2022-08-06T14:49:09",
       "utterance": "そう感じておられたのですね。なんとなく続けてこられて今、どうしたらいいかわからないという状況とのことですが何か気持ちに変化があおりだったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,19 +167,22 @@
       "role": "counselor",
       "time": "2022-08-06T14:51:27",
       "utterance": "失礼しました。こちらの解釈が誤っていました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-08-06T14:52:47",
       "utterance": "早期退職をすぐに決めなかったのはなんとなくということでしたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-08-06T14:54:05",
       "utterance": "いまどうしたらいいかわからないという状況とのことですが何か気持ちに変化があおりだったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +194,8 @@
       "role": "counselor",
       "time": "2022-08-06T14:56:31",
       "utterance": "そうなのですね。退職すべきなのか、続けるべきなのかで迷われているのでしょうか？それとももっと別のことで迷われていることがおありですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2022-08-06T15:00:27",
       "utterance": "迷われてはいないのですね。では今一番何が気になりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -202,7 +220,8 @@
       "role": "counselor",
       "time": "2022-08-06T15:03:49",
       "utterance": "そうでしたか。あなたは今早期退職に対してどうお考えですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2022-08-06T15:08:10",
       "utterance": "ええ、10年間頑張ってこられて早期退職をした方がいいと思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,13 +246,15 @@
       "role": "counselor",
       "time": "2022-08-06T15:09:34",
       "utterance": "そうなのですね。どういう選択をすべきか悩みますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-08-06T15:11:25",
       "utterance": "決められないということは今のお仕事に対して何か強い思いがおありなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,13 +272,15 @@
       "role": "counselor",
       "time": "2022-08-06T15:14:34",
       "utterance": "ええ、10年前から早期退職を勧められてはいるものの辞めずに続けられたということなので、お仕事に対して真剣に向き合われてこられたのだと感じました",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-08-06T15:18:16",
       "utterance": "仕事に対しての思いを何かあれば教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +292,8 @@
       "role": "counselor",
       "time": "2022-08-06T15:19:39",
       "utterance": "そうなのですね。ではなぜ今まで頑張ってこれたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +311,8 @@
       "role": "counselor",
       "time": "2022-08-06T15:23:18",
       "utterance": "そうでしたか。今の状況や自分の考えがわからなくなってきたということですかね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -298,7 +324,8 @@
       "role": "counselor",
       "time": "2022-08-06T15:26:12",
       "utterance": "そうなのですね。選択や現状がわからなくなっていることに対してどうしたいとかありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,13 +343,15 @@
       "role": "counselor",
       "time": "2022-08-06T15:28:41",
       "utterance": "すべてをお聞きすることができず、申し訳ございません。本日はご相談ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2022-08-06T15:29:35",
       "utterance": "（ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

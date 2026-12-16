@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-06-12T18:51:00",
       "utterance": "（本日はよろしくお願いします！）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-06-12T18:54:03",
       "utterance": "（お返事ありがとうございます。時間になりましたら始めさせていただきますね♪）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:00:01",
       "utterance": "こんばんは。相談員です。本日はご相談に来てくださりありがとうございます。はじめに、年齢、性別、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:02:07",
       "utterance": "教えていただきありがとうございます。モラハラを受けているとのことですね。もう少し詳しくお話を聴いても良いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:05:15",
       "utterance": "なるほど・・・続けてくださいね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -64,13 +69,15 @@
       "role": "counselor",
       "time": "2023-06-12T19:07:21",
       "utterance": "そうなんですね・・・モラハラの中でも特にお金のことを監視したり制限したりしてこられるのですね・・・それはたまりませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-12T19:07:52",
       "utterance": "他にも何かありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +89,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:11:43",
       "utterance": "そうなんですね。それは腹が立ちますよね。ご自分で貯めてきたお金なのに・・・自分のお金で買うと言っても、「そういうことじゃない」と言われるとのことですが、その続きはなんと言われるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:14:41",
       "utterance": "なるほど、そうなんですね。相談者さんの意見を取り合ってもくれないのですね？それはイライラしますね。お金のこと以外にも何か言われたりしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -118,7 +127,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:17:49",
       "utterance": "そうなんですね。それは傷つきますね。一生懸命やっているのに、報われない感じですね。そんな時はどのようなお気持ちですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -130,7 +140,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:20:46",
       "utterance": "なるほど・・・今は腹が立つという感じなんですね。そのモラハラはどのくらいの期間続いているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +153,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:23:56",
       "utterance": "そうだったんですね・・・3年も長い間、そんなことが続いているのですね。ここまでよく耐えてこられましたね。精神的にかなりダメージが大きいと心配します。肉体的には暴力などはありませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:25:18",
       "utterance": "そうなんですね。少し安心しました。もし他にもお話ししたいことがあればなんでもお話しくださいね。いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +179,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:30:30",
       "utterance": "なるほど、そんな風に悩んでおられるのですね・・・お子さんのことも大事に考えておられるのですね。経済面を考えると離婚は難しいとのことですが、このまま結婚生活を続けることは、大丈夫ですか？お子さんへの影響などはいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +198,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:36:07",
       "utterance": "そうですね。ご自分の意見を相手に伝えるというのはとても大切ですよね。パートナーさんからのモラハラについては、記録などはとっておられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +211,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:38:50",
       "utterance": "そうだったんですね。先ほど、コロナが始まって以来のモラハラとのことでしたが、コロナがあけてもモラハラは減ることはありますか？今はどのような感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,7 +224,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:42:17",
       "utterance": "そうなんですね。早く気持ちが休まる日が来ると良いですね。相談者さんとしては、どうなったら一番理想的ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +237,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:45:56",
       "utterance": "そうなんですね。大事なことですものね。そのことは、話し合いとかできそうでしょうか？難しそうなら、どなたか間に入ってもらえる人はいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +250,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:48:21",
       "utterance": "そうですね。なんとか取り合ってもらえるような方法を一緒に考えていきたいですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -244,7 +263,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:51:36",
       "utterance": "相談者さんは3年もの長い間、パートナーさんからの、特にお金の面やお料理のことで、モラハラを受けてこられました。その中でも、きちんとご自分の意見をしっかりと相手に伝えようと頑張ってこられました。今はすぐに解決方法が見つかったわけではありませんが、これからも継続してお話をお聴きし、一緒に考えていきたいと思います。本日、お話にきてくださり、いかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,7 +276,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:57:07",
       "utterance": "そう言っていただけて、安心しました。ご自分の中に感情を閉じ込めておくのは、とても苦しいことです。いつでも、お話をお聴きしますのでお越しくださいね。自分に優しい時間をたくさん作ってくださいね。頑張りすぎず、気持ちが休まることを願っています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -268,7 +289,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:59:09",
       "utterance": "それでは本日はこれで終了いたします。ご相談にお越しくださりありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -280,7 +302,8 @@
       "role": "counselor",
       "time": "2023-06-12T19:59:46",
       "utterance": "（ありがとうございました！）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

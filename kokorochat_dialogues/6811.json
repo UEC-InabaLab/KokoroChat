@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-05-02T11:57:39",
       "utterance": "こんにちは！まもなくですのでお待ちくださいね",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:00:34",
       "utterance": "こんにちは。相談員です。今日はどのようなご相談ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2024-05-02T12:02:16",
       "utterance": "そうですか。よく落ち込んでしまうのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-05-02T12:04:54",
       "utterance": "たとえばどのような時にそのように感じるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,13 +50,15 @@
       "role": "counselor",
       "time": "2024-05-02T12:07:31",
       "utterance": "なるほど、そうなのですね。落ち込んだ気持ちがしばらく続いてしまい、なかなか回復できなくてしんどいのですね。それはしんどそうですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-05-02T12:10:22",
       "utterance": "なかなか回復できない時ってたとえばどういう時だったか、教えてもらうことはできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:11:50",
       "utterance": "聞くのが遅くなってしまいましたが、年齢、性別を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:12:48",
       "utterance": "ありがとうございます。今は学生さんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -88,7 +96,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:15:05",
       "utterance": "ありがとうございます。お仕事してらっしゃるのですね。落ち込んでしまうと具体的にどういうところに不便を感じていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:18:48",
       "utterance": "そうなんですね。それは結構しんどい状況ですね。昔からそういう窮屈さを感じておられたのでしょうか？具体的にお仕事やプライベートで何か最近ありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,13 +122,15 @@
       "role": "counselor",
       "time": "2024-05-02T12:20:42",
       "utterance": "そうでしたか。長い間お一人で辛抱しておられたのですね。そのような気持ちを抱えて、よく頑張ってきましたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-05-02T12:24:25",
       "utterance": "もしよければお聞かせいただけたらと思うのですが、今どんなことをつらく落ち込むことが多いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +142,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:26:46",
       "utterance": "そうなのですね。なるほど。髪を切るということは髪を切るお仕事なんですね。ミスをしたりすると、落ち込んでしまうのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -142,7 +155,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:30:21",
       "utterance": "失礼しました。理容師さんに自分のリクエストが通じず、髪を切られすぎたりした時、思ってもいない髪型にされてしまった時に落ち込んでしまうのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -154,7 +168,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:31:48",
       "utterance": "なるほど。髪型にこだわる方にしたら、悔しいですよね。そのきもち、わかります。そういう時、なかなか言えませんよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -166,7 +181,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:34:11",
       "utterance": "確かに、そのように自分の気持ちがなかなか通じないことが多いとしんどいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -178,13 +194,15 @@
       "role": "counselor",
       "time": "2024-05-02T12:36:36",
       "utterance": "そうなんですね。でも髪型は大事だと思っている人は多いと思います。そう感じるのは当たり前だと思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-05-02T12:40:26",
       "utterance": "かっこよくしたくて美容室に行っているのですから、希望通りにならなかったら、落ち込むのはわかります。その美容師さんはいつもそのように短めにするのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,13 +214,15 @@
       "role": "counselor",
       "time": "2024-05-02T12:41:40",
       "utterance": "承知しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-05-02T12:43:18",
       "utterance": "では最近、お仕事では落ち込んで困ったことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +234,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:46:06",
       "utterance": "落ち込むと、そこからコミニュケーションがうまく取れなくなってしまうのですね。それは辛いですね。その件で周りに何か言われたりするのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -226,7 +247,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:47:56",
       "utterance": "そこから仕事に支障が出たりするということですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -238,7 +260,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:50:38",
       "utterance": "そのような気分がずっと続いているのですね。そのような気持ちでお仕事に行くのは確かに辛いですね。周りに話してみたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -250,7 +273,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:52:44",
       "utterance": "お母さんに話してみたのですね。そのときは解決されなかった。。。。最近はどうして誰にも相談する気になれなかったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,7 +286,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:54:21",
       "utterance": "そうでしたか。ご自分でなんとかしようとしてこちらに相談してくれたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -274,7 +299,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:55:47",
       "utterance": "ありがとうございます。私もあなたの力になりたいです。落ち込んでしまうきっかけはどういうことが多いと思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +312,8 @@
       "role": "counselor",
       "time": "2024-05-02T12:57:54",
       "utterance": "なるほど、ちょっとしたことなんですね。ご自分で理解なさっているところはすごいと思います。さっき言った髪の長さのことなども、ずっと引きずってしまうのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -298,7 +325,8 @@
       "role": "counselor",
       "time": "2024-05-02T13:00:43",
       "utterance": "でも、ちょっとしたことで落ち込むんだと自己理解しているだけで解決していくような気がするのですが。。。これからも、また一緒にお話ししながら考えていきましょう。今日は残念ながらお時間が来てしまいましたので、また次回続きをお話ししたいと思います。今日はたくさん話していただいてありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -310,7 +338,8 @@
       "role": "counselor",
       "time": "2024-05-02T13:01:25",
       "utterance": "（時間が来てしまいましたので、ここまでになります。本日はありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

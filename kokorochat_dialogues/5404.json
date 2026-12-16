@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-06T13:51:32",
       "utterance": "本日はよろしくお願いいたします。時間になったら始めさせていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-07-06T13:52:13",
       "utterance": "特にありません。なんでも結構です。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:00:05",
       "utterance": "こんにちは。相談員です。はじめに、性別、年齢、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:00:30",
       "utterance": "はい",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:01:34",
       "utterance": "本日はお越しくださり有難うございます。どうしたらいいか分からない、とのことですが、もう少し詳しくお知らせくださいませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:03:03",
       "utterance": "今の職場で居づらいとお感じなんですね。職場の状況をもう少し詳しく教えていただけませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,19 +82,22 @@
       "role": "counselor",
       "time": "2023-07-06T14:04:31",
       "utterance": "はい",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:06:24",
       "utterance": "シフト制で一人ずつが責任を持って小さい飲食店の営業を任されているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:06:57",
       "utterance": "居づらいと感じるのは、どのようなことに対してですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:08:31",
       "utterance": "職場に対して、というのは、一人で営業する、ということに対してですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:09:28",
       "utterance": "失礼しました。職場のどのようなことに対してか、もう少しお知らせ願えませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:10:57",
       "utterance": "６人のシフト制とのことですので、一人で営業している時には他のスタッフと顔を合わせることはないとの理解でよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:11:57",
       "utterance": "他のスタッフとの人間関係で居づらいのではなく、会社の体制などに居づらさを感じるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +161,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:13:09",
       "utterance": "失礼しました。お一人で飲食店を切り盛りされることに関しては特に居づらさは感じられていないのですね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,7 +174,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:14:40",
       "utterance": "では、相談者様はどのような職場であれば、働きやすく、快適だと思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,13 +187,15 @@
       "role": "counselor",
       "time": "2023-07-06T14:16:06",
       "utterance": "今の職場は、なんとなく居づらいんですね。それは、職場に行くのも気が重くなってしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:18:02",
       "utterance": "どうしたらいいか分からないとのことですので、今の会社ではあまりやりがいを感じていらっしゃらないような気がいたしますが、いかがでしょう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -190,7 +207,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:19:54",
       "utterance": "そうですね。間違っていたらすみません。もし、やりがいを感じていらっしゃれば、いづらいと感じられないのでは、と思いました。いかがでしょう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -202,19 +220,22 @@
       "role": "counselor",
       "time": "2023-07-06T14:22:07",
       "utterance": "一人でお店を切り盛りなさるのは、本当に重責だと思います。先月からとのことですので、もう一月の間、そのような状況で働いていらっしゃるのですね。頑張っていらっしゃると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:22:56",
       "utterance": "でも、いづらいと感じていらっしゃるとのことなので、私も何に対して居づらいと感じているのか理解したいですし、少しでもお気持ちが楽になるお手伝いができればと考えております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:26:37",
       "utterance": "シフト制に何かご不満がおありですか？シフトの組み方とか、シフトの時間とか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -226,7 +247,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:27:32",
       "utterance": "シフトに関してではなく、職場に対してなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -238,7 +260,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:28:54",
       "utterance": "はい。最初からそのようにお聞きしています。私の理解が不足して申し訳ありません。職場のどのようなところにいづらさを感じているのか、教えていただけると有難いです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,13 +273,15 @@
       "role": "counselor",
       "time": "2023-07-06T14:31:17",
       "utterance": "大変失礼しました。お顔を合わせないので、人間関係ではないのかと勝手に推察しておりました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:31:56",
       "utterance": "職場の人間関係はどのような感じなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,13 +293,15 @@
       "role": "counselor",
       "time": "2023-07-06T14:34:13",
       "utterance": "５名のスタッフとの人間関係で、何かいづらさを感じ始めてしまったきっかけのようなものはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:35:31",
       "utterance": "６名です",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -286,19 +313,22 @@
       "role": "counselor",
       "time": "2023-07-06T14:36:15",
       "utterance": "そのようにお感じなったことがあったんですね。教えてくださり有難うございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:38:20",
       "utterance": "冷たさが感じられると、あたたかく迎えられていないように感じ、職場にくるのも気が重くなるかもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:39:08",
       "utterance": "月１とのことですが、もう2回目のミーティングもあったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -310,7 +340,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:40:49",
       "utterance": "そうなんですね。シフト制なので、前の方からの引き継ぎの時に、何か冷たさのようなものを感じられているのしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -322,7 +353,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:42:26",
       "utterance": "他のスタッフの方とは顔を合わせる機会はなく、顔を合わせたのは月１のオンラインミーティングの時なのですね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -334,7 +366,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:44:15",
       "utterance": "そうなのですね。人間関係でいづらさを感じていらっしゃるかもしれない、とのことなので、そのオンラインミーティングの時の皆の対応がなんとなく気にかかっていらっしゃる、との理解でよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -346,19 +379,22 @@
       "role": "counselor",
       "time": "2023-07-06T14:44:37",
       "utterance": "有難うございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:45:37",
       "utterance": "オンラインミーティングの時の皆の対応が本当に冷たく感じられたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:47:09",
       "utterance": "今までお話を聴いていて、私が思うことをお伝えしてもよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -370,19 +406,22 @@
       "role": "counselor",
       "time": "2023-07-06T14:50:22",
       "utterance": "他のスタッフから直接いじめられたわけでなく、引き継ぎの時に問題のある対応があったわけではなく、相談者様に直接危害が及ぼされたことも今のところないと理解しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:51:56",
       "utterance": "でも、最初のオンラインミーティングの妙に冷たい感じが引っ掛かり、なんとなくいづらさを感じていらっしゃるとのこと。それは辛いことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T14:54:33",
       "utterance": "でも、他のスタッフも新しく入る方がどんな方かわからなかったので、よそよそしい態度をとってしまったのかもしれません。今度の2回目のオンラインミーティングの時に、相談者様の方から、積極的に相手の懐に入るつもりで、皆といい関係を気付きたいという気持ちをアピールなされてみてはいかがでしょう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -394,7 +433,8 @@
       "role": "counselor",
       "time": "2023-07-06T14:56:35",
       "utterance": "できないのとお考えなのですね。なぜだか教えてもらえませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -406,13 +446,15 @@
       "role": "counselor",
       "time": "2023-07-06T14:58:12",
       "utterance": "失礼しました。高圧的だったかもしれません。申し訳ありません。相談者様のお役に少しでもお役に立ちたい、と気持ちがせいてしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-07-06T15:01:06",
       "utterance": "そろそろ時間となってしまいますが、今日はお気持ちをお話くださって有難うございました。相談者様が、今後どのようにしていったらいいのか、私も一緒に考えていければと思っております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -430,7 +472,8 @@
       "role": "counselor",
       "time": "2023-07-06T15:02:05",
       "utterance": "どうも有難うございました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

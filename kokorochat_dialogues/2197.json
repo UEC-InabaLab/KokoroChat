@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:21:50",
       "utterance": "（こんばんは。本日は宜しくお願いします！お時間になりましたら、始めさせて頂きますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:30:11",
       "utterance": "本日はご相談にお越しいただき、ありがとうございます。よろしければ、あなたの年齢、性別をお聞かせ頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:33:29",
       "utterance": "お答えいただき、ありがとうございます。本日は、どのようなご相談でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:35:20",
       "utterance": "そうなのですね…家にはどなたかと同居されているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:36:27",
       "utterance": "なるほど…いつ頃から、そのように感じていらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:38:56",
       "utterance": "そうだったんですね…それはお辛いですよね…思い当たる原因はどのようなものでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:40:28",
       "utterance": "なるほど…在宅勤務になり、奥さんと一緒にいる時間が長くなったことが原因ということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:41:38",
       "utterance": "そうなのですね…奥さんも在宅勤務なのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:43:09",
       "utterance": "そうなのですね…どういう時にしんどいなと感じられますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:45:09",
       "utterance": "なるほど…それは疲れてしまいますね…どのようなところがストレスになっているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:49:20",
       "utterance": "ええ…仕事もあるし、家にずっといると気分転換がなかなか出来ないですし、辛いですよね…どのようなお仕事をされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,13 +147,15 @@
       "role": "counselor",
       "time": "2021-07-14T19:52:49",
       "utterance": "そうだったんですね…それは気が張った感じで休まらないですね…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T19:52:58",
       "utterance": "あなたのことをなんてお呼びしたら、よいでしょうか？ニックネームでもいいので、教えてくださると嬉しいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:54:45",
       "utterance": "お答えいただき、ありがとうございます。ノンタさんが、在宅で仕事をするときは家のどこでされているのですか？仕事をする用の部屋などはあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2021-07-14T19:58:04",
       "utterance": "そうだったんですね…充分なスペースがない中で、大変ですよね…奥さんと一緒にいるのが、というよりは、在宅勤務で家に籠りっきりになってしまうのが、しんどいという状況でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -178,13 +193,15 @@
       "role": "counselor",
       "time": "2021-07-14T20:01:37",
       "utterance": "なるほど…それはお辛いですよね…たまには一人になる時間も欲しいでしょうし、ノンタさんも奥さんもそのような気持ちになるのは当然だと思いますよ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T20:01:52",
       "utterance": "在宅勤務をしている中で、気分転換になったな、とか、気が休まったときはどのような時でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +213,8 @@
       "role": "counselor",
       "time": "2021-07-14T20:05:28",
       "utterance": "ええ…そうだったんですね…段々と態度が変わってきたのですね…どのような時にそう感じられるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,13 +226,15 @@
       "role": "counselor",
       "time": "2021-07-14T20:08:38",
       "utterance": "そうだったんですね…それは怖いし、辛いですよね…物理的に距離を取る必要があるのかもしれまんせんね…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T20:08:45",
       "utterance": "例えばですが、家以外、カフェや喫茶店、レンタルスペースなどでお仕事をされたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -232,13 +252,15 @@
       "role": "counselor",
       "time": "2021-07-14T20:11:41",
       "utterance": "なるほど…そうだったんですね…そうですよね…また、と思うと余計に疲れてしまいますよね…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T20:11:56",
       "utterance": "態度が変わったことについて、奥さんと話し合ったり、どうして急に態度が変わったのか、聞いたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -262,7 +284,8 @@
       "role": "counselor",
       "time": "2021-07-14T20:17:47",
       "utterance": "そんなことがあったんですね…ノンタさんもそこまでするつもりはなくても、相手の言い方でついやってしまったことで怒られると疲れちゃいますよね…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -274,7 +297,8 @@
       "role": "counselor",
       "time": "2021-07-14T20:19:25",
       "utterance": "ええ…（聞いております）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -292,7 +316,8 @@
       "role": "counselor",
       "time": "2021-07-14T20:21:28",
       "utterance": "ええ…そんなことが…それは大変でしたね…ノンタさんも奥さんも、一人になる時間を意識的に作る時間があるように思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -310,13 +335,15 @@
       "role": "counselor",
       "time": "2021-07-14T20:25:42",
       "utterance": "そうなのですね…奥さんはノンタさんと一緒にいようとするけど、急に離婚を切り出すこともあると…仕事もあるし、奥さんとの関係もあるし、それは疲れて当然だと思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T20:25:51",
       "utterance": "ここまでお伺いしたことを、少しまとめさせて頂きたいのですが、よろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -328,13 +355,15 @@
       "role": "counselor",
       "time": "2021-07-14T20:27:15",
       "utterance": "在宅勤務が続き、ずっと家にいることで奥さんと一緒にいる時間も多くなり、疲れを感じている。また奥さんの態度も怒りっぽくなり、喧嘩をしてしまうし、しんどいなと感じておられる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T20:27:25",
       "utterance": "ここから、疲れた気持ちを解決する方法を一緒に考えたいのですが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -346,7 +375,8 @@
       "role": "counselor",
       "time": "2021-07-14T20:31:55",
       "utterance": "すみません、では今日はここまでにしましょうか？また、いつでも相談に来ていただければ、別の相談員が対応させて頂くことになりますが、今日のお話を確認してから相談に乗ることができますので、安心してご利用くださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -358,13 +388,15 @@
       "role": "counselor",
       "time": "2021-07-14T20:33:01",
       "utterance": "（すみません、時間オーバーしておりますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T20:33:18",
       "utterance": "（提案だけして終了します。すみません！）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -376,19 +408,22 @@
       "role": "counselor",
       "time": "2021-07-14T20:35:30",
       "utterance": "ここで2つ提案なのですが、1つ目は、まず奥さんの気分転換をノンタさんが促してみる。ノンタさんが外で仕事をすることを無駄だと言って出来ないのであれば、奥さんにお友達とカフェでお茶する、行ってみたい場所に行く事を提案してみる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T20:35:43",
       "utterance": "2つ目は、緊急事態宣言もあり、旅行などは出来ないかもしれませんが、お二人で密になるところを避けて、公園などに出掛けてみる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T20:36:19",
       "utterance": "以上になります。出来ることがもしあれば、やってみてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -400,13 +435,15 @@
       "role": "counselor",
       "time": "2021-07-14T20:38:05",
       "utterance": "はい、ノンタさんも無理をせず、何かお話したいことがあれば、またご相談にきてくださいね。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2021-07-14T20:38:26",
       "utterance": "（本日はありがとうございました！時間オーバーすみません。忌憚のないフィードバックをよろしくお願いいたします！）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -424,7 +461,8 @@
       "role": "counselor",
       "time": "2021-07-14T20:38:53",
       "utterance": "（終了します）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

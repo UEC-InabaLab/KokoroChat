@@ -10,13 +10,15 @@
       "role": "counselor",
       "time": "2023-10-09T17:24:03",
       "utterance": "(こんばんは。こちらこそよろしくお願い致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-10-09T17:30:14",
       "utterance": "こんばんは。相談員です。初めに年齢と本日お話したいことを教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-10-09T17:32:52",
       "utterance": "そのように感じられているのですね。お話してくださりありがとうございます。具体的にどういった場面ででそのようなことを感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-10-09T17:36:02",
       "utterance": "そうなのですね。仕事がうまくいっていないと感じていて職場に行くことを考えると辛いのですね。お仕事は何をされているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-10-09T17:39:10",
       "utterance": "そうなのですね。営業のお仕事をされていて、しんどい・辛いと感じるところはどのようなことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2023-10-09T17:43:05",
       "utterance": "上司の方にそのようなことを言われてミスをしてしまって怒られるのですね。　そうなったとき相談者さんはどんな感情になりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2023-10-09T17:44:52",
       "utterance": "そのような感情になるのですね。それは仕事に対してですか？それともそれを言った上司や自分に対してとかでしょうか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2023-10-09T17:48:08",
       "utterance": "自分を責めてしまうような感情になるのですね。それはしんどいことと思います。　ご自身では発達障害なのかもと思っているのですね。病院などには行っていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,13 +114,15 @@
       "role": "counselor",
       "time": "2023-10-09T17:53:14",
       "utterance": "そうでしたか。確かに今インターネットに発達障害について、いろいろな情報がありますものね。ですが、インターネットの情報だけでは信ぴょう性が低いので病院に行って診断してもらってもいいかもしれないですね。もし本当にそうだったら自分の得意不得意が明確になるかもしれないですし。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-10-09T17:54:17",
       "utterance": "話がずれましたが、仕事のことについて相談できる同僚や上司の方はいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,13 +140,15 @@
       "role": "counselor",
       "time": "2023-10-09T17:59:55",
       "utterance": "そうですね。診断されたからといって何かが劇的に変わるわけではないと思いますが、先生やカウンセラーさんと話しながら自分の得意なこと、不得意なことが分かってきて少しは生きやすくなるんじゃないのかな？と思いますがいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-10-09T18:01:01",
       "utterance": "ほとんどされていないのですね。あんまり話せる雰囲気とかではないのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2023-10-09T18:05:04",
       "utterance": "そうですよね。生きやすくなってほしいですよね。まずは病院に行って自分は発達障害なのかどうかを診てもらってから考えるのもいいかもしれないですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -166,7 +179,8 @@
       "role": "counselor",
       "time": "2023-10-09T18:07:37",
       "utterance": "そう感じられているのですね。相談者さんが先ほどすぐ忘れてしまったり、空気が読めないといわれるとミスをしてしまうということでしたがそのようなことを言われて萎縮してしまうということでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,13 +192,15 @@
       "role": "counselor",
       "time": "2023-10-09T18:11:57",
       "utterance": "そうだったのですね。上司の方にそのように責められると焦ってしまいますよね。一生懸命にやっていてもどうしてもミスが出てきてしまうと嫌になる気持ちになるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-10-09T18:13:05",
       "utterance": "相談者さんとしてはどのようになったら少しでもしんどさが軽減されるかも、とお考えでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +212,8 @@
       "role": "counselor",
       "time": "2023-10-09T18:15:26",
       "utterance": "そのようにお考えなのですね。仕事のミスとはどのようなことがありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,7 +225,8 @@
       "role": "counselor",
       "time": "2023-10-09T18:20:13",
       "utterance": "なるほどですね。そのようなミスをしないように何か対策はしていらっしゃるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,7 +238,8 @@
       "role": "counselor",
       "time": "2023-10-09T18:25:13",
       "utterance": "気を付けようとは思っていてもミスをしてしまうのですね。指示されたことに対しては、メモなどを残して記録しておいてお客様に対して失礼なことをいってしまうというのは、言葉を言う前に考えてから話してみるというのはどうかなと思ったのですがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -232,7 +251,8 @@
       "role": "counselor",
       "time": "2023-10-09T18:27:50",
       "utterance": "そうでしたか。1度試してみるのもいいかもしれません。もう少しお話をしたいのですが、そろそろお時間になってしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -244,7 +264,8 @@
       "role": "counselor",
       "time": "2023-10-09T18:29:19",
       "utterance": "次回は今日したお話の続きからできますので、ミスの対策や病院の診断の話など気になることがありましたらまたお話に来てくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -256,7 +277,8 @@
       "role": "counselor",
       "time": "2023-10-09T18:29:59",
       "utterance": "今日はお話していただきありがとうございました。本日の相談はこれで終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -268,7 +290,8 @@
       "role": "counselor",
       "time": "2023-10-09T18:30:27",
       "utterance": "（お疲れさまでした。ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

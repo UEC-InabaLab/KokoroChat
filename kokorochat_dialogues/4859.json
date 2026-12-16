@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-04-05T10:51:03",
       "utterance": "こんにちは、本日はよろしくお願いいたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-04-05T10:55:09",
       "utterance": "お返事ありがとうございます。お時間になりましたら改めて始めさせていただきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:00:13",
       "utterance": "こんにちは、本日はご相談ありがとうございます。まず、性別、年齢、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:01:59",
       "utterance": "教えてくださってありがとうございます。お金の不安ですね。お金に関することは大事ですよね。もう少し詳しく聞かせてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +62,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:04:42",
       "utterance": "お金が足りなくなることに関して不安になるのですね。具体的に、何に使うお金が足りなくなってしまいそうなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:06:20",
       "utterance": "そうですよね。月収、年収、といっても上限があり窮屈な感じもありますよね。なるほど。今は生活や教育で何が不安ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:08:17",
       "utterance": "特に、今現在は不安はないのですね。今はそうではないけど、何が将来を不安にさせていると感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:10:50",
       "utterance": "ありがとうございます。値上がりや雇用問題が起きると、今のままでは、今後足りなくなってしまうのではと心配になってしまうんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:12:17",
       "utterance": "今の職場では昇給や副業などのシステムはいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:14:17",
       "utterance": "副業は認められていなくて、昇給もあるけれどほんの少し、ということであれば、焦りも出てきてしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +146,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:15:21",
       "utterance": "同じ職場の方に相談や、対策をどうしているかなどは聞いたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +165,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:16:54",
       "utterance": "周りの皆さんも、ご相談者様と同じように心配して対策もしていないんですね。それは出口が無いように感じてしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -166,7 +178,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:17:58",
       "utterance": "教育費が将来不安ということですが、お子さんはおいくつで何人いらっしゃるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,13 +191,15 @@
       "role": "counselor",
       "time": "2023-04-05T11:19:17",
       "utterance": "そうだったんですね。それではこれから進学に伴って、学費がたくさんかかりますね。将来への不安は自然なことですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-04-05T11:21:28",
       "utterance": "お子さんにお金のことで不自由させたくないというお気持ちもあると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -202,7 +217,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:24:16",
       "utterance": "そうですよね。お子さんのできるだけ希望通りの進路で幸せに育っていってほしいですよね。ご相談者様の他に、収入のあるご家族はいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +230,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:25:42",
       "utterance": "ありがとうございます。夫さんのお仕事は、昇給や副業はいかがでしょうか？また、そうした相談をお二人でしたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +249,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:28:37",
       "utterance": "そうだったんですね。お二人とも一生懸命働いて、お子さんのことを大切に思って将来のことを一緒に考えて相談したけれども答えが出なかったんですね。それで今日お越しいただいたんですね。ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,7 +262,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:30:20",
       "utterance": "今日はそうした状況の中、どうなったら不安が少しでも軽くなりそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +287,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:35:43",
       "utterance": "ありがとうございます。収入軸ができることがわかれば、不安がなくなるのですね。たとえば、進学に伴う場合でしたら、奨学金ですとか。いま現在困っていないということでしたら、投資をしっかり学んでやっていくですとか。または、仕事をしながら自営業の準備をするとか。そういうことになっていくかと思うのですが、そういったことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +306,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:37:35",
       "utterance": "ええ。ご相談者様の希望に添えていますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -298,7 +319,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:40:20",
       "utterance": "なるほど。閉塞感は無くなるけれど、知らないことを勉強する不安が出てきているんですね。新しいことはできるか心配になってしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -310,7 +332,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:42:15",
       "utterance": "ご相談者様はたくさんの経験をしていくなかで、新しいスキルや知識を身に付けていったことがあると思いますが、そうしたときはどうしていましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -322,7 +345,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:43:50",
       "utterance": "必死でとにかくやり切らないとと頑張ってきたんですね。不安で心が折れそうなときはどうしていましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -340,7 +364,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:45:31",
       "utterance": "そうだったんですね。工夫して、できる方法を見つけてきたんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -358,7 +383,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:47:23",
       "utterance": "過去の頑張って壁にぶつかっても乗り越えてきた自分を思い出して今はどんなことができそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -382,7 +408,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:49:02",
       "utterance": "ありがとうございます。諦めずに、方法を探し続けることなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -400,7 +427,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:52:02",
       "utterance": "ご相談いただいたときは、副業も昇給もほとんど望めなくて不安に閉じ込められていた様子でしたが、今は考えていただいて方法を探すことができそうだとおっしゃっていて、少し雰囲気が軽くなったように感じましたがご本人としてはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -418,7 +446,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:55:30",
       "utterance": "ご相談者様は、一生懸命お仕事をされたうえで、お子さん達の進路を狭めたくないというお気持ちから不安になっていらっしゃいました。本当にお優しく人生と向き合っている方だと伝わりました。夫さんも、ご相談者様と同じように、お子さんや将来のことをしっかり考えている様子でした。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -430,7 +459,8 @@
       "role": "counselor",
       "time": "2023-04-05T11:57:34",
       "utterance": "まだ、安心には遠くてもこれまでたくさんの新しいことを身に付け逆境にも打ち勝ってきたご相談者様自身のことは信じられるのではないかと思いますが、いかがでしょうか？夫さんも同じ方向を向いて協力してくれるのではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -454,7 +484,8 @@
       "role": "counselor",
       "time": "2023-04-05T12:00:38",
       "utterance": "そうだったのですね。お子さんや家族思いのご相談者様ですから、そうした不安も自然かと思います。はい。ぜひ、お二人で協力してみてください。そろそろお時間になってしまいます。記録を残しておきますので、また困ったことがあればお話を聞かせてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -466,19 +497,22 @@
       "role": "counselor",
       "time": "2023-04-05T12:02:47",
       "utterance": "今すぐに何とかしなければいけないという状況ではないということですから、お二人で力を合わせて少しずつできそうなことからやってみてください。これまでも相談したり、信頼しあってきたお二人でしたらきっとうまくできます。ご相談者様自身も、優しく強い方ですから、今度も乗り切れますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-04-05T12:02:59",
       "utterance": "本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-04-05T12:03:35",
       "utterance": "(本日は大変勉強になりました。ありがとうございました。終了します。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -490,7 +524,8 @@
       "role": "counselor",
       "time": "2023-04-05T12:04:12",
       "utterance": "そのようなお言葉が聞けてとても嬉しいです。本当にありがとうございました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -502,7 +537,8 @@
       "role": "counselor",
       "time": "2023-04-05T12:04:51",
       "utterance": "ありがとうございました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

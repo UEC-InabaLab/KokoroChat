@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-02-16T20:51:34",
       "utterance": "こんばんは、今日は夜分遅くにありがとうございます。宜しくお願い致します。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-02-16T20:55:23",
       "utterance": "ありがとうございます。では、時間になりましたらはじめさせて頂きますね。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2022-02-16T20:56:10",
       "utterance": "宜しくお願い致します。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2022-02-16T21:00:06",
       "utterance": "「時間ですので、はじめさせて頂きますね。」本日はご相談ありがとうございます。初めに、年齢と性別から教えていただいて宜しいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:01:29",
       "utterance": "ありがとうございます。今日はどうされましたか？遅くなのでお疲れかもしれませんし、ゆっくりお話下さって結構ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:09:48",
       "utterance": "ええ、ええ。そうなんですね。貴方はお優しい方なんですね。その上司さんへ恩返しをしたいといった所ですかね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -70,13 +76,15 @@
       "role": "counselor",
       "time": "2022-02-16T21:11:59",
       "utterance": "ええ、ええ。貴方は上司さんの事をよく理解されようと考えておいでなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-02-16T21:12:22",
       "utterance": "その上司さんは自分の事はなにも話されないのですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,19 +102,22 @@
       "role": "counselor",
       "time": "2022-02-16T21:13:11",
       "utterance": "素晴らしい！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-02-16T21:13:16",
       "utterance": "理解を深める為にももっと話を聴きたいと思うのは当然だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-02-16T21:13:34",
       "utterance": "その上司さんは女性ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,7 +129,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:16:28",
       "utterance": "うんうん、女性でよく笑う人なのですね。そのような方なら、貴方が話したくなるのもうなづけます。その上司さんが殆ど話されないのはどうしてか、何か心当たりはあるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +142,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:19:19",
       "utterance": "ええ、ええ。なるほど、したくなさそうですか。話さない理由が分かれば、何か話をして下さるきっかけが作れると思いました。話をしないのは貴方以外の方にもですか？例えば、その上司さんよりも上役の方とか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +155,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:21:43",
       "utterance": "うんうん、では、元々、そういう方だという事なのですね。自分の話をしたくなさそうという事ですが、例えば、会議とかで自分の意見も述べられない方ですか？それとも、雑談とかで自分の話をしない感じなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,7 +168,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:23:22",
       "utterance": "なるほど、そうですか。貴方にしたら、もっと話をしてくれて、自分を頼って欲しいとも思いますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -166,7 +181,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:29:12",
       "utterance": "そうなんですね、失礼しました。確かに虚しいと思うのも無理ないですね。今日ご相談に来られたのは、その上司さんをより理解したいけど、どうしたら自分からも話してくれるか悩んでいるからで良かったでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -178,13 +194,15 @@
       "role": "counselor",
       "time": "2022-02-16T21:31:40",
       "utterance": "ええ、私もそう思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-02-16T21:31:58",
       "utterance": "貴方の仰る通り、感じ方は変わると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -196,7 +214,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:33:30",
       "utterance": "例えば、どんな反応とご自分で考えておいででしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,7 +227,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:38:40",
       "utterance": "そうですね、真面目な反応、仕事では大切な事ですね。仕事の話をした時にそういう反応はされてなかったでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -220,7 +240,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:42:02",
       "utterance": "会議や仕事時間では如何でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,7 +253,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:44:23",
       "utterance": "会議や仕事内の話をする時でも、その上司さんの事を理解するのは可能だと思います。色々考えてみたのですが、私から少しお話してもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -244,7 +266,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:45:29",
       "utterance": "コミュニケーションで大切なのは、まず相手の事を理解し受け止める事が大切だと思います。その点、貴方は上司さんを理解しようとされているので大丈夫だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -256,7 +279,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:46:04",
       "utterance": "理解する方法は話を聴くだけとは限らないです。その仕草や行動とか、または表情とか。それと、仕事時間の話でもその方の性格はどこかに出ると思いますが如何でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -268,7 +292,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:48:27",
       "utterance": "例えば、その上司さん、どちらかというと、優しいけど大人しい性格ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -280,7 +305,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:51:04",
       "utterance": "わからないのですね。でも、やはり話し方はゆったりなのですね。逆なら会議でも積極的に発言するかなと思ったので。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -292,7 +318,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:53:28",
       "utterance": "素晴らしいですね！本当に上司さんを理解しようとされていると強く感じます。そんな風に色々と理解しようと考える事は、その方を観る事で可能かと思います。そしたら、自分から話さない理由も何か見えてくるかも知れません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -304,7 +331,8 @@
       "role": "counselor",
       "time": "2022-02-16T21:57:06",
       "utterance": "はい、是非頑張ってみて下さいね。そうやって理解しようとする姿勢が一番大切と思います。その姿勢自体が上司さんにも自然と伝わって、より良い関係にもなれると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -316,13 +344,15 @@
       "role": "counselor",
       "time": "2022-02-16T21:59:42",
       "utterance": "ええ、試されると良いと思います。コミュニケーションの上達にも確かに繋がりますから。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-02-16T21:59:47",
       "utterance": "そろそろ、お時間ですが、今回だけでは話足りなかった部分もあるかと思います。またいつでもご相談に来て下さると私も嬉しいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -334,7 +364,8 @@
       "role": "counselor",
       "time": "2022-02-16T22:00:27",
       "utterance": "ありがとうございます。では、今日はこれで終了させて頂きますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -346,7 +377,8 @@
       "role": "counselor",
       "time": "2022-02-16T22:00:40",
       "utterance": "また宜しくお願い致します。失礼致します。（ありがとうございました。夜分にお疲れ様でした。トラブル以外でのこういう形での人間関係の事例は初めてでした。何だか面白くて新しい勉強が出来ました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -358,7 +390,8 @@
       "role": "counselor",
       "time": "2022-02-16T22:01:46",
       "utterance": "（ありがとうございました。では、ロールプレイを終了してもよろしいでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -370,7 +403,8 @@
       "role": "counselor",
       "time": "2022-02-16T22:02:40",
       "utterance": "（では、失礼致します。また宜しくお願い致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     }
   ],
   "topic": {

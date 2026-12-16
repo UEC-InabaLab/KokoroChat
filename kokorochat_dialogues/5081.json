@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-05-19T09:51:20",
       "utterance": "おはようございます。本日はよろしくお願いいたします。時間になったら始めていきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:00:05",
       "utterance": "こんにちは、相談員です。本日は相談にお越し下さりありがとうございます。ここでは安心してどんなことでもお話ください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:00:22",
       "utterance": "はじめに、年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:02:24",
       "utterance": "教えていただきありがとうございます。強迫性障害か知りたいのですね。もう少し詳しく教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,13 +50,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:05:40",
       "utterance": "手洗いがやめられないのですね。日常生活に支障が出てきているのですね、それはお困りのことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:05:55",
       "utterance": "他に気になっていることはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:07:47",
       "utterance": "塾も行かれているのですね。疲れが溜まっているのですね。睡眠は取れていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:09:33",
       "utterance": "休めている感覚はありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,13 +102,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:11:31",
       "utterance": "そうですか、起きた時からそう思うのですね。毎日しんどいのではないでしょうか？最初のお話で、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:12:13",
       "utterance": "自分が汚いと思い手洗いがやめられないと言っていましたが、いつ頃からですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:13:27",
       "utterance": "みんなが普通にこなしているからと頑張ってきたんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:13:42",
       "utterance": "今年の4月ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:15:00",
       "utterance": "教えていただきありがとうございます。何かきっかけなどあったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,25 +167,29 @@
       "role": "counselor",
       "time": "2023-05-19T10:16:50",
       "utterance": "思い当たることはないのですね。菊花絵がわからないのも辛いことかなと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:17:09",
       "utterance": "先ほどの言葉で気になったのですが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:17:55",
       "utterance": "菊花絵→きっかけです。誤字すみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:18:31",
       "utterance": "自分が汚いとはどういうことかもう少し詳しく教えてもらってもいいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +201,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:20:59",
       "utterance": "食べた後の方が気になるのですね。目に見える汚れが許せない感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +214,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:22:51",
       "utterance": "見える見えないは関係ないのですね。食べたら絶対手を洗いたいのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -208,19 +227,22 @@
       "role": "counselor",
       "time": "2023-05-19T10:24:06",
       "utterance": "周りから変だと言われるのですね。自分でやめたいと思っていてもやめられず、気になっていることなのに、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:24:27",
       "utterance": "そのように言われるには辛かったですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:24:53",
       "utterance": "なぜ食べた後の方が気になってしまうのでしょう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,13 +254,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:29:31",
       "utterance": "変だと思っているが気になったしまうのですね。手がきれいに洗えたという感覚は、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:30:26",
       "utterance": "自分の中ではっきりとした基準があるのですか？何回洗ったらや、何分間洗ったら等",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -250,13 +274,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:31:52",
       "utterance": "はっきりとした基準はなく、落ち着いたらなのですね。教えていただきありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:32:10",
       "utterance": "一回お話の整理をしてもいいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -268,13 +294,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:32:31",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:34:55",
       "utterance": "強迫性障害か知りたいというご相談で今日は来ていただきました。その例として、食後の手洗いがやめられず授業に遅れる等日常生活での困りごとが出てきている。はっきりとした原因はわからないが今年の4月からで、自分でやめたいと思うがやめられなくて困っている。お間違いないでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -286,13 +314,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:36:06",
       "utterance": "ありがとうございます。今ここまでお話をされてみて、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:36:28",
       "utterance": "今特にお話していきたいことは何になりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,7 +334,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:38:29",
       "utterance": "ありがとうございます。そうしましたら、そにことについて一緒に考えていけたらと思います。ちなみにあなたの思う普通とはどのような感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +347,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:40:45",
       "utterance": "手洗いをあんまり気にしない、汚れに対してもっと気楽に、神経質にならずにという感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -328,13 +360,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:42:06",
       "utterance": "みんなと同じくらいの感覚になりたいのですね。もう少しここを具体的にお話したいのですが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:42:37",
       "utterance": "みんなと同じくらいというのはどういう状況かイメージできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -346,13 +380,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:45:05",
       "utterance": "周りのことをよくみられているのですね。具体的に教えていただきありがとうございます。あなた思うみんなや普通は",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:46:17",
       "utterance": "明らかな汚れがあるときに手を洗ったり、そこまで手洗いをしっかりしなくても気にしていないという感じでお間違いないですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -364,7 +400,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:47:35",
       "utterance": "ありがとうございます。今までお話を聞いていて私の感じた事をお話してもいいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -376,13 +413,15 @@
       "role": "counselor",
       "time": "2023-05-19T10:48:10",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-05-19T10:51:03",
       "utterance": "強迫性障害、手洗いのことでお話をしていく中で、あなた自身が思っているみんなや普通と違うことに困っている。自分の考える普通と違っているからやめたいと思うのにどうしても気になってやめることが出来ず理想と現実の間のギャップで悩まれているのかなと感じましたがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -394,7 +433,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:53:35",
       "utterance": "世の中みんな同じということはないですが、みんなと同じくらいのレベルで浮かないようにしたいと思うことは誰でも思うことだと思いますが、あなたは特にそれが気になって仕方がないのかなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -406,7 +446,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:55:30",
       "utterance": "そうですね、遅刻する等今の生活に影響が出てきているので困ってしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -418,7 +459,8 @@
       "role": "counselor",
       "time": "2023-05-19T10:57:30",
       "utterance": "そのように思っているのですね。もっと気楽に楽しめたらいいな思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -430,7 +472,8 @@
       "role": "counselor",
       "time": "2023-05-19T11:00:10",
       "utterance": "普通よりストレスが多い生活というには辛くしんどいと思います。今日は根本的な解決ができていませんが、ここまでお話されてみていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -442,7 +485,8 @@
       "role": "counselor",
       "time": "2023-05-19T11:01:56",
       "utterance": "そうですね。少しでも気持ちが軽くなるように、また一緒に考えていくことが出来たら思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -454,7 +498,8 @@
       "role": "counselor",
       "time": "2023-05-19T11:03:27",
       "utterance": "ここではいつでもご相談していただくことが出来ます。1人で抱え込まずに、またご相談にきていただけると嬉しいです。今日はお話にきて下さりありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -466,7 +511,8 @@
       "role": "counselor",
       "time": "2023-05-19T11:05:06",
       "utterance": "ぜひまた一緒に考えていきましょう。それでは終了メッセージを送らせていただいても大丈夫ですか？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -478,7 +524,8 @@
       "role": "counselor",
       "time": "2023-05-19T11:05:35",
       "utterance": "本日は相談にお越し下さりありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     }
   ],
   "topic": {

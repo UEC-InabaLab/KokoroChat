@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-08-29T10:22:07",
       "utterance": "（こんにちは。時間になりましたら始めさせていただきます。よろしくお願いします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-08-29T10:30:22",
       "utterance": "こんにちは。相談員です。まず初めに年齢と性別、今日相談したいことを教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-08-29T10:34:39",
       "utterance": "お話してくださりありがとうございます。そうなのですね。ご主人との関係のどのようなことですか？お話しできる範囲でいいので教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-08-29T10:38:07",
       "utterance": "そうだったのですね。今も一緒に暮らしているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-08-29T10:45:09",
       "utterance": "そうだったのですね。そのように生活リズムが異なると確かに一緒に暮らしている実感は薄いのかもしれないですね。ご主人と一緒に生活することのどのあたりにお悩みを感じていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-08-29T10:52:58",
       "utterance": "そうだったのですね。確かに家庭の問題や不安などの話し合いができないと困りますよね。普段ご主人との関係はどうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-08-29T10:56:22",
       "utterance": "そうなのですね。ご主人とは定年後や将来のことなどについてお話したりしましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:01:04",
       "utterance": "そうなのですね。定年後のご主人と一緒に生活することを考えると気が滅入るということでしたが、相談者さん的にどうしたいとお考えですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:07:07",
       "utterance": "そのように思われているのですね。相談者さんはどのようなお気持ちを抱えられているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:16:04",
       "utterance": "そういうお気持ちだったのですね。ご主人に頑張って気持ちをお伝えしようとしたことはすごい勇気のいることだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -136,13 +146,15 @@
       "role": "counselor",
       "time": "2023-08-29T11:20:09",
       "utterance": "そうだったのですね。自分の気持ちを伝えても受け取ってもらえないのは辛いですよね。ご主人も今は仕事のことで頭がいっぱいなのかもしれないのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-29T11:20:39",
       "utterance": "お休みの日などに２人で出かけられたりはしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:24:02",
       "utterance": "そうなんですね。これまでのお話を聞いて、お互い仕事や家庭のことで頭がいっぱいになっていて余裕がなさそうに感じました。少しずつでいいので２人でいる時間を増やしてみてはどうかな？と相談員は思ったのですが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -166,7 +179,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:27:47",
       "utterance": "ごめんなさい。相談の途中ですが、そろそろ相談終了のお時間になってしまいました。今日はご主人地との関係性のことについてお話していただきましたが、いかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -178,7 +192,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:29:41",
       "utterance": "今日の相談の続きでも違う相談でも大丈夫ですのでまた何かあったらいらしてください。今日はお話していただいてありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -190,7 +205,8 @@
       "role": "counselor",
       "time": "2023-08-29T11:30:37",
       "utterance": "（お疲れさまでした。ありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

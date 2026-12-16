@@ -10,7 +10,8 @@
       "role": "counselor",
       "time": "2021-05-05T10:58:54",
       "utterance": "こんにちは。お時間になったら始めさせていただきますね。どうぞよろしくお願いいたします。もし差支えなければ、希死念慮のあるCLケースでお願いできれば助かります。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -22,19 +23,22 @@
       "role": "counselor",
       "time": "2021-05-05T10:59:53",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T11:01:38",
       "utterance": "こんにちは、相談員です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T11:01:55",
       "utterance": "最初に年代、性別を教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:02:21",
       "utterance": "今、それくらい辛いお気持ちなんですね・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:03:04",
       "utterance": "教えてくださってありがとうございます。死にたいと思われたのにはどんな思いがあるのか、もう少しお話しできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:04:32",
       "utterance": "そうなんですね・・・。家は、あなたにとって、どんな風に辛いのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:06:31",
       "utterance": "あなたではなく弟のほうばかりかわいがる。それは辛いですね・・・どうやって死のうかな、って考えることある？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,7 +126,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:08:50",
       "utterance": "どうやったら死ねるか、考えるんですね・・・リスカは、どんな風に切るの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +145,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:12:01",
       "utterance": "そっか、切ると楽になれるんですね。例えば、どんな気持ちの時に、切りたくなるのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,7 +158,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:14:06",
       "utterance": "そうですよね。苦しい時は、少しでも楽になりたいですもんね・・・。頻繁に切るのかな。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,7 +171,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:15:32",
       "utterance": "ちなみに、カッターとかは、目に見えるところに置いているの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -172,7 +184,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:17:14",
       "utterance": "なるほど、安心するんですね。でも、ちゃんと、目に見えるところではなく、机にしまっているんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -184,7 +197,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:19:02",
       "utterance": "先ほど、弟ばかりかわいがるという話があったけれど・・・そんな苦しい状態が、どれくらい続いているんでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +210,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:20:37",
       "utterance": "もう、ずっとなんだ・・・それは、辛いですね。両親はあなたに、どんな風に関わるの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,13 +229,15 @@
       "role": "counselor",
       "time": "2021-05-05T11:24:07",
       "utterance": "お母さんはあなたにばかり、勉強のことで怒るんですね。それは、理不尽ですよね・・・。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T11:24:43",
       "utterance": "あなたは、何て返すんですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +249,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:26:38",
       "utterance": "なるほど。お母さんはなんて？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +262,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:27:58",
       "utterance": "そんな・・・すごく傷つきますよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -256,7 +275,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:29:20",
       "utterance": "そんな言われ方したら、勉強を頑張る気持ちもなくなってしまいますよね・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -274,7 +294,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:33:27",
       "utterance": "ええ、きつく言われたら、そう感じてしまいますよね・・・本当は、お母さんにどんな風に接して欲しいと思っているんですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +313,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:35:17",
       "utterance": "そうなんですね・・・すぐにでも死のう、ってくらいに思えるの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -316,7 +338,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:38:01",
       "utterance": "もう死んでしまいたいと思うくらい、辛いんですね・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -328,7 +351,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:40:03",
       "utterance": "そうですよね・・・ずっと苦しい思いをされてきましたものね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -340,7 +364,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:42:41",
       "utterance": "長い間そんな家でのことが続いていたら、つらすぎますよね…あなたを、追いつめていることのなかでも、一番あなたを苦しめているのは、どんなことなんでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -352,7 +377,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:46:14",
       "utterance": "あなたは、お母さんがあなたのことを嫌いだから、辛く当たると考えているんですね・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -364,13 +390,15 @@
       "role": "counselor",
       "time": "2021-05-05T11:47:30",
       "utterance": "そうなんですね・・・お母さんのあなたに対する気持ちを、ずっと気にされているような気がしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T11:48:07",
       "utterance": "あなたは、お母さんのこと、どう思っているんですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -382,7 +410,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:49:17",
       "utterance": "何とも思っていない、そんなお気持ちでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -394,13 +423,15 @@
       "role": "counselor",
       "time": "2021-05-05T11:50:49",
       "utterance": "ええ、今、それくらい辛いお気持ちなんですね・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T11:51:40",
       "utterance": "ここまでのお話を一旦まとめると。ずっと、勉強のことで、あなたばかりが母親からきつく当たられている。母親は私のことが嫌い、もう何もかもどうでもいい、もう逃げ出したいほど辛い。いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -412,7 +443,8 @@
       "role": "counselor",
       "time": "2021-05-05T11:53:51",
       "utterance": "家の中で、あなたはずっとしんどさを抱えてこられた・・・。そんな状況を変えるために、今日は相談にいらしてくれたんですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -430,13 +462,15 @@
       "role": "counselor",
       "time": "2021-05-05T11:58:05",
       "utterance": "そうだったんですね・・・あなたにとって辛いことをお話ししてくれて、ありがとう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2021-05-05T12:00:07",
       "utterance": "ここに来るのにも勇気がいったと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -454,7 +488,8 @@
       "role": "counselor",
       "time": "2021-05-05T12:01:00",
       "utterance": "（ラストまで行きませんでしたが、時間になりましたのでここで終了とさせていただけますか。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -466,7 +501,8 @@
       "role": "counselor",
       "time": "2021-05-05T12:02:20",
       "utterance": "（希死念慮の高いCL役、演じてくださりありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -478,7 +514,8 @@
       "role": "counselor",
       "time": "2021-05-05T12:03:40",
       "utterance": "（ありがとうございました。勉強させていただきました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

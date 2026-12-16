@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2020-12-16T12:55:29",
       "utterance": "こんにちは。相談役のごまです。変更していただき感謝です。本日は、よろしくお願いいたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2020-12-16T12:55:54",
       "utterance": "すみません、カウンセラー役でした。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2020-12-16T12:56:38",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2020-12-16T12:56:56",
       "utterance": "本日はご相談ありがとうございます。はじめに年齢と性別を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2020-12-16T12:57:40",
       "utterance": "ありがとうございます。ちなみにご相談者様を何とおよびしたらよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2020-12-16T12:58:21",
       "utterance": "はなさんですね。ありがとうございます。今日はどうされましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,13 +76,15 @@
       "role": "counselor",
       "time": "2020-12-16T12:59:59",
       "utterance": "転勤ですか。それは環境の変化が大きくて大変でしたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-12-16T13:00:32",
       "utterance": "よろしければ、孤立して辛いということですが、具体的に教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +96,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:02:51",
       "utterance": "はなさんは　知り合いがいない中で孤軍奮闘していらっしゃるんですね。それはお辛いですね。いつ頃から今の場所に住み始めたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,13 +115,15 @@
       "role": "counselor",
       "time": "2020-12-16T13:04:12",
       "utterance": "なるほど。転勤に追い打ちをかけて、ステイホームだったわけですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2020-12-16T13:04:45",
       "utterance": "地域との交流を持つきっかけもつかめない状況だったと。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:05:51",
       "utterance": "それは　はなさんのせいでそうなったわけではないだけに、ぶつけようがない辛さですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:07:16",
       "utterance": "そうでしたか…お子様の学校行事も軒並み中止の状態ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:09:17",
       "utterance": "なかなか、きっかけが掴めない状況ですね。はなさんは以前いらっしゃった場所でなにかに所属されていたり、趣味をお持ちであったり、やってみたいと思うことなどはございますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +192,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:12:02",
       "utterance": "そうでしたか。お仕事仲間などがいて、充実していた生活が一転してしまったのですね。それは喪失感を感じますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -190,7 +205,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:13:36",
       "utterance": "うんうん、社会から孤立した感覚は本当に辛いですよね。今はご主人の仕事の都合で、休日も、ご家族と過ごせない状態なのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -208,7 +224,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:16:06",
       "utterance": "今までの生活とのギャップが大きいですものね。はなさんは可能なら仕事をしたいという思いが強いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -226,7 +243,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:18:26",
       "utterance": "そういう状況があったのですね。確かに、今はお子さんへのサポートも必要な時期かもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -238,7 +256,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:21:02",
       "utterance": "うん、うん。すごくはなさんは頑張っていますよね。我慢せずに、こうやってつらい気持ちを正直に出すことはとても大事なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,7 +275,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:22:04",
       "utterance": "これまでのことを少し整理してよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -268,7 +288,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:23:57",
       "utterance": "はなさんは　今まで住み慣れた場所から初めて離れてしまい毎日一人でとても寂しい思い、孤立感を深めていらっしゃいます。仕事をしたくてもコロナやお子様の学校への行きしぶりもあるため踏み出せない状況、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -280,7 +301,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:24:37",
       "utterance": "でもなんとかこの孤立感から脱却したい、社会とのつながりをもう一度取り戻したいと願っていらっしゃる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -292,7 +314,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:25:53",
       "utterance": "はなさんと、今後、社会との関わり、孤立感から脱出するためにどうしたらいいか一緒に考えたいと思いますが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -304,13 +327,15 @@
       "role": "counselor",
       "time": "2020-12-16T13:26:51",
       "utterance": "一つ提案として、親子で参加できるイベントやクラブなどに体験でもいいのでいろいろ申し込んでみるというのは実現可能そうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-12-16T13:27:26",
       "utterance": "お子さんも新しい場所に慣れるきっかけになるかなと思ったのですが…",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -328,13 +353,15 @@
       "role": "counselor",
       "time": "2020-12-16T13:29:13",
       "utterance": "そうですね、お住いに地域によってはほとんどイベントがないこともありますよね。うーん、残念。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-12-16T13:29:44",
       "utterance": "PTA活動の読み聞かせとかもやっていないですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,7 +373,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:31:50",
       "utterance": "そうでしたか。はなさん　しっかりと行動されていらっしゃって素晴らしいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -364,7 +392,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:33:45",
       "utterance": "そうだったんですね。そんな気持ちも削いでいくコロナのバカヤロウって思いますね。小学校の図書館の整理とかのお手伝いがあれば声かけてくださいとか、学校にお伝えしておくのも一つかなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -376,13 +405,15 @@
       "role": "counselor",
       "time": "2020-12-16T13:36:12",
       "utterance": "少しヒント担ったようでしたら嬉しいです。あと、お子さんの趣味や遊びに付き合ってみるのもいいかなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-12-16T13:36:48",
       "utterance": "ゲームとかするお子さんでしたら一緒にしたり、Youtubeをみるのが好きなお子さんでしたら一緒に見て笑ったり。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -400,7 +431,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:38:17",
       "utterance": "仕事をしていない時間を、今しかないお子さんと向き合う貴重な時間と捉えて、一緒に楽しめることを探す機会としてみるのも一つかなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -412,7 +444,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:39:51",
       "utterance": "子どもの世界に入ってみることが、心から楽しいを感じられる彼らから学ぶ部分かもしれませんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -430,7 +463,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:41:17",
       "utterance": "はなさんが、今後、社会復帰をするときにも、子どもとの時間が、違ったアイデアが浮かんできて、いい仕事のパフォーマンスにもつながるんじゃないかなと、プラスに捉えてみると気持ちが軽くなるかも。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -442,7 +476,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:42:45",
       "utterance": "今日は相談をしてみていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -460,13 +495,15 @@
       "role": "counselor",
       "time": "2020-12-16T13:44:25",
       "utterance": "ありがとうございます。簡単に気持ちが晴れることはないと思いますが、時折、旦那様にもつらい気持ちを打ち明けてガス抜きしながら、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-12-16T13:46:28",
       "utterance": "この社会状況が変化する機会を待つ間をすこしでもストレスを軽くできることを見つけて、家の中にもある楽しみを見つけつつ乗り越えていけたらと願います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -478,7 +515,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:49:17",
       "utterance": "お子さんとの時間も楽しんで、はなさんの心からの笑顔がでるように、祈っています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -490,7 +528,8 @@
       "role": "counselor",
       "time": "2020-12-16T13:49:53",
       "utterance": "時間となりましたのでここで相談を終了してよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -502,13 +541,15 @@
       "role": "counselor",
       "time": "2020-12-16T13:50:44",
       "utterance": "こちらこそ相談いただきありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2020-12-16T13:51:39",
       "utterance": "（今日は本当に変更でご迷惑かけました）（それでは終了します）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

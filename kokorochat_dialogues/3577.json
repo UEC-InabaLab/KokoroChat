@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-06-06T13:52:56",
       "utterance": "（本日は、よろしくお願いします。時間になったら、始めさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-06-06T13:54:54",
       "utterance": "（いえ、ありません。ありがとうございます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:00:08",
       "utterance": "相談に来ていただき、ありがとうございます。はじめに、年齢・性別を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:00:45",
       "utterance": "教えていただき、ありがとうございます。今日はどのようなご相談ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,13 +56,15 @@
       "role": "counselor",
       "time": "2022-06-06T14:02:23",
       "utterance": "消えたいと思うほど、つらい状況なのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:02:57",
       "utterance": "話せる範囲で構いませんので、もう少し詳しく教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:05:48",
       "utterance": "生きる価値がないと思うほどに、苦しくなっているのですね、仕事では、どのような内容があるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:07:41",
       "utterance": "ＳＥさんのお仕事は、非常に覚える内容も多いと聞きます。それだけでなく、お仕事量も多いのではないですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,13 +114,15 @@
       "role": "counselor",
       "time": "2022-06-06T14:11:08",
       "utterance": "ニュースでＳＥさんの仕事を見たことがあり、大変な仕事と感じて、お伝えしてしまいました。決めつけになってしまっていたら、すみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:11:51",
       "utterance": "相談者様は、ＳＥというお仕事は、いつからされているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:13:24",
       "utterance": "そうなんですね。これまでの仕事では、どのように覚えてきていたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +147,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:15:16",
       "utterance": "そうなんですね、メモを無くした後、次に同じ仕事内容が来たときは、どのように対応されるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,13 +160,15 @@
       "role": "counselor",
       "time": "2022-06-06T14:17:31",
       "utterance": "そうなのですね、メモを無くしちゃうのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:19:05",
       "utterance": "メモを無くさないでおこう、と何か工夫されたりしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:21:16",
       "utterance": "そうなのですね。先ほど、メモの場所というよりも、仕事をおぼえることが出来ないというのがお辛いとおっしゃっていましたよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -178,7 +193,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:26:39",
       "utterance": "仕事内容を書いたメモがなくならないような工夫も一緒に考えることできたらと考えながら、お辛いのは、覚えることの出来ない今の状況でいらっしゃるのかと想像しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -196,13 +212,15 @@
       "role": "counselor",
       "time": "2022-06-06T14:29:16",
       "utterance": "そうですよね、、、わかりにくくてすみません。今まで色々工夫してこられたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:29:50",
       "utterance": "それだけ工夫してこられた中、何しても意味が無いと感じたのには、何かきっかけがあったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,13 +232,15 @@
       "role": "counselor",
       "time": "2022-06-06T14:32:53",
       "utterance": "すぐに使いたいと思っている仕事内容を書いたメモを無くすと、落ち込んでしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:33:15",
       "utterance": "相談者様に教えていただいた話を、少し整理してもよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -232,13 +252,15 @@
       "role": "counselor",
       "time": "2022-06-06T14:35:39",
       "utterance": "相談者様は、仕事をなかなか覚えることが出来ずつらい思いを抱えている。現在、ＳＥとして仕事をしているが、その仕事内容を覚えようとメモをとるが、そのメモを無くしてしまう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:37:30",
       "utterance": "お話をお聞きしていると、「メモの置き場所を工夫してみてはどうか」と思ったのですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:38:19",
       "utterance": "置き場所がないのですか、では、今までのメモはどうされていたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,13 +285,15 @@
       "role": "counselor",
       "time": "2022-06-06T14:40:06",
       "utterance": "そうなのですね、どこにしまっていたかを覚えていないのですね。では、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:40:47",
       "utterance": "この時間で、相談者様のメモを置くことが出来そうな場所を１カ所だけ見つけてみませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -280,7 +305,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:42:25",
       "utterance": "パソコンでのメモ機能でファイル保管を１カ所だけすることでもどうかと考えました。置き場所がないから、紙のメモは難しいんですよね。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -298,13 +324,15 @@
       "role": "counselor",
       "time": "2022-06-06T14:44:00",
       "utterance": "そうなのですね・・・。ルールに詳しくなくて、アイデアばかり伝えてしまいました。ということは、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:44:18",
       "utterance": "他の職員さんは、どのようにして覚えているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +344,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:46:45",
       "utterance": "そうなんですね。職場の環境がわかっておらず、教えていただけますか？他の職員さんは、そのメモをどのように管理していますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -334,19 +363,22 @@
       "role": "counselor",
       "time": "2022-06-06T14:51:12",
       "utterance": "そうなのですね、相談者様は、決して仕事が出来ないというわけでないと思いました。メモの保管を工夫することが出来たら、仕事へ負担が少しは楽になるのではと考えました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:51:57",
       "utterance": "メモを何度無くしても、諦めずにメモをもう一度取られていて、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T14:52:33",
       "utterance": "仕事への誠実さを感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -364,7 +396,8 @@
       "role": "counselor",
       "time": "2022-06-06T14:57:53",
       "utterance": "メモを何度もとる行為は、記憶にしやすいそうですよ。なんどもメモを取って仕事を覚えることも一つのやり方かもです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -376,7 +409,8 @@
       "role": "counselor",
       "time": "2022-06-06T15:00:17",
       "utterance": "そうお感じになられているのですね。意味ないと思ってしまうと、苦しくなっちゃいますよね。でも、何度も繰り返しておられる相談者様の粘り強さは素晴らしいと思っています。そろそろ時間になってしまいそうです。相談者様の解決にまでお手伝いできずに、すみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -388,13 +422,15 @@
       "role": "counselor",
       "time": "2022-06-06T15:00:56",
       "utterance": "もしよろしければ、また来て下さいね。一緒に続きを考えさせてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-06-06T15:01:48",
       "utterance": "ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -406,7 +442,8 @@
       "role": "counselor",
       "time": "2022-06-06T15:02:31",
       "utterance": "（勉強になりました。ありがとうございました。了解です。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

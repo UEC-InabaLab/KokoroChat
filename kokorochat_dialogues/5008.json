@@ -4,13 +4,15 @@
       "role": "counselor",
       "time": "2023-05-08T12:26:37",
       "utterance": "（本日は、ありがとうございます。よろしくお願い致します。定刻になったら、始めさせて頂きますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:30:30",
       "utterance": "こんにちは、相談員です。本日はご相談にお越し下さり、ありがとうございます。はじめに、年齢、性別、ご相談内容を聞かせていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -22,7 +24,8 @@
       "role": "counselor",
       "time": "2023-05-08T12:31:41",
       "utterance": "はい（聞いていますので、どうぞ続けて下さいね）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-05-08T12:32:12",
       "utterance": "ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -46,13 +50,15 @@
       "role": "counselor",
       "time": "2023-05-08T12:33:28",
       "utterance": "そうなのですね、環境や人間関係の変化もあり、大変なのではないかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:34:34",
       "utterance": "もし良ければ、ご家族構成などもう少し詳しく聞かせていただいてもよいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,13 +70,15 @@
       "role": "counselor",
       "time": "2023-05-08T12:35:01",
       "utterance": "行き違い、失礼致しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:35:45",
       "utterance": "そうなのですね、ご自身のアイデンティティを感じたいというお気持ちは、とても自然なことだと感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -82,7 +90,8 @@
       "role": "counselor",
       "time": "2023-05-08T12:37:18",
       "utterance": "ええ（どうぞ続けて下さいね）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -94,7 +103,8 @@
       "role": "counselor",
       "time": "2023-05-08T12:39:03",
       "utterance": "ええ、お仕事もやめられたとのことでしたものね。ちたみに、それは、東京から名古屋に移らなければならなかったことが理由でしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,13 +116,15 @@
       "role": "counselor",
       "time": "2023-05-08T12:39:57",
       "utterance": "そうなのですね。相談者さんにとって、大きな決断だったのではないかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:40:45",
       "utterance": "先ほど、自分を取り戻したいと話して下さっていましたが、東京におられたころはいかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +142,8 @@
       "role": "counselor",
       "time": "2023-05-08T12:42:02",
       "utterance": "質問が重なってしまい、申し訳ありませんでした。相談者さんのお返事を待ち、ひとつずつ進めさせて頂きますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -154,13 +167,15 @@
       "role": "counselor",
       "time": "2023-05-08T12:43:36",
       "utterance": "そうでしたか。相談者さんは、そのような世界におられたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:43:48",
       "utterance": "ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -172,7 +187,8 @@
       "role": "counselor",
       "time": "2023-05-08T12:45:24",
       "utterance": "ええ、ええ、そうでしたか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -190,19 +206,22 @@
       "role": "counselor",
       "time": "2023-05-08T12:47:43",
       "utterance": "ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:49:55",
       "utterance": "海外の大学へ行かれたところから、ご自身の本当にやりたい事が見つかり、それに伴い大きな決断・出来事がいくつもあったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:50:37",
       "utterance": "相談者さんはご自身の夢としっかりと向き合って生きてこられたのだと感じました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -226,19 +245,22 @@
       "role": "counselor",
       "time": "2023-05-08T12:52:30",
       "utterance": "本当にそう思います。ご自身でやりたいことを見つけることは、誰もが簡単にできることではなく、相談者さんがご自身のお気持ちを丁寧に確かめながら歩んでこられたからこそ、はっきりとつかみ、行動に繋げてこられたと思うのです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:52:38",
       "utterance": "ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:53:01",
       "utterance": "ご主人のお仕事が影響してきてしまったのですものね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -250,13 +272,15 @@
       "role": "counselor",
       "time": "2023-05-08T12:54:57",
       "utterance": "そうお感じになられているのですね。娘さんのことも気にかけられていることを感じますが、相談者さんの幸せにフォーカスされていることが素晴らしいと感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T12:55:22",
       "utterance": "相談者さんが幸せであることが、娘さんのエネルギーにもなりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -268,7 +292,8 @@
       "role": "counselor",
       "time": "2023-05-08T12:56:20",
       "utterance": "ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -292,19 +317,22 @@
       "role": "counselor",
       "time": "2023-05-08T12:57:24",
       "utterance": "ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:00:25",
       "utterance": "そのようなお考えと出来事があったのですね。お一人で一生懸命育てられてきた中で、そのお気持ちを大切にお仕事やご結婚を決められてきたのに、娘さんたちにそう言われてしまうと、ショックを感じられますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:01:04",
       "utterance": "娘さんたちは、なぜ結婚したくないと思われたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,13 +344,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:03:18",
       "utterance": "なるほど、そうなのですね。私は相談者さんを惨めとは思いません。今は色々大きな出来事が続いているので、身近な人とぶつかることもあると感じますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:03:44",
       "utterance": "ですが、ご主人と喧嘩をされるのは、相談者さんもお辛いですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -346,7 +376,8 @@
       "role": "counselor",
       "time": "2023-05-08T13:05:32",
       "utterance": "そうなのですね。喧嘩の内容はどのようなことなのか、うかがっても構いませんか？もちろん、話せる範囲で大丈夫ですよ。相談者さんのお仕事のことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -364,7 +395,8 @@
       "role": "counselor",
       "time": "2023-05-08T13:06:09",
       "utterance": "ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -388,7 +420,8 @@
       "role": "counselor",
       "time": "2023-05-08T13:09:39",
       "utterance": "そうなのですね。心のすれ違いがあることに気づいておられるのは、さすがだと感じます。ご主人だけのせいにされることもなく、ちゃんと考えようとされているのを感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -400,7 +433,8 @@
       "role": "counselor",
       "time": "2023-05-08T13:10:23",
       "utterance": "ええ、ええ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -412,19 +446,22 @@
       "role": "counselor",
       "time": "2023-05-08T13:12:17",
       "utterance": "そうお感じなのですね。分かり合えない感覚があると、色んなことを考えてしまいますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:13:00",
       "utterance": "それでも、分かり合えるように、これまでたくさん努力もされてきたのではないかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:14:08",
       "utterance": "相談者さんは、「自分を取り戻したい」とお話して下さっていたと思うのですが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -436,13 +473,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:15:32",
       "utterance": "芸能の世界、特にお芝居の世界にまた戻りたいというお気持ちは強いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:16:21",
       "utterance": "お芝居の世界でなら、ご自身を取り戻せそうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -472,13 +511,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:18:41",
       "utterance": "そうなのですね。そのような役者さんを目指してこられたからこそ、相談者さんはご自身についても深く考え、目の前の出来事にもしっかりと向き合うことができておられるのだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:19:12",
       "utterance": "生きがいとおっしゃられる意味がよくわかりました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -490,13 +531,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:20:05",
       "utterance": "それでは、やはりお芝居の世界に戻ること、そしてご自身の目指す役者さんへの道を探求されることが、相談者さんのこれからのエネルギーになると感じるのですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:20:24",
       "utterance": "まずは、ご自身を満たしてあげてはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -514,7 +557,8 @@
       "role": "counselor",
       "time": "2023-05-08T13:21:47",
       "utterance": "なるほど、戻るつもりではおられるけれども、現状とのバランスをお考えなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -526,13 +570,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:23:54",
       "utterance": "なるほど、そうなのですね。戻れるかどうかも経済的なことも、どちらもリスクを背負う部分はあるので、不安になられるのはもっともなことと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:25:36",
       "utterance": "不安ですが、相談者さんはご自身の生きがいになることをはっきりわかっていらっしゃるので、そこは大事にしていきたいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -544,13 +590,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:27:17",
       "utterance": "では、もちろん続きをまたお話することはできますが、今回のご相談の中で、「今の状況で相談者さんの将来につなげるためにできること」を何か一つ考えてみませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:28:04",
       "utterance": "ここまで真摯にお芝居の道を歩まれてきた相談さんなので、ご自身の力を深められることでも、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -562,13 +610,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:28:34",
       "utterance": "行き違い、失礼致しました。先ほどのお話から、続けますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:29:21",
       "utterance": "または、お芝居の道につながる場所や人脈を探す、というのでも構いません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -580,13 +630,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:29:48",
       "utterance": "今の名古屋で活動されるのか、東京に戻られるのかのご希望を具体的にされることや、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:30:32",
       "utterance": "相談者さんの周りの人に、ご自身のお気持ちを知ってもらい、理解してもらうことも、大事な一歩かもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -598,7 +650,8 @@
       "role": "counselor",
       "time": "2023-05-08T13:31:24",
       "utterance": "相談者さんの目指す役者さんのイメージはそのままに、そこへの道のりに繋がりそうな一歩を、一つだけでも今日見つかれば、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -610,7 +663,8 @@
       "role": "counselor",
       "time": "2023-05-08T13:31:54",
       "utterance": "二歩、三歩へと繋がる勇気やエネルギーにもなるかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -628,13 +682,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:32:51",
       "utterance": "なるほど、相談者さんにとって、今の第一歩は、ご主人やお子さんたちに理解してもらうことなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:33:02",
       "utterance": "とても素敵で、とても素晴らしいことだと感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -646,19 +702,22 @@
       "role": "counselor",
       "time": "2023-05-08T13:33:56",
       "utterance": "相談者さんがお持ちの夢や目指す未来は、とても情熱的で、私もとても応援したくなるものですので、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:34:34",
       "utterance": "身近な人は照れや甘えもあり、すぐに理解や応援に結びつかない場合も、もしかするとあるかもしれませんが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:35:14",
       "utterance": "きっとご主人や娘さんにも勇気や明るいパワーを与えるものになるのではないかと、私自身は感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -670,7 +729,8 @@
       "role": "counselor",
       "time": "2023-05-08T13:35:48",
       "utterance": "今日、できる大きな一歩を一緒に考えて下さり、ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -688,7 +748,8 @@
       "role": "counselor",
       "time": "2023-05-08T13:36:23",
       "utterance": "今日のご相談内容は記録に残しておきますので、またお話になりたいときは、いつでもお越し下さいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -700,13 +761,15 @@
       "role": "counselor",
       "time": "2023-05-08T13:36:45",
       "utterance": "こちらこそ、ありがとうございました。お時間、オーバーしてしまい、申し訳ありませんでした。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:37:02",
       "utterance": "それでは、本日の相談を終了させて頂きますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -718,19 +781,22 @@
       "role": "counselor",
       "time": "2023-05-08T13:38:07",
       "utterance": "（本日は本当に、ありがとうございました。お手数をおかけしてしまいますが、率直なFBを頂けると幸いです。また機会がありましたら、どうぞよろしくお願い致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:38:44",
       "utterance": "（それでは、ロールプレイを終了させていただいてよろしいでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T13:40:39",
       "utterance": "（次があると言って下さっていたので、お返事を頂いてはいませんが、こちらで終了させて頂きますね。本当にありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-02-10T09:52:11",
       "utterance": "(おはようございます。本日は、ありがとうございます。10時になりましたら、開始したいと思いますので、よろしくお願いいたします。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2022-02-10T10:00:05",
       "utterance": "（時間になりましたので、始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-02-10T10:00:13",
       "utterance": "はじめまして、相談員です。本日はどうぞよろしくお願いいたします。差し支えなければ、まず最初にご年齢と性別をお知らせ頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:00:35",
       "utterance": "ありがとうございます。では、本日はどういったご相談でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:02:39",
       "utterance": "そうでしたか、それはお困りですね。コロナ禍ということもありますので、不安になりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:04:23",
       "utterance": "お察しします。それは不安ですよね。差し支えなければ、もう少しTaguさんの状況についてお話しいただいてもよいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,13 +76,15 @@
       "role": "counselor",
       "time": "2022-02-10T10:09:34",
       "utterance": "そうだったのですね。リストラはお辛いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-02-10T10:10:44",
       "utterance": "でも、それを乗り越えて、今は就職活動をされてらっしゃるのですね。行動されているのは立派だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -88,7 +96,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:12:20",
       "utterance": "突然だったのですね。それはショックだたと思います。ですが、先ほども書いたようにそれを乗り越えて、行動されているところはご立派だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -100,7 +109,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:16:35",
       "utterance": "何をしたらいいかわからないくらい不安になられているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -112,7 +122,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:19:18",
       "utterance": "では、いっしょに考えていければと思います。就職活動は、どのようにうまくいっていないのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:22:39",
       "utterance": "なるほど、ハロワによい仕事がないのですね。期待外れという感じなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:23:14",
       "utterance": "taguさんが考える「よい仕事」というのは、どういったものでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,7 +161,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:28:02",
       "utterance": "taguさんは、福祉関係のお仕事をやりたいというご希望があるのですね。それは素敵ですね。何か、背景があるのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +174,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:29:26",
       "utterance": "では、なぜ福祉関係のお仕事なのでしょう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,7 +187,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:33:14",
       "utterance": "福祉は人に寄り添うお仕事ですよね。それがご自身にあっているお仕事だと思われているというのは、とてもお優しい方なのですね。どんなふうにご自身にあっていると思われるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +200,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:37:47",
       "utterance": "なるほど、ちょっと難しい質問をしてしまったかもしれません。ただご自身が自分に合っていると思うこと、自分の得意なことを自覚して探すのは、仕事に就くうえでとても正しいことだと思います。taguさんは、どのように思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -196,7 +213,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:40:40",
       "utterance": "福祉は相手も幸せにできる仕事だし、taguさん自身が多くの喜びを味わえるお仕事なんですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -208,7 +226,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:43:30",
       "utterance": "わかりました。最後に一つだけお願いします。何をしていいかわからないという話でしたが、taguさんがすすむべき方向性は少しクリアになったのではないかと思いますが、それはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +245,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:45:17",
       "utterance": "お役に立てずに申し訳ございません。taguさんは、突然のリストラのショックから立ち上がって自分の力で就職活動を始めたという事実があります。行動できる人です。不安はあるかもしれませんが、引き続き頑張ってください。本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -238,7 +258,8 @@
       "role": "counselor",
       "time": "2022-02-10T10:46:48",
       "utterance": "（ありがとうございました。これで終了させていただきます。厳しい評価をお待ちしております。ぜひ、自由記述欄にダメ出しをお願いします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

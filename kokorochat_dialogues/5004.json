@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-05-08T09:52:37",
       "utterance": "おはようございます。お時間になりましたら開始させて頂きます。よろしくお願いいたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-05-08T09:57:12",
       "utterance": "ありがとうございます。では10時に開始させて頂きますね",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T10:00:58",
       "utterance": "改めておはようございます。ご相談ありがとうございます。まず初めにあなた様の年齢と性別を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:01:52",
       "utterance": "ありがとうございます。今日はどうなさいましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:03:21",
       "utterance": "そうですか。モヤモヤをもう少し詳しくお話できますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:05:50",
       "utterance": "退職されたのですね。お疲れさまでした。そしておめでとうございます。自分の好きな勉強を始められたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:07:05",
       "utterance": "これでいいのか？は中身ですか？進み具合ですか？これでいいのかと考えるのはどんな時ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +89,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:08:35",
       "utterance": "好きなことを見つけられて素晴らしいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:10:03",
       "utterance": "好きなことを勉強しているときは没頭されているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:12:43",
       "utterance": "そうなのですね。好きではないけどしなければいけない事についてお話できますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:15:52",
       "utterance": "スポーツ関係を極めたい！素晴らしいですね。でも心理の勉強が好きではないということですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:18:04",
       "utterance": "心理の中でも興味が湧かない分野があるといった感じですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -142,13 +154,15 @@
       "role": "counselor",
       "time": "2023-05-08T10:18:40",
       "utterance": "なるほど。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T10:19:03",
       "utterance": "逆に心理の中でも興味が湧く分野はありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +174,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:22:17",
       "utterance": "先生がいらっしゃるのですね。話が少し戻ります。すみません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -172,7 +187,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:22:50",
       "utterance": "興味が湧かない分野は身近にどなたかそんな経験があったりしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,13 +200,15 @@
       "role": "counselor",
       "time": "2023-05-08T10:24:21",
       "utterance": "身近にはいなかったけど、でも。。。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T10:25:54",
       "utterance": "その分野はお父様を何か思い出す引き金になったりされますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +220,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:26:37",
       "utterance": "ただ興味が湧かないだけ・・・と",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:28:24",
       "utterance": "それでも先生から必要といわれていらっしゃる。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -232,7 +252,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:31:28",
       "utterance": "あります。私もやりたくない分野ももちろんあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -244,7 +265,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:32:31",
       "utterance": "自分の気持ちは横に置いて別人になって取り組みました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -262,19 +284,22 @@
       "role": "counselor",
       "time": "2023-05-08T10:33:31",
       "utterance": "いえいえ、自分の傷を自分で抉るのはとても苦しいので逃避です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T10:34:02",
       "utterance": "だんだん慣れてきました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T10:34:40",
       "utterance": "相談者様もやりたくないのお気持ちはどこから来るのでしょうか・・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +311,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:35:35",
       "utterance": "それが当たり前になったからかな？です。自分の心を別の棚に置くを想像して始めています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -298,7 +324,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:38:07",
       "utterance": "わかりやすい表現ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -310,7 +337,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:39:44",
       "utterance": "そういったクライアントに接することになるのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -322,7 +350,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:42:02",
       "utterance": "そういう経験とはそういうクライアントと接することも大切ということですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -334,7 +363,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:44:40",
       "utterance": "極めたい気持ちと心が拒絶することをやらなければならない。そのお気持ちが霧がかかってモヤモヤなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -352,7 +382,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:47:14",
       "utterance": "確かにモヤモヤ。。。ですね。この年齢と相談者様は仰いますが、これから極めたいと思うことがあるということはまだまだこれからという風に私には聞こえたのですが・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -370,13 +401,15 @@
       "role": "counselor",
       "time": "2023-05-08T10:52:35",
       "utterance": "相談者様がせっかく極めたいと思ったスポーツ関係のお勉強をしながらでもどこまで極めたいのかを考えてみるのは如何でしょう",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-05-08T10:54:06",
       "utterance": "仕事をやりきった方なので相談者様ご自身で極めていけるとお話をしていて感じますが",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -388,7 +421,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:55:20",
       "utterance": "誰かのサポート！それが相談者様の極めたいことなのですね。素晴らしいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -400,7 +434,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:56:32",
       "utterance": "そうですね。ありがとうございます。今日ご相談はいかがでしたか？何かのきっかけになれると嬉しいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -412,7 +447,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:59:37",
       "utterance": "別の棚は本当に自分の頭の中で絵をかいています。それではそろそろお時間です。ありがとうございました。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -424,7 +460,8 @@
       "role": "counselor",
       "time": "2023-05-08T10:59:58",
       "utterance": "失礼します",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     }
   ],
   "topic": {

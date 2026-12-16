@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-01-22T14:11:17",
       "utterance": "こんにちは。今日はご相談ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-01-22T14:17:21",
       "utterance": "よろしくお願いいたします。最初に、年齢、性別を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-01-22T14:17:49",
       "utterance": "ありがとうございます。今日はどうされましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-01-22T14:18:59",
       "utterance": "お仕事場の人間関係で何か困ったことがあったのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -52,19 +56,22 @@
       "role": "counselor",
       "time": "2023-01-22T14:22:09",
       "utterance": "そうなんですね。お話くださりありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-01-22T14:23:06",
       "utterance": "マイナス志向な言葉はいつもだと辛いですね。お相手の方は同僚の方ですか？それとも上司の方ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-01-22T14:24:09",
       "utterance": "それとすみません、あなたのことはなんとお呼びすればよろしいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,13 +83,15 @@
       "role": "counselor",
       "time": "2023-01-22T14:27:56",
       "utterance": "同僚なのに上司というのは、ちょっと複雑な関係ですね。そんな中、ララさんにマイナスな表現ばかりをするというのは、大変な職場環境だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-01-22T14:28:27",
       "utterance": "マイナス志向とは、例えばどんな内容でしょうか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,13 +115,15 @@
       "role": "counselor",
       "time": "2023-01-22T14:36:34",
       "utterance": "それは辛いですね。その方とは最初は同僚だったとのことですが、最初からそのような態度だったのでしょうか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-01-22T14:37:20",
       "utterance": "それとも何かきっかけがあったのでしょうか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,13 +147,15 @@
       "role": "counselor",
       "time": "2023-01-22T14:41:38",
       "utterance": "そうなんですね。ララさんとの関係性が少し変わったあたりから、態度に変化があったんですね。マイナスな表現だけでなく、仕事への考え方もララさんと少し違うように感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-01-22T14:42:13",
       "utterance": "ララさんはチームワークで、お相手は一人で。と。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -160,13 +173,15 @@
       "role": "counselor",
       "time": "2023-01-22T14:44:34",
       "utterance": "私もお二人の間で、価値感や考え方に違いがあるように感じます。今後同じ職場でお仕事を続けて行くとして、お相手の方とどのような関係でやっていきたいと感じますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-01-22T14:45:04",
       "utterance": "もしくは、ご友人のアドバイス通り、独立してもいいかなと感じますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,7 +193,8 @@
       "role": "counselor",
       "time": "2023-01-22T14:46:28",
       "utterance": "途中で終わってしまってすみません。ありがとうございました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

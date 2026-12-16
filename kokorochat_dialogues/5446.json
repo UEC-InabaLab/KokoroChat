@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-13T11:21:24",
       "utterance": "こんにちは。本日はよろしくお願いいたします。時間になったら始めていきます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-07-13T11:30:04",
       "utterance": "こんにちは、相談員です。本日は相談にお越しいただきありがとうございます。ここでは安心してどんなことでもお話ください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T11:30:29",
       "utterance": "はじめに年齢、性別、相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-07-13T11:32:33",
       "utterance": "教えていただきありがとうございます。夫婦関係についてのご相談ですね。どのようなことでお困りですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,13 +50,15 @@
       "role": "counselor",
       "time": "2023-07-13T11:37:26",
       "utterance": "お子さまは成人されて独立、ペットはいるけど夫婦二人の生活で会話もなくただ生活しているだけ。この生活がこのまま続いていくのか、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T11:38:50",
       "utterance": "と思うようになったのですね。モヤモヤした気持ちでお過ごしのことと思います。お辛いですよね。いつ頃からそのように思われているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -70,19 +76,22 @@
       "role": "counselor",
       "time": "2023-07-13T11:42:10",
       "utterance": "喧嘩はなく平穏ではあるけどこのままでいいのか疑問に思われているのですね。1年間もそのような気持ちを抱えてこられたのですね。しんどかったですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T11:42:50",
       "utterance": "そうだったのですね。それでは1年くらい前からそのように思っているけど、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T11:43:52",
       "utterance": "感謝のない寂しさや虚しさ、ご自身存在意義のようなものはもっと前から感じていたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,13 +103,15 @@
       "role": "counselor",
       "time": "2023-07-13T11:49:02",
       "utterance": "そうだったのですね。お子さんがいたときは、お子さんから感謝の言葉があったりして、あまり感じていなかったのですね。今は夫婦二人になり、子どものために何かやったりとか感謝の言葉がない、せっかく食事を作っても何の感想も感謝もなくテレビを見ながら食べられると",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T11:50:17",
       "utterance": "相談者さんのように存在価値や存在意義がわからなくなってしまうかもしれませんね。ちなみにお子さんが独立されたのも1年前くらいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +123,8 @@
       "role": "counselor",
       "time": "2023-07-13T11:55:45",
       "utterance": "夫さんにとって必要な存在なんだろうかと思っていらっしゃるのですね。そのように考えるとしんどくなってしまいますね。会話が少なかったり、感謝の言葉がなかったりするところからそのようにお感じなのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -124,13 +136,15 @@
       "role": "counselor",
       "time": "2023-07-13T12:01:19",
       "utterance": "なるほど。パートナーというよりも家政婦のような感じがするのですね。家政婦だと“私じゃなくてもいいのでは？”という感じがしますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:01:48",
       "utterance": "パートナーとして、どのような関係が築けたらいいと思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,19 +162,22 @@
       "role": "counselor",
       "time": "2023-07-13T12:03:53",
       "utterance": "そのようにお感じなのですね。家事は仕事ではないので報酬も見返りもないですよね。そんな中で、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:04:52",
       "utterance": "感謝の言葉があるだけで少しは報われるような感じがするのではないかと思います。コミュニケーションが取れたらいいなと思っているのですね。今は、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:05:37",
       "utterance": "会話が少ないとおっしゃっていましたが、今はどのような感じなのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,25 +195,29 @@
       "role": "counselor",
       "time": "2023-07-13T12:10:15",
       "utterance": "そうですね、気持ちのこもった言葉が欲しいのではないかと思います。業務連絡のような感じなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:11:24",
       "utterance": "そうですよね、悩まれますよね。子育てが一段落して、相談者さんのように悩み考えられている方はたくさんいらっしゃいます。求め過ぎということではなく、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:12:07",
       "utterance": "それだけ夫さんや家族を思っていらっしゃるからこその悩みだと思うのですがいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:14:37",
       "utterance": "また今までお子さん、家族に尽くされて来たからこそ一段落したタイミングで自分自身ことを見直す機会にもなります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -214,13 +235,15 @@
       "role": "counselor",
       "time": "2023-07-13T12:15:55",
       "utterance": "そうなのですね。自分のことしか考えていないような気がすると、どのような気持ちになりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:16:47",
       "utterance": "状況の変化は必然的に人生を考え直すタイミングとになると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -238,13 +261,15 @@
       "role": "counselor",
       "time": "2023-07-13T12:18:57",
       "utterance": "自分勝手だなと思われるのですね。そのように思うと嫌な感じもするかもしれませんが、自分の気持ちを大切にしたい、ということなのではないでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:20:11",
       "utterance": "自分の気持ちは満たしてあげないと不満が出てきたり、イライラしたり、思い悩んだりしてしまうと思うのですがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -256,13 +281,15 @@
       "role": "counselor",
       "time": "2023-07-13T12:22:37",
       "utterance": "そうなのですね、相談にお越しいただきありがとうございます。今まで結婚、出産等大小様々な状況の変化があったと思います。今はお子さんが独立してこれからの自分の人生を考え直すタイミングなのだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:23:26",
       "utterance": "夫婦関係のことももちろんですが、まずは相談者さん自身がどうしたいのかを向き合っていく事が出来たらと思うのですがいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -274,7 +301,8 @@
       "role": "counselor",
       "time": "2023-07-13T12:25:03",
       "utterance": "はい、その通りです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -286,7 +314,8 @@
       "role": "counselor",
       "time": "2023-07-13T12:27:50",
       "utterance": "はい。長い人生なのでゆっくりとで考える事が出来たらいいと思います。そのお手伝いをまたさせていただけたと思うのですがどうでしょうか？もちろん相談者さんの気が向いた時、いつでもで大丈夫です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -298,7 +327,8 @@
       "role": "counselor",
       "time": "2023-07-13T12:30:18",
       "utterance": "相談員は変わるかもしれませんが、内容は引き継がれるので、今日の続きからお話していただく事が出来ます。子育てが終わって、人生まだまだこれからです。相談者さんがご自身の存在価値や存在意義を見出せるように一緒にまたお話ができたらと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -310,13 +340,15 @@
       "role": "counselor",
       "time": "2023-07-13T12:33:32",
       "utterance": "はい、まだまだ50歳です！ゆっくり人生について考えていきましょう。こちらこそありがとうございました。今日はお時間となってしまいましたが、また次回続きからお話していただけますのでご安心ください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-07-13T12:33:51",
       "utterance": "それでは終了メッセージを送らせていただいても大丈夫でしょうか？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -328,7 +360,8 @@
       "role": "counselor",
       "time": "2023-07-13T12:34:40",
       "utterance": "本日は大切なお気持ちを聞かせていただきありがとうございました。またのお越しをお待ちしております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     }
   ],
   "topic": {

@@ -13,6 +13,7 @@
 
 ## 📢 News
 
+- **[2026-12-16]** Added a dialogue act `tag` to every counselor utterance, using 11 tags such as `OpenQuestion`, `Reflection`, and `Suggest` (see [Dialogue Act Tags](#dialogue-act-tags) below). The tags were automatically annotated by Gemini 2.5 Flash using [this prompt](annotation/dialogue_act_annotation_prompt.txt); see our [JNLP paper](https://doi.org/10.5715/jnlp.33.1955) for details.
 - **[2026-12-15]** Added an utterance-level `is_roleplay_utterance` field to every dialogue. It is `true` for utterances that belong to the role-played counseling session and `false` for out-of-role communication between the participants (e.g., scheduling before the session, technical issues, or closing remarks after it). The labels were automatically annotated by `gemini-4-hydrogen` using [this prompt](annotation/roleplay_annotation_prompt.txt).
 - **[2026-12-15]** The license of KokoroChat has been changed from CC BY-NC-ND 4.0 to **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**. You may now share adapted versions of the dataset (e.g., additional annotations, translations, or derived datasets) for non-commercial purposes, provided that you give appropriate credit and distribute them under the same license.
 
@@ -52,11 +53,35 @@ A **multilingual version of KokoroChat**, including English and Chinese translat
 Each sample contains:
 - A full counseling dialogue with role labels (counselor / client) and message timestamps
 - An `is_roleplay_utterance` flag on each utterance: `true` if it is part of the role-played counseling session, `false` if it is out-of-role communication (e.g., scheduling, technical issues, or closing remarks); automatically annotated by `gemini-4-hydrogen` with the prompt in [`annotation/roleplay_annotation_prompt.txt`](annotation/roleplay_annotation_prompt.txt)
+- A dialogue act `tag` on each counselor utterance (one of the 11 tags listed below; client utterances have no `tag`)
 - Structured client feedback on 20 dimensions (0–5 Likert scale)
 - Flags for ethical concern checks (optional)
 - Predicted topic label (automatically annotated by GPT-4o-mini)
 
 👉 See the `kokorochat_dialogues` folder for the complete dataset.
+
+## 🏷️ Dialogue Act Tags
+<a id="dialogue-act-tags"></a>
+
+Each counselor utterance has exactly one dialogue act tag that represents the counselor's intent, chosen in the context of the preceding dialogue. Tags are also assigned to out-of-role utterances (`is_roleplay_utterance: false`).
+
+The 11 tags are based on the dialogue act tags used in ESConv (Liu et al., 2021) and Anno-MI (Wu et al., 2022). All counselor utterances were automatically annotated by Gemini 2.5 Flash with chain-of-thought prompting, using the Japanese prompt in [`annotation/dialogue_act_annotation_prompt.txt`](annotation/dialogue_act_annotation_prompt.txt). An English translation of the prompt and further details are given in Section 5.3 of our [JNLP paper](https://doi.org/10.5715/jnlp.33.1955).
+
+| Tag | Description | Share |
+|-----|-------------|------:|
+| `OpenQuestion` | A question that allows for a wide range of answers (e.g., "What do you think?") | 21.0% |
+| `ClosedQuestion` | A question that can be answered with yes/no, or where the range of answers is very limited (e.g., "Do you always do that?") | 11.9% |
+| `Paraphrase` | Summarizes the content or facts of the client's story in the counselor's own words to check understanding or organize the conversation | 6.3% |
+| `Reflection` | Captures the emotions or underlying meaning behind the client's words and reflects them back empathetically to clarify the client's feelings and encourage self-exploration | 19.7% |
+| `Affirm` | Affirms the client's strengths, motivations, and abilities, providing reassurance and encouragement | 8.3% |
+| `Suggest` | Proposes actions, ways of thinking, new perspectives, or solutions (e.g., "How about trying ...?") | 7.1% |
+| `Inform` | Provides useful information to the client through data, facts, opinions, resources, or answers to questions | 3.8% |
+| `Backchannel` | Indicates to the client that the counselor is listening (e.g., "Yes," "I see") | 6.7% |
+| `Greeting` | Intended as a salutation (e.g., "Hello," "Nice to meet you") | 2.9% |
+| `Thanking` | Expresses gratitude (e.g., "Thank you") | 4.4% |
+| `Other` | Does not fall into any of the above categories, such as session management or apologies (e.g., "Please wait a moment," "Excuse me") | 8.0% |
+
+Shares are computed over all 306,495 counselor utterances.
 
 ## 🤗 Access on Hugging Face
 

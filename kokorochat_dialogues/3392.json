@@ -4,13 +4,15 @@
       "role": "counselor",
       "time": "2022-04-17T19:54:17",
       "utterance": "こんばんは。承認ありがとうございます。本日はよろしくお願いします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T19:58:26",
       "utterance": "時間になったら一度お声がけします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -22,7 +24,8 @@
       "role": "counselor",
       "time": "2022-04-17T19:58:49",
       "utterance": "行き違い失礼しました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:00:04",
       "utterance": "こんばんは。休日夜分遅くにご相談へお越しくださり、ありがとうございます。本日はよろしくお願いします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:01:03",
       "utterance": "まずはじめに、性別と年齢をうかがえますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:01:36",
       "utterance": "ありがとうございます。本日はどのようなご相談でお越しくださいましたでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:02:25",
       "utterance": "お仕事のことですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -82,19 +89,22 @@
       "role": "counselor",
       "time": "2022-04-17T20:02:46",
       "utterance": "職場で何かあったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:03:57",
       "utterance": "大丈夫ですか？ゆっくりお話しくださいって。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:04:27",
       "utterance": "失礼しました。ゆっくりお話しくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -106,7 +116,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:05:41",
       "utterance": "なるほど、イベントですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -118,7 +129,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:06:36",
       "utterance": "ありますね。私も行ったことがあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -130,7 +142,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:07:57",
       "utterance": "そうなんですね。期間限定のイベントということは、短期就労なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,7 +161,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:10:56",
       "utterance": "なるほど、職場で叱られてしまうのが辛いんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -172,7 +186,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:12:37",
       "utterance": "もっとできると思っても、うまく仕事をこなせないことに悔しさを感じているのでしょうかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -184,7 +199,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:14:49",
       "utterance": "なるほど、求められるのは早さなんですね。先輩に指摘されるのも早さなんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +218,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:17:57",
       "utterance": "大変なんですね。素早く丁寧に、ということですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -214,7 +231,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:19:19",
       "utterance": "先輩からの指摘があって、自身で意識して行った対策などはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -232,7 +250,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:22:11",
       "utterance": "結果はともかく、考えて工夫しているのは、素晴らしいことのように思えます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -244,7 +263,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:23:38",
       "utterance": "素早く丁寧にというポイントをしっかりと伝えられることも、あなたの中に基礎ができているからだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,13 +276,15 @@
       "role": "counselor",
       "time": "2022-04-17T20:24:49",
       "utterance": "もっと早く仕事ができたらという悩みを抱えておられるのも、大きな向上心があるが故だと感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:26:08",
       "utterance": "当たり前のことなのかもしれませんが、それを強く他人に伝えられるのは、素晴らしいことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -280,19 +302,22 @@
       "role": "counselor",
       "time": "2022-04-17T20:28:00",
       "utterance": "人のことをちゃんと考えておられるのも、接客業では大事なことのように思います。私もあなたのように、思いやりがある店員さん接客してもらいたいなと感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:28:17",
       "utterance": "頑張っていると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:29:07",
       "utterance": "先輩や周りの方に、褒められたりする点はありませんか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -304,7 +329,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:31:55",
       "utterance": "なるほど、丁寧さは評価してもらえているのですね。その点においては、やはり嬉しいのではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -316,19 +342,22 @@
       "role": "counselor",
       "time": "2022-04-17T20:34:18",
       "utterance": "そんなことはないと思いますよ。一般論になってしまいますが、100個物を売っても、100件のクレームになっては意味がありませんし、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:35:14",
       "utterance": "10個の物を丁寧に売って、10件の感謝の言葉をもらう方が尊いよいな気がします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:38:03",
       "utterance": "評価してもらえる点が一つでもあるなら、向いていると自信を持ってもいいのではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -346,7 +375,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:39:32",
       "utterance": "なるほど、そういう厳しい現実とも向き合う必要があるんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -358,13 +388,15 @@
       "role": "counselor",
       "time": "2022-04-17T20:41:16",
       "utterance": "そうですよね、商売ですもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:41:23",
       "utterance": "例えば、あなたの丁寧さが損なわれない範囲で、小さな目標を立てて、それを達成していくというのはどうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -376,19 +408,22 @@
       "role": "counselor",
       "time": "2022-04-17T20:43:15",
       "utterance": "例えば、イベント期間が終わるまでに、一日何件対応できるようになりたいか？などを決めて、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:44:29",
       "utterance": "そのためには、一日どのくらいのペースで対応件数を上げればいいか？を考えます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:46:13",
       "utterance": "実際にやってみると、達成できなかったり、先輩に叱責されてしまうこともあるかもしれませんが、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -400,13 +435,15 @@
       "role": "counselor",
       "time": "2022-04-17T20:49:29",
       "utterance": "まずは、どうすれば前回より一件多く対応できるか？を深く考えることに集中して、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-04-17T20:50:46",
       "utterance": "うまくいった時があるのであれば、その時はどうしてうまくいったのかを掴んでいくことが大切なように思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -418,7 +455,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:53:29",
       "utterance": "おっしゃる通りだと思います。せっかくですから、あなたの良さである丁寧さを活かして、少しずつレベルアップしていくことが大切だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -430,7 +468,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:55:05",
       "utterance": "きっとうまくいくと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -442,7 +481,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:55:59",
       "utterance": "終了のお時間が近づいてまいりましたが、最後に何かおっしゃりたいことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -454,7 +494,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:56:59",
       "utterance": "さようでございますか。また何かお悩みのことがありましたら、お気軽にご相談にお越しください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -466,7 +507,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:57:54",
       "utterance": "本日はありがとうございました。ご健闘を心より願っております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -484,7 +526,8 @@
       "role": "counselor",
       "time": "2022-04-17T20:58:53",
       "utterance": "(相談者役、お疲れ様でした。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

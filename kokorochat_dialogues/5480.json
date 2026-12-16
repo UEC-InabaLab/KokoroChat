@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-07-18T09:50:38",
       "utterance": "(こんにちは。本日は、よろしくお願いいたします。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-07-18T09:53:24",
       "utterance": "(お気遣いいただき、ありがとうございます。どのようなクライアントでも大丈夫です。よろしくお願いいたします。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2023-07-18T09:55:33",
       "utterance": "(はい。では、１０時になりましたら、お声がけさせていただきますね。よろしくお願いいたします。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-07-18T10:00:03",
       "utterance": "こんにちは。相談員です。ここでは、どんなことでも安心してお話ください。まず初めに、年齢、性別、相談内容をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +62,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:02:11",
       "utterance": "ありがとうございます。これからのことについてお悩みなのですね。どうしたらいいか分からないと、不安ですよね・・。具体的には、どのようなことに関してでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +75,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:04:30",
       "utterance": "なるほど。そのような状況なのですね。それは、お辛いですね・・。引きこもっているということですが、体調などは大丈夫ですか・・？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -82,7 +88,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:06:46",
       "utterance": "そうでしたか・・。先が見えない状況だと、余計にしんどいですよね。。心配なのですが、食欲や睡眠時間は、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:11:38",
       "utterance": "ええ。相談者さんが、今日、ここに来てくださって、本当によかったです。しんどい中、ここに来るのも大変ですよね・・。そうなのですね。・・あまり眠れない感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:15:55",
       "utterance": "うんうん、そう感じられているのですね。睡眠が満足に取れていないと、身体もだるくなってきてしまいますよね・・。ちなみに、仕事は、どのような理由から辞めたいなと思いましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,7 +139,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:22:22",
       "utterance": "ええ。そのようの思われているのですね・・。ギャップや、上司との関係にも悩んでいたけれど、短期間で辞めてしまった・・。不安ですよね・・。ちなみに、どのような点で、会社と合わないなと感じられていましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +152,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:28:11",
       "utterance": "そうだったのですね・・。何の指導もないまま、頑張れと言われても、混乱ばかりでしんどいですよね・・。お辛かったと思います・・。ここまで、会社のやり方についていけず辞めたけれど、これからどうしていけばいいのか分からないということをお話いただきました。ちなみに、今一番困っていることや、ここでお話したいことは、どのようなことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +171,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:33:07",
       "utterance": "うんうん。これからどうしていけばいいのか・・沢山悩まれましたよね・・。ちなみに、お金の不安とは、どういったことでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,7 +184,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:36:21",
       "utterance": "なるほど。。それは、困ってしまいますね・・。相談者さんは、どうしていきたいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +197,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:40:14",
       "utterance": "うんうん。そう感じられているのですね。ここに相談に来られたのも、大きな一歩です。力の限り、サポートさせていただきます。ちなみに、インターネットでの仕事の募集や、ハローワークは大きな情報源かなと思うのですが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +210,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:45:51",
       "utterance": "不安ですよね。大丈夫です。まず、ハローワークは、国が運営している就労支援サービスです。相談者さんのように、就労意欲のある方々に、ぜひ働いて欲しいと国が考えているんです。また、相談者さんのお辛かった経験も踏まえて、どのような職種で働いていきたいか、どういった職場環境で働いていきたいか、そのペースはどうかという相談者さんの気持ちを整理していくことは、ここでご相談していただくことが可能です。意外と、色んな場所にサポート体制はあります。いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -208,7 +223,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:53:21",
       "utterance": "事務職で働かれていたことも、私は立派な職位歴だと思います。お金の不安がある、ということですので、まずは就労と考えるのも選択肢の一つです。それと同時に、少し興味を持てたり、職場環境も意識して仕事を探してみるということも選択肢の一つ。相談者さんの手の中にいつでも選択する権利があります。今日、できそうなことは何か思いつきますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +236,8 @@
       "role": "counselor",
       "time": "2023-07-18T10:59:33",
       "utterance": "うんうん。それもいいですね。ぜひ、調べてみてください。そして、今日ここに来られた自分を十分褒めてあげてください。とても勇気と行動力のいることで、疲れたと思います。頑張ったら、自分を沢山褒めて、休ませてあげてくださいね。少し心配なのが、相談者さんの体調です。睡眠不足は、二日酔いと同じくらい脳にダメージがあります。また、何もしてないから疲れない、ということはないと私は思います。身体ではなく、あれこれ不安なことを考えてしまうと、脳が休まっていないからです。行動しないから、不安になって、また考えてしまうということもありますので、自分と相談して適度に頑張ってみてくださいね。また、ここで就労に関する不安や、進路について話していくこともできますので、また来られた際は、ぜひ相談者さんの気持ちをお聞かせくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -232,7 +249,8 @@
       "role": "counselor",
       "time": "2023-07-18T11:01:33",
       "utterance": "なんとかしようと今日ここにくることができた相談者さんなら、きっと大丈夫です。しんどくなったら、またここに来て、ぜひ、一緒に考えていきましょう。では、本日は終了の時間ですので、終了のメッセージを送らせていただきます。大丈夫でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -244,7 +262,8 @@
       "role": "counselor",
       "time": "2023-07-18T11:03:18",
       "utterance": "ありがとうございました。また、いつでもお越しくださいね。では、終了のメッセージを送らせていただきます。(大変勉強になりました！ありがとうございました！)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

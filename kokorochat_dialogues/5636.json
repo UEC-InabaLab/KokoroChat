@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-08-19T11:23:23",
       "utterance": "こんにちは。本日はよろしくお願いいたします。お時間になりましたら始めさせていただきますね。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-08-19T11:30:17",
       "utterance": "こんにちは。相談者です。本日はお越しくださりありがとうございます。はじめに、年齢と性別をお伺いしてもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2023-08-19T11:32:22",
       "utterance": "お答えいただき、ありがとうございます。本日はどのようなご相談でしょうか？お話しやすいところからで、大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-08-19T11:33:30",
       "utterance": "(始めの相談員→相談者、間違えてしまいました。すいません)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -52,13 +56,15 @@
       "role": "counselor",
       "time": "2023-08-19T11:35:52",
       "utterance": "そうなんですね。それは、相談者さんとしては辛いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-19T11:37:03",
       "utterance": "夫さんは、相談者さんと知り合ってからずっと喫煙されてるんでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2023-08-19T11:38:39",
       "utterance": "そうだったんですね。相談者さんは、夫さんが喫煙されてる時はどのような気持ちになりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,19 +89,22 @@
       "role": "counselor",
       "time": "2023-08-19T11:41:54",
       "utterance": "そのように感じていらっしゃるのですね。確かにタバコは有害なものですよね。夫さんの身体をご心配になられるお気持ち、よくわかります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-08-19T11:43:12",
       "utterance": "現在は、ご家族の前で喫煙しない夫さんの努力を理解されていて相談者さんは、お優しいですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-08-19T11:45:13",
       "utterance": "相談者さんは、喫煙のことについて、夫さんにどのように気持ちをお話してるのでしょうか？お話しやすいところで大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +116,8 @@
       "role": "counselor",
       "time": "2023-08-19T11:47:47",
       "utterance": "そう感じるのも自然なことかと思います。相談者さんは、喫煙されていないというなかで喫煙者の気持ちを理解されようという姿勢は、素敵だなと私は思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -124,7 +135,8 @@
       "role": "counselor",
       "time": "2023-08-19T11:51:22",
       "utterance": "なるほど。。教えていただきありがとうございます。夫さんを思いやるお気持ちが感じられます。相談者さんのお気持ちに、夫さんはどのようにお話になりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,7 +148,8 @@
       "role": "counselor",
       "time": "2023-08-19T11:54:17",
       "utterance": "そうなんですね。夫さんは相談者さんのお気持ちは理解しつつもタバコを止めることが出来ないという感じでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -148,7 +161,8 @@
       "role": "counselor",
       "time": "2023-08-19T11:58:29",
       "utterance": "そうでしたか。。相談者さんも夫さんも、お互いを思いやりご家族を大切にされてるのをとても感じます。だからこど、タバコをやめて欲しいという相談者さんのお気持ちもよくわかります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -160,7 +174,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:02:21",
       "utterance": "そのように感じていらっしゃるのですね。長い間、喫煙をされている夫さんの健康面を考えてタバコをやめて欲しい。でも精神的にタバコを止めるのが正解なのか悩まれている。そのような感じでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -178,7 +193,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:05:58",
       "utterance": "すいません。依存症と書かれていたので、精神的にもタバコを必要とされているのかと思ってしまいました。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -190,7 +206,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:09:11",
       "utterance": "相談者さんの中でも、色々なお気持ちがあるのですね。。相談者さんや、お子さんのためにもまた、夫さんの健康のためにもタバコをやめてもらうのが一番いいのかなと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -202,7 +219,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:12:26",
       "utterance": "そうですよね。今まで夫さんは禁煙外来は行かれたことはありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +232,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:15:27",
       "utterance": "そうなんですね。一つの提案として禁煙外来に行くのもいいかなと思います。医師や、看護師が並走者としてサポートをしてくれます。先ほどのお話で、夫さんは相談者さんのお気持ちを理解されているからこそ、どこかにやめたいなという感情もあるのかなと思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -232,7 +251,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:19:38",
       "utterance": "そうだったんですね。相談者さんも、考えられていたんですね。おそらく、タバコをやめるという事に戸惑うお気持ちがあるのかもしれません。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -244,19 +264,22 @@
       "role": "counselor",
       "time": "2023-08-19T12:22:40",
       "utterance": "そうですね。辛いことだと思いますが、プロである医師や看護師にその辛さをサポートしてもらいつつ",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-08-19T12:23:27",
       "utterance": "相談者さんも、家族としてのかかわり方を聴いてみるのもいいかもしれません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-08-19T12:24:16",
       "utterance": "ちゃんと夫さんの話を聴いてみようとされる、相談者さんのお気持ち、とても大事なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -268,7 +291,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:26:16",
       "utterance": "そうですね。お互いを大切にされる相談者さんのご家族だからこそ、乗り越えられると思いますし、応援したいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -286,7 +310,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:28:03",
       "utterance": "そうですね。とても素敵なお考えをお持ちだと思います。私も応援しています。もうすぐで終了の時間になりますが、お話足りないところはありますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -298,7 +323,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:29:36",
       "utterance": "また、何か思う事、感じる事などありましたらいつでもお話にいらしてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -310,7 +336,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:31:23",
       "utterance": "はい、いつでもいらしてください。それでは、相談を終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -322,7 +349,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:32:08",
       "utterance": "(本日は、貴重なお時間を頂きありがとうございました。大変勉強になりました)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -334,7 +362,8 @@
       "role": "counselor",
       "time": "2023-08-19T12:33:30",
       "utterance": "(では、ロールプレイを終了させていただきます)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",

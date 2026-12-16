@@ -4,13 +4,15 @@
       "role": "counselor",
       "time": "2024-02-09T11:25:49",
       "utterance": "（こんにちは、本日はよろしくお願いいたします。時間になりましたら始めさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:30:13",
       "utterance": "こんにちは、相談員です。はじめに年齢、性別、今日の相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2024-02-09T11:32:03",
       "utterance": "教えてくれてありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:32:23",
       "utterance": "それは、とても怖い思いをしましたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:32:52",
       "utterance": "ケガの具合はどうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,13 +81,15 @@
       "role": "counselor",
       "time": "2024-02-09T11:33:50",
       "utterance": "うんうん、それは、とても痛かったよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:34:12",
       "utterance": "お母さんとかには、そのことを伝えてるのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -94,7 +101,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:34:40",
       "utterance": "そうなんですね。なんて言ってくれましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +114,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:35:49",
       "utterance": "お母さんは、かばってくれないのかな？お兄ちゃんは、何年生？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:38:09",
       "utterance": "それは、つらいねお母さんもたたいてくるの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -148,19 +158,22 @@
       "role": "counselor",
       "time": "2024-02-09T11:39:33",
       "utterance": "そうだったんですね。それは悲しいよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:40:02",
       "utterance": "ご家族のことを教えてくれますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:40:19",
       "utterance": "何人家族かな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,13 +191,15 @@
       "role": "counselor",
       "time": "2024-02-09T11:41:30",
       "utterance": "うんうん、お母さんと、相談者様の２人暮らしなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:41:53",
       "utterance": "お母さんは、どんなお仕事をしてるのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -202,7 +217,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:42:33",
       "utterance": "そっか、何時に家に帰ってくるの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -214,7 +230,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:44:00",
       "utterance": "それは、寂しいよね。夜、何時ぐらいにお母さんは帰ってくるの？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,7 +249,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:44:55",
       "utterance": "そうだったんですね。夜ご飯とかはどうしてるのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +262,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:46:27",
       "utterance": "すごいね、自分で作れるんだね。でもお母さんに作ってほしいよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -262,7 +281,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:47:21",
       "utterance": "うんうん、そうなんだね。それは嬉しいよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -274,13 +294,15 @@
       "role": "counselor",
       "time": "2024-02-09T11:47:56",
       "utterance": "ハンバーグ好きなんだね。そうなんだね。お母さん忙しいんだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:48:16",
       "utterance": "お母さんのこと、好き？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +314,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:49:12",
       "utterance": "うんうん、どんなところが好き？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -310,7 +333,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:50:57",
       "utterance": "そっか、そっか、それは嬉しいね。今は、してくれないんだね。もっとしてほしいよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,7 +346,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:52:07",
       "utterance": "その、お兄ちゃんがたたいてくる時、お母さんはどんな顔してるかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -334,19 +359,22 @@
       "role": "counselor",
       "time": "2024-02-09T11:53:32",
       "utterance": "そうだよね、たたかれている時は自分を守ることでいっぱいだよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:54:13",
       "utterance": "そのお兄さんはどんな人かな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:54:52",
       "utterance": "見た目とか。どうんな感じだろう",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -364,7 +392,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:55:13",
       "utterance": "いつも同じ人？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -376,7 +405,8 @@
       "role": "counselor",
       "time": "2024-02-09T11:55:29",
       "utterance": "そうなんだね、見た目が怖いのね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -394,13 +424,15 @@
       "role": "counselor",
       "time": "2024-02-09T11:57:17",
       "utterance": "うんうん、そうだよね、痛いよね。相談者さんのお悩みは、叩かれたくないことで良いのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:57:41",
       "utterance": "一番嫌なことはどんなこと？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -412,13 +444,15 @@
       "role": "counselor",
       "time": "2024-02-09T11:58:22",
       "utterance": "うんうん、そうだよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T11:58:58",
       "utterance": "相談員の心配してることがあるのだけれど、伝えても良いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -430,25 +464,29 @@
       "role": "counselor",
       "time": "2024-02-09T11:59:29",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:00:05",
       "utterance": "相談者様のアザがとても心配です。叩かれていることがとても心配です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:00:33",
       "utterance": "どうしたら、叩かれることがなくなるだろうね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:00:52",
       "utterance": "一緒に考えても良いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -466,13 +504,15 @@
       "role": "counselor",
       "time": "2024-02-09T12:01:14",
       "utterance": "ありがとう",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:01:51",
       "utterance": "相談者様の家の近くに交番はありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -484,7 +524,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:04:05",
       "utterance": "そっか、うんうん。もし、交番を見かけたらそのアザをおまわりさんに見せてあげてほしいのだけれど、できそうですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -502,7 +543,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:05:26",
       "utterance": "うん、ぜひそうしてくださいね。そうですよね。それから、担任の先生にもこのことを伝えられるかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -514,7 +556,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:06:31",
       "utterance": "なるほど、、、。知られてしまうのが心配なんだね？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -526,13 +569,15 @@
       "role": "counselor",
       "time": "2024-02-09T12:07:05",
       "utterance": "うんうん、そうだよね、知られるのは嫌だよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:07:30",
       "utterance": "学校に、スクールカウンセラーはいるかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -544,7 +589,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:08:40",
       "utterance": "そうなんですね。スクールカウンセラーにこのことを伝えられそう？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -556,7 +602,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:10:07",
       "utterance": "そっか、そっか。ぜひ伝えてくださいね。他には、相談できそうな大人の人はいるかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -568,7 +615,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:11:12",
       "utterance": "うんうん、よかった。ぜひ相談してみてくれますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -580,13 +628,15 @@
       "role": "counselor",
       "time": "2024-02-09T12:11:49",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:12:32",
       "utterance": "ちなみに、おばあちゃんとか、しんせきの方とかのことを教えてくれますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -604,13 +654,15 @@
       "role": "counselor",
       "time": "2024-02-09T12:13:26",
       "utterance": "そうだったんですね。それは悲しかったね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:14:00",
       "utterance": "なるほど。今日も寒いけどお部屋はあったかい？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -622,7 +674,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:16:00",
       "utterance": "うんうん、お布団の中は相談員も大好き。こたつとか、ストーブとかはつけられてるのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -634,7 +687,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:17:48",
       "utterance": "そうだね、確かに危ないね。そうすると、今寒いんじゃないのかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -646,13 +700,15 @@
       "role": "counselor",
       "time": "2024-02-09T12:18:28",
       "utterance": "そっか、強いんだね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:19:18",
       "utterance": "そして、今日ここに相談しに来てくれたことも相談員は強い男の子だなと思いましたよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -664,7 +720,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:20:23",
       "utterance": "うん、だって今日まで辛いことがあっても耐えてこられたんだもの。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -676,7 +733,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:22:13",
       "utterance": "そうだよね。ほんとに嫌だよね。今日とか明日とか、このことを相談してくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -688,13 +746,15 @@
       "role": "counselor",
       "time": "2024-02-09T12:22:51",
       "utterance": "そしたらきっと、嫌なことが小さくなっていくと思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:23:09",
       "utterance": "ありがとう、約束してくれて。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -706,19 +766,22 @@
       "role": "counselor",
       "time": "2024-02-09T12:23:29",
       "utterance": "相談員は、少し安心しました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:23:37",
       "utterance": "そして、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:24:15",
       "utterance": "相談とかできたら、またはできなかったとしてもまた、ここに来てくれますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -730,7 +793,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:25:52",
       "utterance": "ありがとうございます。時間が少なくなってきたけど、あと心配なことやお話ししたいことはある？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -742,13 +806,15 @@
       "role": "counselor",
       "time": "2024-02-09T12:26:57",
       "utterance": "そっか、そっか、たくさんお話を教えてくれて今日はありがとございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:27:37",
       "utterance": "怖かったり、不安なことがあったらいつでもここに相談してくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -760,13 +826,15 @@
       "role": "counselor",
       "time": "2024-02-09T12:28:07",
       "utterance": "きっと、大丈夫だから。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-02-09T12:28:53",
       "utterance": "それでは、本日の相談は終了となります。ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -778,7 +846,8 @@
       "role": "counselor",
       "time": "2024-02-09T12:29:15",
       "utterance": "（ありがとうございました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

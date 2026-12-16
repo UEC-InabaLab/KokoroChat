@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-01-28T21:22:33",
       "utterance": "（こんばんは。よろしくお願い致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2024-01-28T21:30:04",
       "utterance": "こんばんは、相談員です。ご相談にいらしてくださり、ありがとうございます。はじめに、年齢と性別、ご相談内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,13 +30,15 @@
       "role": "counselor",
       "time": "2024-01-28T21:31:53",
       "utterance": "そうなんですね。教えてくださり、ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T21:32:38",
       "utterance": "義理のご両親とは、いつから同居なさっていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2024-01-28T21:33:54",
       "utterance": "そうなんですね。しんどいと思うようになったのは、いつ頃からでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2024-01-28T21:37:20",
       "utterance": "そうだったのですね。この１年ほどは、特に辛さを感じながら過ごしていらしたのですね。長い間、頑張って過ごしていらっしゃいましたね。。もしよろしければ教えていただきたいのですが、今のご家族構成は、義理のご両親とあなたと、他にどなたがいらっしゃいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,13 +82,15 @@
       "role": "counselor",
       "time": "2024-01-28T21:39:35",
       "utterance": "そうなんですね。教えてくださり、ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T21:40:38",
       "utterance": "そうすると、夫さんが単身赴任をされてから、より強くしんどさを感じるようになられたわけですね。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -94,13 +102,15 @@
       "role": "counselor",
       "time": "2024-01-28T21:42:52",
       "utterance": "なるほど、そうなんですね。実のご両親ではないだけに、気を遣ってしまうことはとても自然なことですし、だからこそお辛さを感じるのも当然なことと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T21:44:27",
       "utterance": "下のお子様が特にまだ１歳とお小さいですが、あなたはお仕事をしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -118,13 +128,15 @@
       "role": "counselor",
       "time": "2024-01-28T21:46:03",
       "utterance": "そうなんですね。今は、ご自宅でお子様との時間を大切に過ごしていらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T21:47:15",
       "utterance": "義理のご両親に気を遣ってしまうお話くださいましたが、そのように感じるのは、具体的にどんな時ですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,19 +154,22 @@
       "role": "counselor",
       "time": "2024-01-28T21:53:25",
       "utterance": "ええ、そうなんですね。お食事は毎日のことなので、話す内容を毎回考えるはしんどくなりますね。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T21:53:37",
       "utterance": "お食事中の会話や育児についての協力をお願いすることなど、義理のご両親のお立場も尊重したいと思われているからこそ、悩んでいらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T21:55:39",
       "utterance": "ちなみに、同居するようになったのは、どんなことがきっかけでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,13 +193,15 @@
       "role": "counselor",
       "time": "2024-01-28T21:59:42",
       "utterance": "なるほど、そのような経緯で同居するようになったのですね。一緒に住むようになったとはいえ、義理のご両親ですので、考えや気持ちがわからなくて困惑してしまうこともきっとありますよね。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T22:00:46",
       "utterance": "ちなみに、夫さんの一緒に住んだ方が安心というご意見を聞いて、あなたはどう思いましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,13 +213,15 @@
       "role": "counselor",
       "time": "2024-01-28T22:02:59",
       "utterance": "ええ、そう思われたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T22:04:04",
       "utterance": "ご実家のご両親とは、あなたがお辛さを感じていることについて、どんなお話をしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -214,7 +233,8 @@
       "role": "counselor",
       "time": "2024-01-28T22:09:08",
       "utterance": "なるほど、そうなんですね。ご両親はきっとずっと忙しく過ごしていらしたのですね。ご両親以外で、あなたのお気持ちを聞いてくれる人は、身近にいますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,13 +246,15 @@
       "role": "counselor",
       "time": "2024-01-28T22:11:45",
       "utterance": "ええ、そうなんですね。ストレスをためないように、ご自身でも工夫をなさっているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T22:15:01",
       "utterance": "義理のご両親に気を遣ってしまうとお話くださいましたが、今までにも、他の人との関係でそのようなことはありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,7 +272,8 @@
       "role": "counselor",
       "time": "2024-01-28T22:19:09",
       "utterance": "ええ、そう思われるんですね。気を遣ってしんどいなと思った時、今までどんなふうにそのしんどさを軽くしてきましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,7 +285,8 @@
       "role": "counselor",
       "time": "2024-01-28T22:24:34",
       "utterance": "なるほど、ご自身でそう思われるんですね。今は同居なさっているから、距離をとることが難しくて、だからより辛さを強く感じていらっしゃるのかもしれないと思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -274,7 +298,8 @@
       "role": "counselor",
       "time": "2024-01-28T22:26:58",
       "utterance": "ええ、そう思われるのですね。あなたも義理のご両親も、お互いに関係性を大切にしたいからこそ気を遣って過ごしていらっしゃるようにも思います。これから義理のご両親との関係を、どんなふうにしていきたいと思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +311,8 @@
       "role": "counselor",
       "time": "2024-01-28T22:31:26",
       "utterance": "そうなんですね。毎日一緒に生活していくご家族なので、そのように思うのはとても自然なお気持ちだと思います。そして、お話の途中ですが、今日のご相談終了時間となりました。あなたが自然体で過ごすことについて、次回、引き続き一緒に考えさせていただきたいと思いますが、いかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -298,7 +324,8 @@
       "role": "counselor",
       "time": "2024-01-28T22:33:28",
       "utterance": "ありがとうございます。義理のご両親のことを大切にしたいと思っておられる優しいあなたのことを、これからも応援していきたいと思います。またいつでも、お話を聞かせてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -310,13 +337,15 @@
       "role": "counselor",
       "time": "2024-01-28T22:34:15",
       "utterance": "こちらこそ、今日は大切なお話をきかせてくださり、ありがとうございました。それでは、これで本日のご相談を終了させていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-01-28T22:34:26",
       "utterance": "（おつかれさまでした。ありがとうございました）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

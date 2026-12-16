@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2024-06-08T20:21:43",
       "utterance": "（こんばんは。お時間になりましたら始めさせていただきます。本日は、どうぞよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2024-06-08T20:30:05",
       "utterance": "こんばんは、相談員です。本日はご相談に来て下さり、ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T20:30:12",
       "utterance": "はじめに、年齢、性別を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2024-06-08T20:30:54",
       "utterance": "ありがとうございます。今日は、どのようなご相談でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,13 +50,15 @@
       "role": "counselor",
       "time": "2024-06-08T20:32:24",
       "utterance": "そうなんですね。夜あまり眠れないと疲れが残ってしまってしんどいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T20:32:44",
       "utterance": "あまり眠れないと感じるようになったのはいつ頃からでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +70,8 @@
       "role": "counselor",
       "time": "2024-06-08T20:34:03",
       "utterance": "半年間、苦しんでこられたんですね。半年くらい前、どんなことがあったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,7 +83,8 @@
       "role": "counselor",
       "time": "2024-06-08T20:36:29",
       "utterance": "そうだったんですね。お仕事で注意を受けたことでダメージを受けられたんですね。・・・誰からどんな注意を受けたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,13 +96,15 @@
       "role": "counselor",
       "time": "2024-06-08T20:38:19",
       "utterance": "そうなんですね。あなたが発する言葉がキツイ、と言われたんですね。それはショックを受けますよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T20:39:05",
       "utterance": "例えば、どんな言葉が「キツイ」と指摘されたのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -106,7 +116,8 @@
       "role": "counselor",
       "time": "2024-06-08T20:40:21",
       "utterance": "そうなんですね。言葉の内容というより、言葉使いの面で、ということなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -118,7 +129,8 @@
       "role": "counselor",
       "time": "2024-06-08T20:42:00",
       "utterance": "そうなんですね。仕事として行わなければならないことを注意したのに、言い方がキツイ、と言われるのは納得いかないですよね。そのように上司に言われた後、どんな対応をされましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,13 +148,15 @@
       "role": "counselor",
       "time": "2024-06-08T20:43:13",
       "utterance": "仕事をしない人が守られるような形になるのは、理不尽ですよね。やるせないお気持ちになるのは当然だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T20:43:42",
       "utterance": "荒波たてないようにされている、ということは場の空気を大事にされようとしているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -160,7 +174,8 @@
       "role": "counselor",
       "time": "2024-06-08T20:46:16",
       "utterance": "上司の言葉をしっかり受け止める誠実さを感じます。けれど、あなたがおっしゃるように、仕事においては空気や雰囲気より、仕事そのもの、仕事相手を大事にするべきだと考えるのは、あなたが仕事の本質をしっかり見ていらっしゃるからだと思います。荒波立てないようにするようにしてから、周りの人はしなければいけない仕事はきちんとされているのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,7 +187,8 @@
       "role": "counselor",
       "time": "2024-06-08T20:47:43",
       "utterance": "そうなんですね。だとすると、あなたは自分の仕事の負担が増えているのではないかと思うのですが、いかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -184,7 +200,8 @@
       "role": "counselor",
       "time": "2024-06-08T20:50:28",
       "utterance": "なるほど、人に任せて、かえってあなたの負担が増えてしまったことがあるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -196,13 +213,15 @@
       "role": "counselor",
       "time": "2024-06-08T20:52:24",
       "utterance": "そうなんですね。今までいろいろ苦慮されてきたのでしょう。あなたが職場で強くストレスを感じることは、上司の注意でしょうか？それとも、信頼できない同僚とのやりとりでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T20:53:29",
       "utterance": "上記以外のことでも何かあれば教えていただければと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,13 +239,15 @@
       "role": "counselor",
       "time": "2024-06-08T20:55:13",
       "utterance": "なるほど、そうなんですね。仕事をしていない人が注意されない、というのは腑に落ちないですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T20:55:59",
       "utterance": "「自分たちはよくて」の「自分たち」とは「上司と注意されなかった部下」という理解でよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -238,13 +259,15 @@
       "role": "counselor",
       "time": "2024-06-08T20:56:53",
       "utterance": "そうですよね。あなたがその上司に不信感を抱かれるのはごく自然なことだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T20:57:46",
       "utterance": "不信感を抱く上司のもとで、また、信頼できない同僚と、働くというのは強くストレスを感じてしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -262,13 +285,15 @@
       "role": "counselor",
       "time": "2024-06-08T20:59:52",
       "utterance": "このような困難な状況の中でも、荒波を立てないようにしながら、信頼できない人の分までご自身で仕事をすすめて、本当に忍耐強く頑張ってこられたのですね。あなたが仕事に対する誠実さをお持ちだからこそやってこられたのだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:00:18",
       "utterance": "ただ、ストレスが強い状況は変えたいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -280,7 +305,8 @@
       "role": "counselor",
       "time": "2024-06-08T21:01:41",
       "utterance": "そうなんですね。辞めようかと考えるくらいに悩みに悩まれてきたのですね。どうなったら少しでもストレスがやわらぐとお考えでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +318,8 @@
       "role": "counselor",
       "time": "2024-06-08T21:03:23",
       "utterance": "そうなんですね、他人は変えられないという前提で、ご自身のとらえ方を変えたり、ストレス発散法を見つけたり、ということをお考えなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -304,13 +331,15 @@
       "role": "counselor",
       "time": "2024-06-08T21:05:35",
       "utterance": "そうなんですね。今、あなたは、仕事をしていない人の分まで頑張っていることをその上司に認められないことをストレスに感じていると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:06:25",
       "utterance": "このことを別の見方をするとしたら、どんな風にとらえられると思いますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -322,13 +351,15 @@
       "role": "counselor",
       "time": "2024-06-08T21:09:04",
       "utterance": "本当にやるせないですよね。・・・その上司は認めてないように感じるかもしれませんが、私はあなたが仕事もお出来になり、周りもよく見えていて、だからこそどの仕事をご自身でやった方がいいか、などがわかるのだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:09:39",
       "utterance": "会社が必要とする中核を担う人材だと、お話を聴いていて思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -346,13 +377,15 @@
       "role": "counselor",
       "time": "2024-06-08T21:12:40",
       "utterance": "上司はあなたの直属の上司だけではないと思います。あなたのことを認めている人も必ずいると思います。言葉が強い、というのはきっとそれだけ仕事に対して熱心に真摯に取り組まれているのではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:13:44",
       "utterance": "その日できたこと、したことをノートやメモに書いて、ご自身で承認してみる、というのはいかがでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -370,19 +403,22 @@
       "role": "counselor",
       "time": "2024-06-08T21:14:58",
       "utterance": "真面目すぎる、のはそれだけ責任感をもって誠実にお仕事をされている、ということですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:15:15",
       "utterance": "書いて承認すると、自律神経が整う、という研究結果があります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:16:05",
       "utterance": "特に寝る前に行うと、寝つきがよくなる、と自律神経の専門医の小林弘幸先生の本に書いてありました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -400,7 +436,8 @@
       "role": "counselor",
       "time": "2024-06-08T21:17:23",
       "utterance": "そうなんですね。まずは１日３つから、でもいいそうです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -412,13 +449,15 @@
       "role": "counselor",
       "time": "2024-06-08T21:18:44",
       "utterance": "はい、その日にできたこと、したこと、です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:19:12",
       "utterance": "「ご飯を食べた」「時間通り電車に乗れた」「呼吸している」などいつも当たり前にしていることでもいいそうです",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -430,13 +469,15 @@
       "role": "counselor",
       "time": "2024-06-08T21:20:54",
       "utterance": "よければ、試してみていただければと思います。相談員も実践しているのですが、はじめてみるとどんな些細なことでも書いていいと思うと、３つより多く書けたりして楽しくなってきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:21:21",
       "utterance": "今までは、どんな方法でストレス発散をされてきましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -448,7 +489,8 @@
       "role": "counselor",
       "time": "2024-06-08T21:22:23",
       "utterance": "ありがとうございます。ぜひ行ってみてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -460,13 +502,15 @@
       "role": "counselor",
       "time": "2024-06-08T21:23:30",
       "utterance": "そうなんですね、バーベキューもとても素敵な発散方法だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:24:14",
       "utterance": "自然の中で行うので、体内のリズムを整えるうえでも、バーベキューは有効だと思います。人と話しながら食べること自体がストレス発散になりますよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -478,7 +522,8 @@
       "role": "counselor",
       "time": "2024-06-08T21:25:57",
       "utterance": "ぜひ休日にリフレッシュしていただければと思います。仕事の日に気軽にできることでは、ぬるめのお風呂にゆっくりつかることもおすすめですよ。副交感神経を優位にしやすいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -490,19 +535,22 @@
       "role": "counselor",
       "time": "2024-06-08T21:27:11",
       "utterance": "ここまで色々お話を聴いてきましたが、申し訳ございません。そろそろお時間が近づいてきました。ここまで、お話をしてみていかがでしたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:27:41",
       "utterance": "同時に送ってしまいましたね、すみません。お子さんがいらっしゃったらゆっくりお風呂は難しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:28:50",
       "utterance": "お仕事でもご家庭でも精一杯がんばっていらっしゃるんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -520,19 +568,22 @@
       "role": "counselor",
       "time": "2024-06-08T21:30:59",
       "utterance": "ありがとうございます。今日はお話を聴かせていただきありがとうございました。精一杯、誠実にお仕事に向き合われているあなたが、よく眠れるようになってより充実した毎日を送れることをお祈りしています。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:31:39",
       "utterance": "どうかお一人で辛いお気持ちをお抱えにならず、またご相談に来ていただけたらと思います。また、是非いらしてくださいね。今日はご相談に来てくださってありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2024-06-08T21:32:25",
       "utterance": "（本日はありがとうございました。このあと終了の合図をいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

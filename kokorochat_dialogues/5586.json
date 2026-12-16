@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-08-10T19:51:17",
       "utterance": "（こんばんは。今日はよろしくお願いいたします。時間になったら始めさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:00:11",
       "utterance": "こんばんは、相談員です。年齢、性別、相談内容を教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:02:08",
       "utterance": "そうなんです仕事の事で悩まれているんですね。もう少し詳しく教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +49,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:08:00",
       "utterance": "そうだったんですね。お子さんが生まれて、保育園で熱を出したり、風邪をひいたりして、仕事が休みづらくて悩まれているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -58,7 +62,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:09:21",
       "utterance": "休んだ事に対して、上司や同僚から何か言われたのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -82,7 +87,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:16:27",
       "utterance": "そうなんですね。それはとてもお辛いですね。あなたは周りに迷惑がかかっているのではと思っているのですね。仕事を休むと、仕事が溜まってしまうのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -94,7 +100,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:19:47",
       "utterance": "そうだったのですね。そのお仕事を他の人にお願いするのは、難しい感じなのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,7 +113,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:26:00",
       "utterance": "そうなんですね。あなたは周りの方にも配慮ができて、優しい方なんですね。育休明けで仕事も頑張って行きたいと思っているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -124,7 +132,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:30:06",
       "utterance": "そうですよね。先輩や同僚で小さいお子さんを育てている方もいると思いますが、仕事を休まれたりはしないのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,7 +145,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:35:35",
       "utterance": "そうなんですね。そこまで思っているんですね。パートナーの方に相談したことはあるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -154,7 +164,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:45:40",
       "utterance": "そうだったんですね。小さいお子さんが保育園に通って病気をもらってくることは、よくあることだと思うのですが、その辺は会社の周りの方もわっかっているのではと思うのですが、どうでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -172,7 +183,8 @@
       "role": "counselor",
       "time": "2023-08-10T20:48:15",
       "utterance": "そうですよね。周りに迷惑をかけたくないと思っているのですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -184,13 +196,15 @@
       "role": "counselor",
       "time": "2023-08-10T20:53:12",
       "utterance": "そうなんですね。そういう気持ちは、あなたからとても伝わってきます。でも少し周りの人にあまえてもいいんじゃないかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-08-10T20:55:09",
       "utterance": "ただ、どうしても仕事を続けていくことに、限界が来た時にもういちど、深く考えてみるのはどうでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -220,7 +234,8 @@
       "role": "counselor",
       "time": "2023-08-10T21:01:24",
       "utterance": "そうですよね。ただあなたも、これから子供を産もうとする方のロールモデルになると思います。みんなが子供を産んで会社を辞めてしまうと、会社も困ってしまうし、みんなのモチベーションも下がってしまうと思います。ただあなたの体のことも心配なので無理はしないでほしいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -238,7 +253,8 @@
       "role": "counselor",
       "time": "2023-08-10T21:05:44",
       "utterance": "あまり相談にのれなくて、ごめんなさい。今日は話を聞かせていただきありがとうございました。これで終わりにさせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     }
   ],
   "topic": {

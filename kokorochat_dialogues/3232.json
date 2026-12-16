@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:21:48",
       "utterance": "こんにちは、承認ありがとうございます。何かシステム上のトラブルがあったみたいで、お手数かけて申し訳ございません。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2022-02-15T13:23:23",
       "utterance": "はい、お願い致します。では、時間になりましたら初めさせて頂きますね。念のための確認ですが、お時間は大丈夫でしょうか？当初の予定より30分遅れとなりましたが。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-02-15T13:30:16",
       "utterance": "「お時間ですので、はじめさせて頂きますね。」こんにちは、相談員です。本日はご相談ありがとうございます。まずは、年齢と性別から教えていただいて宜しいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:30:51",
       "utterance": "「ありがとうございます。お時間ですので、はじめさせて頂きますね。」こんにちは、相談員です。本日はご相談ありがとうございます。まずは、年齢と性別から教えていただいて宜しいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:31:22",
       "utterance": "「すみません、かぶりましたね。」ありがとうございます。今日はどうされましたか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:33:44",
       "utterance": "ええ、ええ。誰でも憂鬱になる時ってありますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -76,13 +82,15 @@
       "role": "counselor",
       "time": "2022-02-15T13:34:10",
       "utterance": "宜しければ、憂鬱になるのはどうしてか詳しくお話頂けますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-02-15T13:34:24",
       "utterance": "何かきっかけでもあったのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -94,7 +102,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:35:27",
       "utterance": "上司にですか。それはしんどいですね。貴方の直属の上司ですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,7 +115,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:36:14",
       "utterance": "何かトラブルでもあったのでしょうか？それとも、心当たりなく嫌われているとかですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -118,7 +128,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:37:47",
       "utterance": "何と、心当たりなく嫌われるのもキツイですね。その上司が嫌っているのは貴方だけですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -130,7 +141,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:39:02",
       "utterance": "そうなんですね、それだと貴方が憂鬱になるのは無理ないと思います。当たりが強いというのは、強い口調で何か怒られたり、八つ当たりされるということでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:41:19",
       "utterance": "ああ、なんというか虐めですね。憂鬱になるのは本当に当然です。そんな中でも仕事に行っている貴方はお強い方だと思います。憂鬱でも仕事には行かないといけない、それで悩まれてご相談に来られたといった感じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:42:48",
       "utterance": "かしこまりました。ミスしてないのに注意されたり、今日居たんだなんて言葉はパワハラだと私は思います。上司にそんな事をされていると、他にどなたかご相談されましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:44:05",
       "utterance": "相談できそうな方はおいでますか？ご家族とか友人とか。一人で抱え込まない方がストレスも和らぐかと思ったのですが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,7 +193,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:46:34",
       "utterance": "そうでしたか。確かに見せたくないと思うのも無理ないと思います。それでもどうしようか考えてご相談下さりありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -190,7 +206,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:48:57",
       "utterance": "憂鬱という事ですが、それで体調とかに何か異常はないですか？頭痛とか不眠とか。貴方の身体が気になりましてお聞きしました。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +219,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:50:53",
       "utterance": "それなら良かったです。では、憂鬱だけど体の変調はなく、どうしようか悩んでいる最中といった所でしょうかね。そしたら、上司への対策を立てる事に集中できそうですね。体調に異常があったら、まずはそこからになると思いますから。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -214,7 +232,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:52:03",
       "utterance": "「すみません、急にお腹が痛くなりまして、お手洗いへいってきてよろしいでしょうか？」",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -226,7 +245,8 @@
       "role": "counselor",
       "time": "2022-02-15T13:55:44",
       "utterance": "「すみません、ありがとうございました。大丈夫です。再開致します。」上司への対策ですが、ご自分で今までに試された事とかはございますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,13 +264,15 @@
       "role": "counselor",
       "time": "2022-02-15T14:01:16",
       "utterance": "おお、よりキチンとされているという事ですね！貴方の方がその上司より会社にとって重要な人物だと、私は感じました。素晴らしいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-02-15T14:01:38",
       "utterance": "それで、上司の態度は変わりましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -262,7 +284,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:03:06",
       "utterance": "そうですか。。。その上司は、貴方という人間の凄さが分かっていないようですね。それとも、分かっているから、嫉妬でもしているのですかね。会社の方は貴方がそんな目にあっていると気づいているのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -274,7 +297,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:04:47",
       "utterance": "何と、、、見て見ぬふりですか。上司だから何も言えないのですかね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -286,7 +310,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:06:36",
       "utterance": "ええ、ええ。そうですね、皆さん、自分の仕事こなすので必死ですよね。先ほど、誰にも相談できないのは、弱い所を見せたくないという事でしたが、貴方がその様に頑張っている所もキチンと話せば、少なくとも、ご家族や私の様な専門家は、貴方が弱いだなんて思わないと思いましたが如何でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -298,7 +323,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:09:39",
       "utterance": "私は貴方はむしろ強い人間だと思いました。弱い自分を見せたくないと思うのは、恥ずかしいと感じるからでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -310,7 +336,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:10:52",
       "utterance": "ええ、ええ。それは確かにそうですよね。男性なら尚更そう思うのも当然だと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -322,7 +349,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:12:46",
       "utterance": "あくまでも一般論ですが、女性でもあるとは思いますが、男性だとより、それがよりある傾向にあると感じられます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -334,13 +362,15 @@
       "role": "counselor",
       "time": "2022-02-15T14:13:26",
       "utterance": "ない男性もおいでるとは思います。これはその方その方の感じ方なので、良い悪いはないと思いますけどね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-02-15T14:13:50",
       "utterance": "なので、貴方がそう感じるのは貴方の感じ方なので、それはそれで良いと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -352,7 +382,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:14:57",
       "utterance": "私は貴方が惨めとは思いませんでした。貴方が憂鬱になって泣いてばかりいる、本当に会社に行かなくなるのなら話は別ですが、憂鬱な中でも通勤している、また、上司へよりキチンとした対応をされている。私からすると貴方が弱い、惨めという要素が見当たらないのです。なので、相談しても、誰も貴方がそういう人間だと思わないのではないかと私は思いました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -364,7 +395,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:16:49",
       "utterance": "ただ、私の気がかりは、ずっとこのままだと、いずれ本当に貴方の体に異常をきたす、限界を迎えて、貴方が本当に会社へ行けなくなる事を思ったのですが、如何でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -376,19 +408,22 @@
       "role": "counselor",
       "time": "2022-02-15T14:18:47",
       "utterance": "うん、うん、しんどいですよね。それは強い人間でもそうなると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-02-15T14:19:00",
       "utterance": "私もこうやってお話しながら、色々と考えてみたのですが、時として、言葉とは、それだけで法的にも傷害だと認定される事もあると聞いたこともあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2022-02-15T14:19:20",
       "utterance": "少なくともパワハラはあるかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -400,7 +435,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:20:57",
       "utterance": "餅は餅屋かと思います。なので、上司に言われた嫌味などを全て日記にしておいて、弁護士へ相談するというのは如何でしょうか？また、ボイスレコーダーで録音するとか。弁護士への相談なら、それこそ、誰も貴方が弱いとは思わないと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -412,7 +448,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:24:50",
       "utterance": "そうですね、依頼となると高額ですが、相談だけなら1回約5000円です。ネットで良ければ弁護士ドットコムというネットで無料相談ができる所もあります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -424,7 +461,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:26:59",
       "utterance": "無料ならば、労基署へ相談という手もあります。弁護士や労基署へ相談してパワハラだと言われたと上司へ伝えたら、その上司はどういう対応をすると思われますか？会社へ知られるのは上司も嫌だと思いますが。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -442,13 +480,15 @@
       "role": "counselor",
       "time": "2022-02-15T14:30:12",
       "utterance": "貴方に嫌味を言うとリスクがあるとわかれば、少しは態度が変わるかも知れません。そろそろ、時間ですが、こちらの方法を試してみますか？話だけならすぐにでもできると思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-02-15T14:30:36",
       "utterance": "労基署の電話は平日なら受け付けているはずです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -466,7 +506,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:31:28",
       "utterance": "頑張ってくださいね。時間ですが、終了しても良かったでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -484,7 +525,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:32:33",
       "utterance": "では、失礼いたします。ありがとうございました。「お疲れさまでした。ありがとうございました。トラブルが起きるわ、途中で抜けるわ、本当に申し訳ございませんでした。またご縁がありましたら、宜しくお願い致します。」",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -496,7 +538,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:33:20",
       "utterance": "「ありがとうございます。ロールプレイを終了してもよろしいでしょうか？」",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -508,7 +551,8 @@
       "role": "counselor",
       "time": "2022-02-15T14:33:35",
       "utterance": "「では、失礼いたします。」",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     }
   ],
   "topic": {

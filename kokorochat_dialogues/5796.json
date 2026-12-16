@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-10-06T19:50:37",
       "utterance": "(こんばんは。本日はよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-10-06T19:53:25",
       "utterance": "（お時間になりましたら始めさせていただきますね。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:00:45",
       "utterance": "こんばんは。相談員です。本日はお越しいただきありがとうございます。初めに性別、年齢、ご相談内容をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:02:04",
       "utterance": "そうなのですね。それは大変お辛いことと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:02:29",
       "utterance": "眠れなくなったのはいつ頃からでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:03:41",
       "utterance": "そうなのですね。何かきっかけとなるようなことがあったのでしょうか。お心当たりなどありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:05:05",
       "utterance": "そうでしたか。それがもしかするときっかけかも。とお感じなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -82,13 +89,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:05:55",
       "utterance": "他には夜眠れない原因として気になることはありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:06:12",
       "utterance": "お仕事以外に何かあったとか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,13 +109,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:08:05",
       "utterance": "そうなのですね。お仕事でのストレスが原因かも。と考えると今余計にお困りのことと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:09:19",
       "utterance": "お仕事ではどのようなことがあったのでしょうか。もし差し支えなければお話ししていただけたらと思います。何か少しでも相談者さんのお力になれたらと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -118,13 +129,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:10:54",
       "utterance": "お話しいただきありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:12:47",
       "utterance": "それはとてもストレスがかかりますし、相手がお客様ともなれば対応も一人一人に合わせた対応をしなければならず悩むことも多いかと思いますが、いかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -136,13 +149,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:15:13",
       "utterance": "２か月もの間、もしくはそれ以前からそのようなお仕事されてこられたことは大変な労力だと感じます。クレーム対応は簡単に出来る仕事ではないので、それだけ任されている相談者さんの負担も大きいように感じます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:16:37",
       "utterance": "そのような状況の中で夜眠れないともなると、余計にお仕事や体にも影響が出るかと思いますが、今相談者さんは何が一番お辛いでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +169,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:18:15",
       "utterance": "頭の中は目が冴えて考えてしまっている状態なのですね。。どんなことを考えてしまうのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,13 +182,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:22:00",
       "utterance": "ええ。そのようなことを考えているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:24:42",
       "utterance": "それほど業務内容に責任を感じておられる分、眠れないほどに色々なご不安もあるように感じます。因みに、一日どのくらい睡眠時間は取っているのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -184,7 +202,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:26:25",
       "utterance": "７時間睡眠程度が良いと推奨される中で、その時間はかなり短いと感じますが、今まではどの程度取っていたのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +215,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:29:48",
       "utterance": "そうでしたか。今までがその位取れていたけれど現在が４，５時間程度ですとお体も相当お辛いと思います。今は体調はいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -208,13 +228,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:30:37",
       "utterance": "ええ。それは心配になります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:31:47",
       "utterance": "少しお話しを伺っていて、やはり眠れない原因にはお仕事が大きく影響しているように感じます。本日ご相談者さんはどんなことを一番ご相談されたいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +248,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:33:55",
       "utterance": "お話していただきありがとうございます。ええ。まずはそれが改善できれば良いですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -238,13 +261,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:35:07",
       "utterance": "私も相談者さんの何かお役に立てたらと思っています。良い策を一緒に考えられたらと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:36:34",
       "utterance": "相談者さんはとても責任感もあり、お客様との対応について真剣に考えていらっしゃる分、今とてもご自分にプレッシャーも感じておられるように思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -256,7 +281,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:37:59",
       "utterance": "クレーム対応の業務について日ごろどのように共有して職場の方と働いているのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +294,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:40:59",
       "utterance": "そうなのですね。先ほど「またクレームを言われたらどうしよう」と仰っていましたが、そのように不安の時はどなたか相談できる方は職場にいるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -280,7 +307,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:43:36",
       "utterance": "そうなのですね、それでは心配なことも打ち明けられないと不安になるのも当然のことと思います。そうなると、クレーム対応は相談者さんお一人で対応され報告だけ上司にされているということですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -298,13 +326,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:44:02",
       "utterance": "お一人で抱えていらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:44:55",
       "utterance": "クレームが２か月前から増えたというのも、職場の環境が何かしら影響してクレームjも増えたのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -316,7 +346,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:48:16",
       "utterance": "そうなのですね。同じ方に何度もクレームを言われ、その度に相談者さんが対応されているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -328,7 +359,8 @@
       "role": "counselor",
       "time": "2023-10-06T20:51:33",
       "utterance": "そのような状態ですと、頭の中がそのことでいっぱいになることも当然のことだと思います。それほど相談者さんは責任がご自分にあるという、不安や恐怖とも闘っていらっしゃるのですね。。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -340,13 +372,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:56:24",
       "utterance": "ええ。お客様への対応というのは、会社のイメージに直接繋がる重要な業務です。今はそれだけ相談者さんがしっかりと対応されているので、もしかしたら職場の方も相談者さんに頼って任せきりのようにも感じます。ただ、それほどまで相談者さんにお辛い状況に追い込み、体調も壊すようであれば、これほど会社としても相談者さんとしても困ることはありません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T20:56:40",
       "utterance": "もしそのお客様がクレーマーともいうような方なのであれば、正当にそのお客様との関係を会社から断ち切るということもできるように思いますが、今の現状についてはどのように感じておられますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -358,13 +392,15 @@
       "role": "counselor",
       "time": "2023-10-06T20:58:41",
       "utterance": "なるほど。とても大切な顧客なのですね。やはり、相談者さんはかなり信頼されていらっしゃるのですね。お客様にも会社にも。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T21:00:36",
       "utterance": "その顧客の方もあまりに対応が悪ければ役員や代表者を呼ぶよう指示したり、対応についてさらにクレームが入るはずです。毎回相談者さんが対応すると分かっていながらクレームを言うというのは、きっと相談者さんなら分かってくれる、聴いてくれると信頼しているからクレームを言えるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -382,19 +418,22 @@
       "role": "counselor",
       "time": "2023-10-06T21:02:44",
       "utterance": "もし、業務を続けるならば不眠のお話も上司の方に相談されてみてはいかがでしょうか。担当人員を増やすなど何か対応することもあるかと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T21:03:25",
       "utterance": "お時間が過ぎてしまい申し訳ありません。本日はここまでで終了とさせていただきます。またよろしければいつでもお待ちしております。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-10-06T21:03:44",
       "utterance": "（すみません。それでは終了いたします）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     }
   ],
   "topic": {

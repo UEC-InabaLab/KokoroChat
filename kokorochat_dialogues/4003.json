@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:30:15",
       "utterance": "（本日はよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2022-09-19T14:30:38",
       "utterance": "（始めさせていただきます）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T14:31:15",
       "utterance": "こんにちは。相談員です。ご年齢と、性別、本日の相談内容をお聞かせください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:31:53",
       "utterance": "ありがとうございます。では、もう少し詳しくお聞かせいただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:32:46",
       "utterance": "ママ友と何かありましたか。もう少しくわしく聞かせてください",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:33:21",
       "utterance": "ありがとうございます。何か付き合い方で大変なことがおありですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:35:12",
       "utterance": "そのような悩みは多いですよね。よくわかります。具体的にどんな場面でどの程度関わるべきか、お悩みを聞かせていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:37:38",
       "utterance": "そうなのですね。それは、ご相談者様にとってどのくらいおつらいことですか。とてもいやだとかありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:39:15",
       "utterance": "そうお感じになられているのですね。よくわかります。何かそこにいなければならないような感覚はありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:39:55",
       "utterance": "何かそこから抜けてしまうと何か言われそうな感じはありますか",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:41:56",
       "utterance": "娘さんのことをお考えになっているのですね。ここで、こじれてしまうと娘さんに何かあっても困るという感じでしょうか。では、その時は、どのようなことをお話になられているのですか、お話しできる範囲でお話いただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -142,19 +153,22 @@
       "role": "counselor",
       "time": "2022-09-19T14:45:15",
       "utterance": "愚痴、噂話はとてもいやですよね。よくわかります。気分がよいとはいえないと思います。しかし、娘さんのためとはいえ、親同士の関係を大切にしたいとお考えなのですね。素晴らしいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T14:45:21",
       "utterance": "では、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T14:46:32",
       "utterance": "その近所のママ友たちと仲良くしていくと、娘さんにとって、どんなよさがあるとお考えですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:50:18",
       "utterance": "そのようにお考えなのですね。たしかに、愚痴や噂話は、時間の無駄ですよね。もっともだと思います。ちょっと疲れてしまいますよね。娘さんの仲間はずれは、避けたいところですよね。よくわかります。よく我慢をしてらっしゃると思います。ママ友とのお話では、聞き役な感じですか。話の中心になることはありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,7 +193,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:52:09",
       "utterance": "では、ご相談者様は、聞き上手なのかもしれませんね。自分から話をふることは全くない感じですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -196,7 +212,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:53:32",
       "utterance": "では、そこから、１分でも早く抜ける方法はありそうですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,7 +225,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:57:00",
       "utterance": "そうですよね。ないから困っているのですよね。でも、天気のことを持ち出して少しでも工夫されているのですね。いろいろとお聞かせいただいてありがとうございます。娘さんの友達関係が親が原因でこわれないように努力されている状態ですよね。では、今日、一番お話したいことは何ですか。このままでも大丈夫ですし、これを話したいということがあれば何でも大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +244,8 @@
       "role": "counselor",
       "time": "2022-09-19T14:59:44",
       "utterance": "ありがとうございます。では、そのことについて話し合っていきましょう。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -238,19 +257,22 @@
       "role": "counselor",
       "time": "2022-09-19T15:00:48",
       "utterance": "娘さんのことを考えるとママ友との交友関係を必要としているということですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T15:01:11",
       "utterance": "でも、ママ友の話の内容に我慢がならない。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T15:02:07",
       "utterance": "では、ご家族やほかの友人等にこの話を相談したことはありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -268,7 +290,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:05:24",
       "utterance": "ご友人に少しでもお話できると少しスッキリしますよね。ご友人のアドバイス等はありましたか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -280,7 +303,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:06:39",
       "utterance": "その時はどんなふうに感じましたか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -298,7 +322,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:09:19",
       "utterance": "そうですよね。そうだと思います。そうお考えになるのはもっともです。では、先ほど、娘さんとママ友の子供との交友関係を考えた時に、ママ友との関係は必要だというお話がありました。でも、ママ友の話の内容や時間の長さがおつらいということですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -310,7 +335,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:11:16",
       "utterance": "では、やはり、ママ友との関係を大切にしばがら、その話の時間を１分でも早く切り上げることが大切ですよね。普段、そのバスで送ったあとのお話以外にはそのママ友たちと何か交流はありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -322,7 +348,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:14:28",
       "utterance": "バスではなかったですね。すみません。lineグループでも、何かご苦労されていますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -334,7 +361,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:16:09",
       "utterance": "そこでも気遣いがあるのですね。本当に大変ですね。お辛いと思います。では、朝、登園後、娘さんを見送って、その大変なママ友とのお話が終わったあと、何かご用事はありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -346,13 +374,15 @@
       "role": "counselor",
       "time": "2022-09-19T15:18:08",
       "utterance": "では、あくまで提案なのですが、何時何分からその用事をつくって、○○があるということを伝えて時間を決めて抜けるというのはいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T15:19:17",
       "utterance": "嘘ではなくて、本当につくる感じです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -370,7 +400,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:21:34",
       "utterance": "では、それを上手に伝えていくのは、いかがですか。たくさん、家事がある等はいかがでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -382,7 +413,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:24:21",
       "utterance": "例えば、何時までに終わらせないと困るとか、そういう感じですが。難しいですよね。今は、そのような長い話に付き合わされても家事は何とか終わる感じですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -394,7 +426,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:27:02",
       "utterance": "そうなのですね。なかなかやりたいのになかなか手が回らないのはとてもストレスですよね。でもどうにも難しい。では、そうなのであれば、もう、目先を変えて、ご相談者様のストレス発散の方法を考えた方がよい気がしています。その様々な方法を探していくというのは、いかがですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -406,7 +439,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:28:38",
       "utterance": "何か好きなこと、発散できそうなものは、ありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -418,7 +452,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:31:38",
       "utterance": "それはとてもいいと思います。では、お時間が近づいてきました。たくさんの気遣いをしながらお子さんのために頑張っている姿はとても素晴らしいと思います。ママ友たちを変えることはなかなかできないので、せめてご相談者様が少しでも幸せになれますように、ストレス発散の方法を模索していただけたら嬉しいです。きっとできると思います。応援してます。また何かありましたら、カウンセラーにご相談くださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -430,7 +465,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:31:58",
       "utterance": "本日はありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -442,13 +478,15 @@
       "role": "counselor",
       "time": "2022-09-19T15:32:09",
       "utterance": "失礼いたします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T15:32:38",
       "utterance": "（お時間過ぎてしまいすみませんでした。ありがとうござしました。勉強になりました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -460,7 +498,8 @@
       "role": "counselor",
       "time": "2022-09-19T15:33:17",
       "utterance": "（失礼いたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     }
   ],
   "topic": {

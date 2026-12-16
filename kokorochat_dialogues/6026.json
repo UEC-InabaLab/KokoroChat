@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:24:06",
       "utterance": "（本日はよろしくお願いいたします。時間になりましたら、始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:30:30",
       "utterance": "こんにちは。相談員です。今日はご相談に来ていただいてありがとうございます。まずは、年齢と性別を聞かせていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:31:17",
       "utterance": "ありがとうございます。今回はどのようなご相談でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:33:33",
       "utterance": "学校に行きたくないと思われてるのですね。学校で何かありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:35:43",
       "utterance": "そうなんですね。少し詳しくお話を聞かせていただけませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:38:57",
       "utterance": "何を話せばいいか分からなくなりますよね。一緒に給食の時間が嫌いなのですね。ちなみに、今は学校に行けていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -76,7 +82,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:42:09",
       "utterance": "そうなのですね。学校には行っているのですね。給食の時間が嫌になるきっかけとかはありましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +95,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:46:51",
       "utterance": "嫌いな食べ物が多いと給食も嫌いになって、学校にも行きたくなくなってしまいますよね。このことはご家族の方はご存じでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +108,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:49:37",
       "utterance": "そうなんですね。ご家族にはお話しされていないのですね。ちなみに、おうちでの食事の時はどうですか？食べられていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:51:24",
       "utterance": "そうなのですね。いつもどなたが食事をつくられていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -124,7 +134,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:52:56",
       "utterance": "お母さんからは何か言われたりしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,7 +147,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:54:23",
       "utterance": "お母さんからそう言われたときは、どんな気持ちになりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -148,7 +160,8 @@
       "role": "counselor",
       "time": "2023-11-27T10:58:39",
       "utterance": "食べたくないのに、食べなさいと言われるのは嫌ですよね。相談者さんは小さいころからずっと、嫌いな食べ物が多かったのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -160,7 +173,8 @@
       "role": "counselor",
       "time": "2023-11-27T11:03:09",
       "utterance": "そうなんですね。ずっとこれまで、食事の時に食べなさいといわれると嫌になりますよね。食事以外では、お母さんのご関係はいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -178,13 +192,15 @@
       "role": "counselor",
       "time": "2023-11-27T11:04:55",
       "utterance": "わかりにくい聞き方をして失礼いたしました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-11-27T11:09:28",
       "utterance": "そうなんですね。お母さんが食事の時は怖いようですと、食事の時の雰囲気も良くなくなって、食事が嫌になってしまいますよね。ご相談者さまは、給食やご家庭での食事がどうようになればいいとお思いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -196,7 +212,8 @@
       "role": "counselor",
       "time": "2023-11-27T11:13:05",
       "utterance": "そうですよね。好きなものだけ食べたいですよね。ご家族は、嫌いな食べ物が多いことをどう思われていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -208,7 +225,8 @@
       "role": "counselor",
       "time": "2023-11-27T11:15:22",
       "utterance": "ご家庭でも学校でも同じことを言われて、ご相談者はどう思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +238,8 @@
       "role": "counselor",
       "time": "2023-11-27T11:17:31",
       "utterance": "誰に嫌われているとお思いですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,7 +251,8 @@
       "role": "counselor",
       "time": "2023-11-27T11:19:01",
       "utterance": "お友達に嫌われてると感じているのですね。どんなところでそうお感じなのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -244,7 +264,8 @@
       "role": "counselor",
       "time": "2023-11-27T11:21:22",
       "utterance": "馬鹿にされたら、食事もおいしくないですし、給食の時間が嫌になりますね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -256,7 +277,8 @@
       "role": "counselor",
       "time": "2023-11-27T11:23:59",
       "utterance": "学校でそういう事があっては、行きたくなくなってしまいますよね。ご相談者さまは、どうすることがいいと思われますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +290,8 @@
       "role": "counselor",
       "time": "2023-11-27T11:28:54",
       "utterance": "そうですね。分からないですよね。今回のご相談で、ご家族のことや学校のお友達とのことも聞かせていただきました。そろそろお時間がちかづいてきましたが、今後もう少しお話を聞かせていただけませんか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -280,7 +303,8 @@
       "role": "counselor",
       "time": "2023-11-27T11:30:32",
       "utterance": "また困ったことがありましたら、いつでもご相談にいらしてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -292,13 +316,15 @@
       "role": "counselor",
       "time": "2023-11-27T11:31:39",
       "utterance": "今日はご相談にきていただきありがとうございまいた。これで相談を終了いたします。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-11-27T11:32:06",
       "utterance": "（本日はありがとうございました。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

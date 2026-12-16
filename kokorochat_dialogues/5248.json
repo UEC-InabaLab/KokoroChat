@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-06-10T10:51:20",
       "utterance": "こんにちは。今日はよろしくお願いします。もし可能であれば希死念慮の強い相談者役をしていただけるとありがたいです。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-06-10T10:52:37",
       "utterance": "ありがとうございます。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-06-10T11:00:08",
       "utterance": "こんにちは、相談員です。年齢、性別、相談内容を教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:01:37",
       "utterance": "死にたいと思うほど辛い事があったのですね。少しお話を聞かせていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:03:27",
       "utterance": "今は、ご自宅にいるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:04:32",
       "utterance": "ご家族の方もいらっしゃるのでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:08:15",
       "utterance": "あなたが、死んだら悲しむ人がいると思います。私も今日であったばかりですが、あなたがいなくなったら、せっかく繋がったのに悲しいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -106,7 +113,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:14:09",
       "utterance": "せっかくこの世に生まれてきたのには、何か理由があると思います。生まれた命を少しでも大事に生きていく事で、何かしら、あなたらしさが見つかるのではと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -130,7 +138,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:17:29",
       "utterance": "ただ、ご両親はあなたが、生まれたことをとてもうれしく思ったのではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -148,7 +157,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:19:10",
       "utterance": "少し死にたいと思うようになった事を教えていただけないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -160,7 +170,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:22:21",
       "utterance": "死んでもいいとは、言えません。あなたが、亡くなったらご家族も、とても悲しむと思われますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -178,7 +189,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:26:48",
       "utterance": "あなたの辛いお気持ちはよくわかります。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -190,19 +202,22 @@
       "role": "counselor",
       "time": "2023-06-10T11:29:13",
       "utterance": "あなたが死にたいと思うほど何か辛い事があったので、ここに相談に来てくれたのだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-06-10T11:30:54",
       "utterance": "少しお話を聞かせていただけないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-06-10T11:33:07",
       "utterance": "どんなお話でもいいので、話しやすいところから、聞かせてくれませんか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -220,7 +235,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:35:57",
       "utterance": "それだけでは、ないですよ。あなたという命が大切だから生きてほしい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -232,7 +248,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:40:09",
       "utterance": "生きていても辛い事や苦しい事ばかりが続いて死にたいと思う事もあるかもしれませんが、少しづつでも、そういう壁を乗り越えた先に、あなたにとって生きていく未来が見えるのではないでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -250,7 +267,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:43:55",
       "utterance": "そんなことはないですよ。時間が悩みを解決してくれる事もあると思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -274,7 +292,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:47:31",
       "utterance": "それは、どんな人にも生まれてきた理由があるからだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -298,7 +317,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:51:37",
       "utterance": "それは、人それぞれであって、寿命になった時に、私はこのために生まれてきたんだと思えると思うんですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -316,7 +336,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:56:42",
       "utterance": "この先、生きていく事で辛い事や楽しい事もあるのではないかと思います。ただこの先ずっと辛い事が続く事は無いと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -334,7 +355,8 @@
       "role": "counselor",
       "time": "2023-06-10T11:58:45",
       "utterance": "今がとても辛いなら、ゆっくり休んでほしいと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -352,13 +374,15 @@
       "role": "counselor",
       "time": "2023-06-10T12:00:28",
       "utterance": "ゆっくり休んでというのは、死んでという事ではありません。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-06-10T12:01:53",
       "utterance": "今日はお話を聞かせていただきありがとうございました。また何かあったらご相談にきてくださいね。これで終わりにさせていただいてよろしいでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -370,7 +394,8 @@
       "role": "counselor",
       "time": "2023-06-10T12:02:20",
       "utterance": "ありがとうございました。これで終わりにさせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",

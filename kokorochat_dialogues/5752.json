@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-09-25T21:21:00",
       "utterance": "(こんばんは、本日はよろしくお願い致します。時間になったら初めてよろしいでしょうか？)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2023-09-25T21:23:49",
       "utterance": "（希望は特にないです。ありがとうございます。)",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2023-09-25T21:30:43",
       "utterance": "こんばんは、相談員です。よろしくお願い致します。始めに、ご年齢と性別、今日のご相談内容を教えて下さい。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2023-09-25T21:33:12",
       "utterance": "そうなのですね、それはいつからでしょうか？また、何かきっかけなどはおありでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,13 +80,15 @@
       "role": "counselor",
       "time": "2023-09-25T21:36:22",
       "utterance": "なるほど、数年もの間感じられているのですね。心当たりがないと、困ってしまいますよね。日々、ご家族のために作られているのですものね。大変ですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-09-25T21:37:27",
       "utterance": "ご家族構成を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +106,8 @@
       "role": "counselor",
       "time": "2023-09-25T21:40:08",
       "utterance": "ありがとうございます。お子さん達は実際お忙しいのでしょうか？状況を少し伺えればと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -130,19 +137,22 @@
       "role": "counselor",
       "time": "2023-09-25T21:42:42",
       "utterance": "そうなのですね、受験だけの問題ではないのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-09-25T21:43:33",
       "utterance": "お子さん達の事を考えていらっしゃるのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-09-25T21:44:39",
       "utterance": "態度が冷たいとのことですが、上のお子さんと下のお子さん、それぞれどんなご様子でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -166,13 +176,15 @@
       "role": "counselor",
       "time": "2023-09-25T21:46:47",
       "utterance": "そうかもしれませんね、しかしながらどこまでどう関わるかはそのご家庭それぞれだと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "counselor",
       "time": "2023-09-25T21:48:04",
       "utterance": "なるほど、お二人とも同じということですね。相手の事を思って話かけてもそういった態度で返ってくるとどんなお気持ちになりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -202,7 +214,8 @@
       "role": "counselor",
       "time": "2023-09-25T21:52:21",
       "utterance": "確かに、それは虚しさ、悲しさは自然な反応だと思います。気持ちのすれ違いがあるのでしょうか？それとも年代的なものなのでしょうか？（お子さん達に関しては）",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -214,13 +227,15 @@
       "role": "counselor",
       "time": "2023-09-25T21:53:35",
       "utterance": "お子さんだけでなく旦那様も同じ態度であると、ますます混乱されますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-09-25T21:54:54",
       "utterance": "旦那様の態度も数年前からでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -238,13 +253,15 @@
       "role": "counselor",
       "time": "2023-09-25T21:57:37",
       "utterance": "お話を伺っている限り、ダメということはないと思いますよ。ご家族の事を優先されて生活されているご状況が伺えます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2023-09-25T21:58:02",
       "utterance": "旦那様に関してはお子さん達より後なのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -256,7 +273,8 @@
       "role": "counselor",
       "time": "2023-09-25T21:59:32",
       "utterance": "旦那様も話しかけてもあしらったり、冷たいご様子なのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -268,7 +286,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:01:16",
       "utterance": "なるほど、そうなると話しができる機会は少なそうですね。お仕事がご多忙なのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -286,7 +305,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:03:04",
       "utterance": "そうなのですね、相談者さんとしてはそういった予測をされているのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -298,7 +318,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:05:26",
       "utterance": "そうでしたか・・・もしそうだとしたら旦那様に対しどんなお気持ちでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -310,7 +331,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:07:20",
       "utterance": "確かに、長いお付き合いでも伝えなければ分からないですよね。あまり感情を表にだすことは少ないでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -322,7 +344,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:10:08",
       "utterance": "もともと寡黙な方なのですね。直接聞いた事はありますか？例えば、「何か不満はあるの？」とか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -340,13 +363,15 @@
       "role": "counselor",
       "time": "2023-09-25T22:12:21",
       "utterance": "そうなのですか、そういったやりとりはされたのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "counselor",
       "time": "2023-09-25T22:14:48",
       "utterance": "旦那様に対してはどうお考えでしょうか？例えば、話し合いたい、もう関わりたくない等・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -364,7 +389,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:19:54",
       "utterance": "確かに、言ってくれないと解決方法が分かりませんもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -376,7 +402,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:24:01",
       "utterance": "相談者さんはご家族にご自身のお気持ちについてお伝えしているにもかかわらず、ご家族からは「なにもない」など不明瞭な返答や冷たい態度をとられるばかりで、こういった状況が数年続いているということで、とてもお辛い思いをおひとりで抱えてらっしゃる様子が伺えます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -388,7 +415,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:26:44",
       "utterance": "残念ですが、お時間が近づいてきました。長年のお辛い心境をお話してくださいました。ありがとうございました。ここまでのご相談でいかがだったでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -400,7 +428,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:29:49",
       "utterance": "お気持ちに沿えず申し訳ありません。続きから伺えますので、またよろしければお話に来てください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -412,7 +441,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:30:40",
       "utterance": "ありがとうございました。これで失礼致します。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -424,7 +454,8 @@
       "role": "counselor",
       "time": "2023-09-25T22:31:17",
       "utterance": "（遅い時間ありがとうございました。これでロールプレりを終了致します。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

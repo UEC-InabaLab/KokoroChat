@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2022-09-19T11:41:34",
       "utterance": "こんにちは。システムの不具合があったようで、ご迷惑をおかけしております。では、今からよろしくお願いいたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2022-09-19T11:42:57",
       "utterance": "こんにちは。相談員です。ご年齢、性別、今回、お話ししたい内容を教えてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2022-09-19T11:45:32",
       "utterance": "ありがとうございます。とても不安なのですね。先のことへの不安はよくわかります。もう少し詳しく教えていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,13 +43,15 @@
       "role": "counselor",
       "time": "2022-09-19T11:50:53",
       "utterance": "将来のことについて不安なのですね。このままでいいのかなと感じてらっしゃるようですが、今、どういう感じなのかお話しできる範囲でお話ししていただけますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T11:51:48",
       "utterance": "例えば、今は学生ですとか、なんでも大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2022-09-19T11:55:41",
       "utterance": "そうなのですね。夜は、思わず考え事するときは、ありますよね。では、夜、ふとどんなことを考えますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -88,7 +94,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:00:55",
       "utterance": "よくわかります。そのような不安はありますよね。自問自答されているのですね。でも、仕事に問題がある訳ではないということは、すごいですよね。問題なくやれているのは、すごいと思います。問題がある訳ではないのに、自分はこれでいいのかなと考え続けることは、つらいですよね。では、自分の毎日に点数をつけるとしたら何点ですか。思いっきり充実していると感じたら最高が１００点です。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -100,7 +107,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:03:47",
       "utterance": "考えてくれてありがとうございます。では、その点のことについて教えてください。点をつけてあげられたところはどんな部分ですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -112,7 +120,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:06:46",
       "utterance": "おおっ。それは、とても素晴らしいことです。カンで判断したということは、言葉にならないけれどどこかでそう思っているということです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -124,7 +133,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:07:50",
       "utterance": "では、少しでも充実していると感じるところはありますか。細かいことでも大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -136,13 +146,15 @@
       "role": "counselor",
       "time": "2022-09-19T12:14:01",
       "utterance": "仕事を一生懸命にされているのですね。素晴らしいです。無意識だったことが意識化されましたね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T12:15:10",
       "utterance": "仕事でどんなふうに体を動かしていると充実しますか。また、一人かあるいは複数で協力して行った方が充実感はありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +166,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:20:26",
       "utterance": "お話してくださってありがとうございます。充実されているのは、普段の体育訓練のことだったのですね。それは、一人でというよりは、複数で協力し合うものでしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -166,7 +179,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:23:07",
       "utterance": "そうなのですね。日々、自分と向き合い、鍛えていらっしゃるのですね。では、はじめに、このままでいいのかなというのは、この毎日を続けていってしまってもよいのかなという不安ですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,7 +192,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:25:09",
       "utterance": "では、この毎日を大きく変えたいですか。それとも何かプラスで新しいことを始めたいですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -190,7 +205,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:30:40",
       "utterance": "とてもいいですね。今の仕事にプラスのことですね。それをやろうと望むことは、体力気力のある証拠ですね。では、直感で大丈夫ですので、どんな方向のことに興味がありますか。できるできないは、少し置いておいてくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -202,7 +218,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:33:25",
       "utterance": "そうですよね。いきなり聞かれてもピンとこないと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -214,7 +231,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:34:43",
       "utterance": "そうなのですね。それは、よい機会にしていきたいですね。協力させてください。では、好きなことは何ですか。または、思わず毎日やってしまうようなことです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -226,7 +244,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:37:44",
       "utterance": "それは、とても素敵ですね。好きな事をたくさんすると仕事の充実にもつながりますよね。では、今までお話をしてきましたが、今日一番お話をしたいことは何ですか。このままお話をしたり、もっとお話したいことがあったり何でも大丈夫ですよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +257,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:47:11",
       "utterance": "そうなのですね。よかったです。じっくりと考えていただきありがとうございます。ご相談者様の真剣さや真面目さが伝わってきます。では、いままでの振り返りをさせてください。このままでいいのか、お悩みになっていて、お仕事で体を動かしている時はとても充実されていて、しかしまだどこかでこのままでいいのかと思ってしまう自分がいて、今の仕事に加えて何かを始めたがっている自分がいる。読書や映画が好きで仕事のリフレッシュになっている。こんな感じで大丈夫でしょうか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -250,7 +270,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:47:52",
       "utterance": "では、はじめと今とでは、すこしでも何か気づいた部分、変わったなどはありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -262,13 +283,15 @@
       "role": "counselor",
       "time": "2022-09-19T12:49:18",
       "utterance": "それに気づいた。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2022-09-19T12:50:00",
       "utterance": "とてもすばらしいですね。他には何かありますか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -280,7 +303,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:51:52",
       "utterance": "ありがとうございます。お時間が近づいてきました。普段、無意識の中にあることに気づき、充実していると気づいたことは、本当にすごいです。この気づきは、ご相談者様にとって今後のエネルギーになりそうですか。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -292,7 +316,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:53:45",
       "utterance": "それはよかったです。また、何かありましたら、カウンセラーにご相談くださいね。本日、お話しできてとてもうれしかったです。ありがとうございました。これで終わりにさせていただきます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -304,7 +329,8 @@
       "role": "counselor",
       "time": "2022-09-19T12:54:40",
       "utterance": "（ありがとうございました。とても勉強になりました。失礼いたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",

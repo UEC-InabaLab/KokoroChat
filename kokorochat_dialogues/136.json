@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:00:10",
       "utterance": "こんにちは、相談員ですこれから始めても大丈夫でしょうか？",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -16,7 +17,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:00:47",
       "utterance": "それではよろしくお願いいたします本日はどのようなご相談でしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -28,7 +30,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:02:06",
       "utterance": "そうなんですねどのようなことで困っておられるのか、詳しく教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -40,7 +43,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:04:17",
       "utterance": "なるほど・・・それは困ってしまいますよねよろしければ学年を教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -52,7 +56,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:05:40",
       "utterance": "ありがとうございます高校の受験ですね　やる気がおきないのは、いつごろからですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -64,7 +69,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:09:36",
       "utterance": "そうだったのですね今回のコロナ流行でいろいろと大変でしたよね学校がない期間、どのような気持ちで過ごしていましたか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -76,19 +82,22 @@
       "role": "counselor",
       "time": "2020-07-08T10:13:02",
       "utterance": "そうか、部活に入っていたんですね最終学年だし、大切な試合があったんですよねこんなことになって、くやしい気持ちになりますよね・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:13:41",
       "utterance": "他校のことも気になりますね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:14:43",
       "utterance": "試合はどうなったのかな？やっぱり中止になってしまったのでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -106,13 +115,15 @@
       "role": "counselor",
       "time": "2020-07-08T10:16:40",
       "utterance": "そうでしたか・・・残念ですよね・・・大切な試合に向けて、これまでがんばってきたのに悔しいですよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:17:27",
       "utterance": "部活の友達と、このことについて何かお話はしていますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -136,13 +147,15 @@
       "role": "counselor",
       "time": "2020-07-08T10:22:16",
       "utterance": "うん、悔しい気持ちを納得させようとみんなで話しているんですね。このような落ち着かない状況ですもんね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:22:40",
       "utterance": "途中でごめんなさい、どのようにお呼びしたらよいですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -160,7 +173,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:23:26",
       "utterance": "ロアさんですね。ありがとうございます。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -172,7 +186,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:24:10",
       "utterance": "まわりで勉強を始める友達もいる中で、ロアさんはなかなか勉強を始められない感じなんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Paraphrase"
     },
     {
       "role": "client",
@@ -190,7 +205,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:26:15",
       "utterance": "そうなんですね。どのようなことをしてしまうのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -202,13 +218,15 @@
       "role": "counselor",
       "time": "2020-07-08T10:32:49",
       "utterance": "なるほど。思うように勉強がすすまないとそのような気持ちにもなりますよね。でもがんばって取り組もうとしているのはすごいと思いますよ。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:33:57",
       "utterance": "部活動のことも、まだまだ気持ちが整理できないですよね。ロアさんは高校でも部活動をしようと思っているのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -232,13 +250,15 @@
       "role": "counselor",
       "time": "2020-07-08T10:36:41",
       "utterance": "うん、まだ悩み中なんですね。ロアさんがやってみたいと思う運動部があるといいですね！",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:38:03",
       "utterance": "ロアさんはどのような高校に行きたいと考えているのですか？もしよかったら聞かせてくださいね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -250,13 +270,15 @@
       "role": "counselor",
       "time": "2020-07-08T10:39:09",
       "utterance": "受験は緊張しますよね不安な気持ちになるのはとても自然なことだと思います",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:39:37",
       "utterance": "今はどういったことが不安になりますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -268,7 +290,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:41:21",
       "utterance": "なるほど。私立のすべり止めはダメと言われてしまうと、余計に受験に緊張してしまいますよね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -280,13 +303,15 @@
       "role": "counselor",
       "time": "2020-07-08T10:45:09",
       "utterance": "なりたい職業が決まっているのですね。看護師さん、すてきですね。ぜひ目指してほしいなと思います。不安になってしまうのは、",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:46:57",
       "utterance": "まだ中学生ですから、不安になってしまうのは仕方がないのかなって思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -298,7 +323,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:49:41",
       "utterance": "看護師さんになる道はたくさんありますよもし知りたいと思うなら、ご両親や学校の先生に聞いてみるといいかもしれないですね",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -316,19 +342,22 @@
       "role": "counselor",
       "time": "2020-07-08T10:55:19",
       "utterance": "そうですね、まず目指す高校を決めてみるというのはどうでしょうか？高校のこと、どんな部活があるか、など調べてみるのはどうかな？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:56:12",
       "utterance": "行きたい！という気持ちが出てくると、もしかして勉強する意欲がわいてくるかも・・・",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T10:56:45",
       "utterance": "どうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -346,7 +375,8 @@
       "role": "counselor",
       "time": "2020-07-08T10:58:28",
       "utterance": "コロナのことで、部活動の引退があいまいになってしまいましたもんね。気持ちの切り替えが難しいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -364,19 +394,22 @@
       "role": "counselor",
       "time": "2020-07-08T11:02:09",
       "utterance": "一生懸命取り組んでいた部活動、コロナのことで納得がいかないこともたくさんありますよね。そんな時はお友達とたくさん話をして、気持ちを整理して、少しずつ高校受験に向かって気持ちを切り替えていってほしいなと思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T11:03:03",
       "utterance": "友達やご両親、先生にたくさん話を聞いてもらってくださいね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T11:03:29",
       "utterance": "（時間が過ぎてしまいました。うまくまとめられず、申し訳ありませんでした・・・）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -388,7 +421,8 @@
       "role": "counselor",
       "time": "2020-07-08T11:04:06",
       "utterance": "がんばってくださいね。応援しています！今日はご相談にきてくださって、ありがとうございました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -406,13 +440,15 @@
       "role": "counselor",
       "time": "2020-07-08T11:04:55",
       "utterance": "（これからがんばります・・・！お相手していただきありがとうございました。終了いたしますね）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2020-07-08T11:05:13",
       "utterance": "ありがとうございました。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
@@ -430,7 +466,8 @@
       "role": "counselor",
       "time": "2020-07-08T11:06:02",
       "utterance": "ありがとうございます！またよろしくお願いします。失礼いたします。",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     }
   ],
   "topic": {

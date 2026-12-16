@@ -4,7 +4,8 @@
       "role": "counselor",
       "time": "2023-04-16T20:52:46",
       "utterance": "（こんばんは。21時からよろしくお願いいたします。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "client",
@@ -16,13 +17,15 @@
       "role": "counselor",
       "time": "2023-04-16T20:53:32",
       "utterance": "（こんばんは。21時からよろしくお願いいたします。時間になりましたら始めさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Greeting"
     },
     {
       "role": "counselor",
       "time": "2023-04-16T20:55:29",
       "utterance": "（すみません。こちらが送信した文字の表示が遅れて出ています。もしかすると返信が行き違いになるかもしれません。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -34,7 +37,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:00:12",
       "utterance": "こんばんは。相談員です。本日はお越しくださりありがとうございます。まずはじめに、年齢・性別・相談内容を教えていただけますでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -46,7 +50,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:04:11",
       "utterance": "そうなんですね。それはお辛いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -58,7 +63,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:06:01",
       "utterance": "もし、話せるようであれば過食するようになったのは、いつごろからか教えていただけますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -70,7 +76,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:06:39",
       "utterance": "（すみません。行き違いになっております。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -82,13 +89,15 @@
       "role": "counselor",
       "time": "2023-04-16T21:08:21",
       "utterance": "そうだったんですね。何か、きっかけがあったと思うのですが、話していただくことはできますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "counselor",
       "time": "2023-04-16T21:09:41",
       "utterance": "（大変申し訳ありません。いま一回一回ロールプレイ画面に戻らないと文字が表示されないのですが、昨日は、どのように対応したか教えていただけますでしょうか？）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -112,7 +121,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:12:50",
       "utterance": "そうだったんですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -124,13 +134,15 @@
       "role": "counselor",
       "time": "2023-04-16T21:13:26",
       "utterance": "（了解しました。ありがとうございます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "counselor",
       "time": "2023-04-16T21:14:30",
       "utterance": "（先ほど始まる前に電話を入れまして、本日はこのままやってくださいとのことだったので、このまま続けさせていただきます。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -142,7 +154,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:16:32",
       "utterance": "今のご自身の体系をどのように思っているかを教えていただいてもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -154,7 +167,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:19:12",
       "utterance": "そうお思いなのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Backchannel"
     },
     {
       "role": "client",
@@ -166,7 +180,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:19:58",
       "utterance": "失礼でなければ、身長、体重など聞いてもよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -178,13 +193,15 @@
       "role": "counselor",
       "time": "2023-04-16T21:21:26",
       "utterance": "すみません。失礼なことを聞いてしまいました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "counselor",
       "time": "2023-04-16T21:22:55",
       "utterance": "日常生活や仕事に影響があったりしますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -202,7 +219,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:25:05",
       "utterance": "そうなのですね。それは、つらいですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -214,7 +232,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:26:53",
       "utterance": "高校生のときからとのことですが、ずっと今の状況が続いているということでよろしいでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -226,7 +245,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:29:45",
       "utterance": "そう思ってらっしゃるんですね。高校生の時、10キロ落としたときは、どのように体重をおとしたのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -238,7 +258,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:33:19",
       "utterance": "かなり頑張られたんですね。運動も筋トレもされて凄いですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -250,7 +271,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:35:02",
       "utterance": "カロリー制限もされてるとなると、食べたいものもかなり我慢されたんですよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "client",
@@ -262,7 +284,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:37:39",
       "utterance": "そうなんですね。目標に向かって頑張れる方なのですね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Affirm"
     },
     {
       "role": "client",
@@ -274,7 +297,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:40:47",
       "utterance": "我慢していた反動が、来ている感じだと私は思います。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -292,7 +316,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:44:13",
       "utterance": "私も今、食事制限で体重を落としたため、甘いものをたくさん食べてしまって、以前より体重が増えました。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Inform"
     },
     {
       "role": "client",
@@ -304,13 +329,15 @@
       "role": "counselor",
       "time": "2023-04-16T21:45:35",
       "utterance": "いつの間にか手を伸ばす感覚わかります。お腹すいてないのにとりあえず口に物を運んでしまいますよね。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Reflection"
     },
     {
       "role": "counselor",
       "time": "2023-04-16T21:46:15",
       "utterance": "相談者さんは、以前よく歩いたり筋トレしたりされてたので、運動はお好きなのですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "ClosedQuestion"
     },
     {
       "role": "client",
@@ -322,7 +349,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:49:42",
       "utterance": "そうなのですね。1つの提案なのですが、何か食べたくなった時に食べる間に１つ運動を入れてみるというのは、いかがでしょうか？高校の時、やっていた筋トレを1つとか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -334,7 +362,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:53:00",
       "utterance": "それ以外でもいいと思います。何か好きなことなどありますか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "OpenQuestion"
     },
     {
       "role": "client",
@@ -352,7 +381,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:57:12",
       "utterance": "そうなのですね。では、できそうな時でいいので、食べる前に筋トレをやってみて、何か他に思いつくものができたらそれをやってみるのはどうでしょうか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -370,7 +400,8 @@
       "role": "counselor",
       "time": "2023-04-16T21:59:20",
       "utterance": "（行き違いになりました）それでは、食べたくなったときは、猫ちゃんと遊んでから食べてるというのはいかがですか？",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -382,7 +413,8 @@
       "role": "counselor",
       "time": "2023-04-16T22:02:16",
       "utterance": "できそうなときは、やってみてください。そしてどうだったか、またお話を聞かせてください。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Suggest"
     },
     {
       "role": "client",
@@ -394,7 +426,8 @@
       "role": "counselor",
       "time": "2023-04-16T22:03:06",
       "utterance": "お時間となってしまいました。また、来ていただけると嬉しいです。",
-      "is_roleplay_utterance": true
+      "is_roleplay_utterance": true,
+      "tag": "Other"
     },
     {
       "role": "client",
@@ -406,7 +439,8 @@
       "role": "counselor",
       "time": "2023-04-16T22:04:01",
       "utterance": "（本日はありがとうございました。行き違いになってしまい申し訳ありません。）",
-      "is_roleplay_utterance": false
+      "is_roleplay_utterance": false,
+      "tag": "Thanking"
     },
     {
       "role": "client",
